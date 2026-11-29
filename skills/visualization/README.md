@@ -18,4 +18,6 @@ Matplotlib 和 Scientific Visualization 的附带脚本待审查，暂未纳入�
 
 新增技能使用[记录模板](../TEMPLATE.md)登记审查范围和实际结果。
 
+论文数据图可用 [scientific-figure-making](scientific-figure-making.md)，交互式展示页面可用 [ui-ux-pro-max](ui-ux-pro-max.md)。
+
 [返回技能工作台](../README.md)

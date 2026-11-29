@@ -23,6 +23,6 @@
 
 团队自编技能同样需要明确用途、输入输出、依赖和实测。组合技能要记录各项依赖，不能因组合而跳过审查。
 
-当前四类只有目录说明，没有已启用技能。`.agents/skills` 是工具加载目录，日常统一从这里浏览。
+已启用的论文润色技能见 [去除AI味skill](paper-layout/去除AI味skill.md)。论文作图见 [scientific-figure-making](visualization/scientific-figure-making.md)，展示页面设计见 [ui-ux-pro-max](visualization/ui-ux-pro-max.md)。`.agents/skills` 是工具加载目录，日常统一从这里浏览。
 
 [查看阶段分工](../TEAM.md) · [返回首页](../README.md)
