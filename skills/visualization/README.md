@@ -12,4 +12,6 @@
 
 新增技能可复制 [记录模板](../TEMPLATE.md)，先审查再实测，实际通过后才标为可用。
 
+论文数据图可用 [scientific-figure-making](scientific-figure-making.md)，交互式展示页面可用 [ui-ux-pro-max](ui-ux-pro-max.md)。
+
 [返回技能工作台](../README.md)
