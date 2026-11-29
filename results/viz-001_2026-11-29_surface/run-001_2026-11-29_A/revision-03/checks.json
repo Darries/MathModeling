@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-29",
+  "skill": "scientific-surface-draft v0.2",
+  "data_kind": "deterministic synthetic teaching data",
+  "random_seed": null,
+  "seed_reason": "no randomness",
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "checks": {
+    "grid_shape_81_by_101": true,
+    "all_finite": true,
+    "center_minus_1400_m": true,
+    "range_minus_1400_to_minus_200_m": true,
+    "x_symmetry": true,
+    "y_symmetry": true,
+    "off_center_x2_y0": true
+  },
+  "min_elevation_m": -1400.0,
+  "max_elevation_m": -200.0018902725096,
+  "grid_sha256": "6d5e95ccebb29792e816db411c30cf0c0915913ee35b666fbc663d65ef881852",
+  "script_sha256": "b2c1beffcdad6cb61b5533bef0d723a97fb9db78961d08639748bfb7acd83d68",
+  "skill_sha256": "a28f5a1561e9d69adf3bb3800096694b999c300c7f54f6c18e50108ac3b79f62",
+  "scope": "same-example self-check; no independent or held-out test"
+}
