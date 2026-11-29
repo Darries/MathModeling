@@ -1,0 +1,19 @@
+name: latex-polish
+description: Polish academic writing in LaTeX files
+type: skill
+skill_file: latex-polish/SKILL.md
+platforms:
+  claude_code: {}
+  openai: {}
+auto_activate:
+  - triggers:
+    - "polish.*paper"
+    - "improve.*academic.*writing"
+    - "fix.*english"
+    - "improve.*section"
+    - "chinglish"
+    - "润色"
+    - "学术写作"
+    - "/latex-polish"
+    file_patterns:
+    - "*.tex"
