@@ -1,6 +1,6 @@
 {
   "protocol_id": "EXO-SCENE-001",
-  "version": "0.1",
+  "version": "0.2",
   "date": "2026-12-02",
   "approved": false,
   "runnable": false,
@@ -42,12 +42,19 @@
   },
   "stairs_R02": {
     "enabled": false,
-    "reason": "geometry_adapter_and_energy_model_pending",
+    "reason": "stairs_adapter_domain_policy_and_remaining_parameters_pending",
     "riser_m_proposed": 0.15,
     "tread_m_proposed": 0.30,
     "flights_proposed": 2,
     "steps_per_flight_proposed": 100,
     "stairs_per_footfall_proposed": 1,
+    "speed_definition": "risers_per_min",
+    "inherit_ramp_speed": false,
+    "speed_status": "user_retained_constructed_cases_within_interpolation",
+    "speed_cases": [
+      {"id": "stairs60", "risers_per_min": 60, "path_speed_m_s": 0.33541019662496846, "vertical_speed_m_s": 0.15},
+      {"id": "stairs80", "risers_per_min": 80, "path_speed_m_s": 0.4472135954999579, "vertical_speed_m_s": 0.20}
+    ],
     "landing_length_m_proposed": 0,
     "source": "constructed_proposal"
   },
@@ -58,5 +65,13 @@
   "assist_U2": {"command_type": null, "value": null, "unit": null},
   "limits": {"max_time_s_proposed": 28800, "max_R01_repeats_proposed": 20},
   "versions": {"energy_model": null, "policy": null, "simulator": null},
-  "approval_log": []
+  "approval_log": [
+    {
+      "date": "2026-12-02",
+      "actor": "user",
+      "scope": "stairs_speed_candidates_only",
+      "decision": "Remove out-of-interpolation stair-speed candidates; retain existing in-interpolation cases",
+      "protocol_approved": false
+    }
+  ]
 }
