@@ -3,7 +3,7 @@
 No physiological defaults or production energy model are supplied.
 """
 from dataclasses import dataclass
-from math import sin, radians, exp, isfinite
+from math import sin, radians, exp, isfinite, hypot, atan2, degrees
 
 
 @dataclass(frozen=True)
@@ -11,6 +11,52 @@ class Segment:
     length_m: float
     slope_deg: float
     speed_m_s: float
+
+    @property
+    def kind(self):
+        return 'slope'
+
+
+@dataclass(frozen=True)
+class StairSegment:
+    """Continuous equivalent diagonal geometry, NOT a stair metabolic model.
+
+    cadence_footfalls_s counts contacts across stairs_per_footfall risers.
+    Partial risers may be traversed at stopping events; no discrete gait physics.
+    Landings must be separate Segment entries.
+    """
+    riser_m: float
+    tread_m: float
+    riser_count: int
+    cadence_footfalls_s: float
+    stairs_per_footfall: int
+    direction: int
+
+    def __post_init__(self):
+        if (not all(isfinite(v) and v>0 for v in
+                    (self.riser_m,self.tread_m,self.cadence_footfalls_s))
+                or type(self.riser_count) is not int or self.riser_count<=0
+                or type(self.stairs_per_footfall) is not int
+                or self.stairs_per_footfall<=0
+                or self.riser_count % self.stairs_per_footfall
+                or type(self.direction) is not int or self.direction not in (-1,1)):
+            raise ValueError('Invalid stair geometry or cadence')
+
+    @property
+    def kind(self):
+        return 'stairs'
+
+    @property
+    def length_m(self):
+        return self.riser_count*hypot(self.riser_m,self.tread_m)
+
+    @property
+    def slope_deg(self):
+        return self.direction*degrees(atan2(self.riser_m,self.tread_m))
+
+    @property
+    def speed_m_s(self):
+        return self.cadence_footfalls_s*self.stairs_per_footfall*hypot(self.riser_m,self.tread_m)
 
 
 @dataclass(frozen=True)
@@ -31,6 +77,8 @@ class Power:
     P_electric_W: float
     domain_status: str
     source_ids: tuple
+    model_version: str = ''
+    reasons: tuple = ()
 
 
 @dataclass(frozen=True)
@@ -51,16 +99,21 @@ class Config:
     dt_s: float
     max_time_s: float
     event_time_tolerance_s: float
+    accepted_domain_statuses: tuple = ('in_domain',)
 
 
 def simulate(config, energy_model, policy):
     """energy_model(person, segment, device, state, mode, assist) -> Power.
 
     Policy(state, segment, mode) returns caller-defined assist settings.
-    Energy callback owns fatigue feedback, efficiency and equipment mass costs.
-    Segment geometry is continuous slope only. Rest uses the preceding segment.
+    Callback may wrap A's baseline with B's feedback adapter; no repeated correction.
+    Stairs use diagonal geometry; callback must distinguish segment.kind.
+    At a boundary rest uses the upcoming segment; mode='rest' must govern power.
     """
     c = config
+    if (not c.accepted_domain_statuses or
+            any(s not in ('in_domain','assumption_based') for s in c.accepted_domain_statuses)):
+        raise ValueError('Only in_domain and explicitly approved assumption_based may be accepted')
     numeric = [c.initial_fatigue, c.fatigue_limit, c.initial_battery_Wh,
                c.resting_metabolic_W, c.reference_net_metabolic_W,
                c.accumulation_per_s, c.recovery_per_s, c.walk_interval_s,
@@ -95,7 +148,7 @@ def simulate(config, energy_model, policy):
         p = energy_model(c.person, seg, c.device, state, mode, assist)
         if (not all(isfinite(v) and v >= 0 for v in
                     (p.P_met_W, p.P_assist_W, p.P_electric_W))
-                or p.domain_status != 'in_domain' or not p.source_ids):
+                or p.domain_status not in c.accepted_domain_statuses or not p.source_ids):
             raise ValueError('Invalid or unsupported energy output')
         if not c.battery_enabled and (p.P_electric_W or p.P_assist_W):
             raise ValueError('Unpowered baseline cannot supply powered assistance')
