@@ -1,0 +1,397 @@
+{
+  "base_commit": "18ced458bd1692999ef14c11d45d95654db8a1ab",
+  "source_sha256": {
+    "code\\exo\\q1\\check_q2_interface.py": "51d3de5f5119eb550904e8c4b84ea1e3e4484ac1c3cee7c015e8df85039b7de9",
+    "code\\exo\\q1\\compare_published_means.py": "240fe0f4670c820ff5b9f838698f1d338cb639e2ec0db56b7d71f3f8c3bdd11b",
+    "code\\exo\\q1\\energy_model.py": "59e52147e2e9f5be15984b37f5d586fdc6763f2ed5fae4f79e4b75d04570bb4b",
+    "code\\exo\\q1\\run_baseline.py": "93cc567469ae337e4319b1898e259ab33e8e99ec9569092772c9554638a46ef3",
+    "code\\exo\\q1\\run_wearing.py": "b6468b549b093c2ce46655d57cd1eaaf21be9d4b676b62282669339b946c7857",
+    "code\\exo\\q1\\test_energy_model.py": "b1689517f90f7297c25f3a92989d48fb098eacca452f62cc214dbb5c22cc0601",
+    "code\\exo\\q1\\test_wearing_model.py": "606a83cba1905f9e1f655df52d1d7b0846e9c0f7265f61ba37f0ddf21214740b",
+    "code\\exo\\q1\\verify_symbolic.py": "ea140cbb7f7a2e33c3c32ecb3ede3def58fb6c02c75663754a26c923284b6adf",
+    "code/exo/q2/simulator.py": "eb4772cf6c221e6fc04ea58d897d6a8724f1ba45aec30d888b6705b01c5db609"
+  },
+  "config": {
+    "model_version": "q1-baseline-1.0.1",
+    "persons": {
+      "tourist": {
+        "body_mass_kg": 65,
+        "carried_load_kg": 2
+      },
+      "rescuer": {
+        "body_mass_kg": 75,
+        "carried_load_kg": 18
+      }
+    },
+    "scenarios": [
+      {
+        "id": "ramp-5",
+        "terrain": {
+          "kind": "ramp",
+          "slope_deg": 5,
+          "terrain_factor": 1
+        },
+        "speed_m_s": 1.0
+      },
+      {
+        "id": "ramp-10",
+        "terrain": {
+          "kind": "ramp",
+          "slope_deg": 10,
+          "terrain_factor": 1
+        },
+        "speed_m_s": 1.0
+      },
+      {
+        "id": "ramp-20",
+        "terrain": {
+          "kind": "ramp",
+          "slope_deg": 20,
+          "terrain_factor": 1
+        },
+        "speed_m_s": 1.0
+      },
+      {
+        "id": "ramp-30",
+        "terrain": {
+          "kind": "ramp",
+          "slope_deg": 30,
+          "terrain_factor": 1
+        },
+        "speed_m_s": 1.0
+      },
+      {
+        "id": "stairs-0.25",
+        "terrain": {
+          "kind": "stairs",
+          "riser_m": 0.18,
+          "tread_m": 0.3
+        },
+        "speed_m_s": 0.25
+      },
+      {
+        "id": "stairs-0.3",
+        "terrain": {
+          "kind": "stairs",
+          "riser_m": 0.18,
+          "tread_m": 0.3
+        },
+        "speed_m_s": 0.3
+      },
+      {
+        "id": "stairs-0.4",
+        "terrain": {
+          "kind": "stairs",
+          "riser_m": 0.18,
+          "tread_m": 0.3
+        },
+        "speed_m_s": 0.4
+      }
+    ],
+    "device": {
+      "mode": "none"
+    },
+    "assist": {
+      "mechanical_W": 0
+    },
+    "fatigue": {
+      "feedback": "none",
+      "state": 0
+    },
+    "random_seed": null,
+    "input_status": "constructed; not measured route data",
+    "energy_duration_s": 600
+  },
+  "python": "3.12.14",
+  "packages": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.5.5"
+  },
+  "stair_vertical_anchors_m_s": [
+    0.12300635973877544,
+    0.15375794967346929,
+    0.22141144752979577
+  ],
+  "stair_net_anchors_W_kg": [
+    6.7,
+    8.0,
+    10.764
+  ],
+  "outputs": [
+    {
+      "person": "tourist",
+      "scenario": "ramp-5",
+      "P_met_W": 403.2877798736173,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "tourist",
+      "scenario": "ramp-10",
+      "P_met_W": 611.6136336666757,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "tourist",
+      "scenario": "ramp-20",
+      "P_met_W": 1051.63706325957,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "tourist",
+      "scenario": "ramp-30",
+      "P_met_W": 1552.0132451549978,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "tourist",
+      "scenario": "stairs-0.25",
+      "P_met_W": 542.8110843447815,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "tourist",
+      "scenario": "stairs-0.3",
+      "P_met_W": 615.6171344597102,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "tourist",
+      "scenario": "stairs-0.4",
+      "P_met_W": 756.4501186735531,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp-5",
+      "P_met_W": 547.4891997768826,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "in_domain",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp-10",
+      "P_met_W": 836.6579222060535,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp-20",
+      "P_met_W": 1447.4367125364886,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp-30",
+      "P_met_W": 2141.9887262122315,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "stairs-0.25",
+      "P_met_W": 735.18553498604,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "stairs-0.3",
+      "P_met_W": 836.2446791754187,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "stairs-0.4",
+      "P_met_W": 1031.7292692035885,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    }
+  ],
+  "q2_interface": {
+    "model_version": "q1-baseline-1.0.1",
+    "direct": {
+      "P_met_W": 403.2877798736173,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    "callback": {
+      "P_met_W": 403.2877798736173,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ]
+    },
+    "identical": true,
+    "q2_rejects_extrapolation": true,
+    "status": "callback checked; joint team acceptance pending",
+    "simulation_scope": "rejection fixture only; no endurance result"
+  },
+  "scientific_validation": "not performed"
+}

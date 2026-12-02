@@ -1,0 +1,685 @@
+{
+  "baseline_version": "q1-baseline-1.0.1",
+  "wearing_version": "q1-wearing-1.0",
+  "base_commit": "18ced458bd1692999ef14c11d45d95654db8a1ab",
+  "source_sha256": {
+    "code\\exo\\q1\\check_q2_interface.py": "51d3de5f5119eb550904e8c4b84ea1e3e4484ac1c3cee7c015e8df85039b7de9",
+    "code\\exo\\q1\\compare_published_means.py": "240fe0f4670c820ff5b9f838698f1d338cb639e2ec0db56b7d71f3f8c3bdd11b",
+    "code\\exo\\q1\\energy_model.py": "59e52147e2e9f5be15984b37f5d586fdc6763f2ed5fae4f79e4b75d04570bb4b",
+    "code\\exo\\q1\\run_baseline.py": "93cc567469ae337e4319b1898e259ab33e8e99ec9569092772c9554638a46ef3",
+    "code\\exo\\q1\\run_wearing.py": "b6468b549b093c2ce46655d57cd1eaaf21be9d4b676b62282669339b946c7857",
+    "code\\exo\\q1\\test_energy_model.py": "b1689517f90f7297c25f3a92989d48fb098eacca452f62cc214dbb5c22cc0601",
+    "code\\exo\\q1\\test_wearing_model.py": "606a83cba1905f9e1f655df52d1d7b0846e9c0f7265f61ba37f0ddf21214740b",
+    "code\\exo\\q1\\verify_symbolic.py": "ea140cbb7f7a2e33c3c32ecb3ede3def58fb6c02c75663754a26c923284b6adf"
+  },
+  "config_sha256": "4dea7013d5d056526ad4c33a2d0f3bb854298fd306341618cd7ddc6fed6dc5d3",
+  "python": "3.12.14",
+  "packages": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.5.5"
+  },
+  "random_seed": null,
+  "outputs": [
+    {
+      "person": "tourist",
+      "scenario": "ramp5",
+      "state": "none",
+      "P_met_W": 403.2877798736173,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "tourist",
+      "scenario": "ramp5",
+      "state": "unpowered",
+      "P_met_W": 441.07837390268804,
+      "P_assist_W": 0.0,
+      "P_electric_W": 5.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "tourist",
+      "scenario": "ramp5",
+      "state": "active",
+      "P_met_W": 392.29788609780996,
+      "P_assist_W": 20.0,
+      "P_electric_W": 38.333333333333336,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power",
+        "mapping efficiency is an empirical reference, not target-device calibration"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "tourist",
+      "scenario": "ramp15",
+      "state": "none",
+      "P_met_W": 826.467720156308,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "tourist",
+      "scenario": "ramp15",
+      "state": "unpowered",
+      "P_met_W": 905.3130845113114,
+      "P_assist_W": 0.0,
+      "P_electric_W": 5.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "tourist",
+      "scenario": "ramp15",
+      "state": "active",
+      "P_met_W": 856.5325967064334,
+      "P_assist_W": 20.0,
+      "P_electric_W": 38.333333333333336,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power",
+        "mapping efficiency is an empirical reference, not target-device calibration"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "tourist",
+      "scenario": "ramp25",
+      "state": "none",
+      "P_met_W": 1291.618322278797,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "tourist",
+      "scenario": "ramp25",
+      "state": "unpowered",
+      "P_met_W": 1415.5902375859823,
+      "P_assist_W": 0.0,
+      "P_electric_W": 5.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "tourist",
+      "scenario": "ramp25",
+      "state": "active",
+      "P_met_W": 1366.8097497811043,
+      "P_assist_W": 20.0,
+      "P_electric_W": 38.333333333333336,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "backpack outside the inspected 10-30 kg comparison",
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power",
+        "mapping efficiency is an empirical reference, not target-device calibration"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "tourist",
+      "scenario": "stairs60",
+      "state": "none",
+      "P_met_W": 603.35608151467,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "tourist",
+      "scenario": "stairs60",
+      "state": "unpowered",
+      "P_met_W": 660.073462557138,
+      "P_assist_W": 0.0,
+      "P_electric_W": 5.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "tourist",
+      "scenario": "stairs60",
+      "state": "active",
+      "P_met_W": 611.29297475226,
+      "P_assist_W": 20.0,
+      "P_electric_W": 38.333333333333336,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power",
+        "mapping efficiency is an empirical reference, not target-device calibration"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "tourist",
+      "scenario": "stairs80",
+      "state": "none",
+      "P_met_W": 740.5784192571318,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "tourist",
+      "scenario": "stairs80",
+      "state": "unpowered",
+      "P_met_W": 810.6084151552118,
+      "P_assist_W": 0.0,
+      "P_electric_W": 5.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "tourist",
+      "scenario": "stairs80",
+      "state": "active",
+      "P_met_W": 761.8279273503338,
+      "P_assist_W": 20.0,
+      "P_electric_W": 38.333333333333336,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power",
+        "mapping efficiency is an empirical reference, not target-device calibration"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp5",
+      "state": "none",
+      "P_met_W": 547.4891997768826,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "in_domain",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp5",
+      "state": "unpowered",
+      "P_met_W": 593.4147818401415,
+      "P_assist_W": 0.0,
+      "P_electric_W": 5.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp5",
+      "state": "active",
+      "P_met_W": 544.6342940352635,
+      "P_assist_W": 20.0,
+      "P_electric_W": 38.333333333333336,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power",
+        "mapping efficiency is an empirical reference, not target-device calibration"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp15",
+      "state": "none",
+      "P_met_W": 1134.8882213633042,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp15",
+      "state": "unpowered",
+      "P_met_W": 1221.8685737524956,
+      "P_assist_W": 0.0,
+      "P_electric_W": 5.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp15",
+      "state": "active",
+      "P_met_W": 1173.0880859476176,
+      "P_assist_W": 20.0,
+      "P_electric_W": 38.333333333333336,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power",
+        "mapping efficiency is an empirical reference, not target-device calibration"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp25",
+      "state": "none",
+      "P_met_W": 1780.5450272945202,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578"
+      ],
+      "reasons": [
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp25",
+      "state": "unpowered",
+      "P_met_W": 1912.6519306358932,
+      "P_assist_W": 0.0,
+      "P_electric_W": 5.0,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "ramp25",
+      "state": "active",
+      "P_met_W": 1863.8714428310152,
+      "P_assist_W": 20.0,
+      "P_electric_W": 38.333333333333336,
+      "domain_status": "extrapolation",
+      "source_ids": [
+        "S04-Pandolf1977-p578",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "grade outside the inspected 3-9 percent comparison",
+        "Domain describes source comparison inputs, not individual validation",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power",
+        "mapping efficiency is an empirical reference, not target-device calibration"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "stairs60",
+      "state": "none",
+      "P_met_W": 819.225605684542,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "stairs60",
+      "state": "unpowered",
+      "P_met_W": 875.94298672701,
+      "P_assist_W": 0.0,
+      "P_electric_W": 5.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "stairs60",
+      "state": "active",
+      "P_met_W": 827.1624989221319,
+      "P_assist_W": 20.0,
+      "P_electric_W": 38.333333333333336,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power",
+        "mapping efficiency is an empirical reference, not target-device calibration"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "stairs80",
+      "state": "none",
+      "P_met_W": 1009.6984028494517,
+      "P_assist_W": 0.0,
+      "P_electric_W": 0.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means"
+      ],
+      "model_version": "q1-baseline-1.0.1"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "stairs80",
+      "state": "unpowered",
+      "P_met_W": 1079.7283987475316,
+      "P_assist_W": 0.0,
+      "P_electric_W": 5.0,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power"
+      ],
+      "model_version": "q1-wearing-1.0"
+    },
+    {
+      "person": "rescuer",
+      "scenario": "stairs80",
+      "state": "active",
+      "P_met_W": 1030.9479109426536,
+      "P_assist_W": 20.0,
+      "P_electric_W": 38.333333333333336,
+      "domain_status": "assumption_based",
+      "source_ids": [
+        "P01-problem-resting",
+        "S05-Luciano2024-eq2.2-results3b",
+        "A-user-approval-2026-12-02",
+        "S03-Mooney2014-eq4-rounded-location-factors",
+        "A-wearing-approval-2026-12-02"
+      ],
+      "reasons": [
+        "approved total-mass scaling and vertical-speed equivalence",
+        "single-riser progression; steady state; no fatigue feedback",
+        "reference stair-machine grade 0.78; source group means",
+        "approved terrain carriage plus relative-waist location correction",
+        "positive phase-matched assistance; neglected friction; no fatigue feedback",
+        "drive-chain efficiency excludes explicitly supplied auxiliary power",
+        "mapping efficiency is an empirical reference, not target-device calibration"
+      ],
+      "model_version": "q1-wearing-1.0"
+    }
+  ],
+  "validation_scope": "software and arithmetic only; no target-device calibration",
+  "control_assumptions": "matched positive average assistance; no net dissipation or additional friction"
+}

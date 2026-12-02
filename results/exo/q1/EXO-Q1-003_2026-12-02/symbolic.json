@@ -1,0 +1,82 @@
+{
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "checks": [
+    {
+      "name": "unloaded ramp normalization",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "zero device recovers baseline",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "positive assistance metabolic mapping",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "zero assistance recovers worn baseline",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "electrical input separates auxiliary",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "human output independent of drive efficiency",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "electrical input independent of human mapping",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "break-even mechanical power",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "relative location coefficients",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "stair vertical-speed geometry",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "stair device mass counted once",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "lower interpolation endpoint",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "middle interpolation continuity",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "upper interpolation endpoint",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "name": "both interpolation slopes positive",
+      "passed": true
+    }
+  ],
+  "assumptions": "m,v,k,eta_h,eta_em>0; load, device masses, grade, assistance and auxiliary>=0; h,d,f,q>0",
+  "scope": "symbolic identities only; no parameter approval or physiological validation"
+}

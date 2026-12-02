@@ -1,0 +1,114 @@
+[
+  {
+    "local_raw": "checks-commands.json",
+    "raw_sha256": "72b9979bb374787eaf5c04f93f30c5fe0d809983a8a8024441074483a9c589f7",
+    "public_path": "results/exo/q1/EXO-Q1-003_2026-12-02/validation/commands.json",
+    "public_sha256": "af4a994fe7721a9cb66532a9be863015b405e65927ffe91d14d2035ec3ae1c66",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "raw-validation/baseline.log",
+    "raw_sha256": "ad78fc9dbf50e7d423533c21a5fba42b09e7d11a49645a798a47232e4380ad22",
+    "public_path": "results/exo/q1/EXO-Q1-003_2026-12-02/validation/baseline.log",
+    "public_sha256": "48ea39a6afa925f0b90c5a65ff2f4baaa8fb818f3dadd13f932d0d189e392b4c",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "raw-validation/callback.log",
+    "raw_sha256": "7fcabead79384360cb2d59f3452170873864ecbf9b8897a7ec2147e4a2d7f0a6",
+    "public_path": "results/exo/q1/EXO-Q1-003_2026-12-02/validation/callback.log",
+    "public_sha256": "c58f6734de81079595349d5c75d43da5beeb3e69e4011b2e7e5a3e5c2cd672c4",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "raw-validation/published.log",
+    "raw_sha256": "06497945b417b5a63064d5ce5418328701186887a0b56863af1135a7d2ced773",
+    "public_path": "results/exo/q1/EXO-Q1-003_2026-12-02/validation/published.log",
+    "public_sha256": "a63a1d9b25bc9308e24c1b179befdcab0d75718d822bef51ad04741d4fce85d0",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "raw-validation/symbolic.log",
+    "raw_sha256": "1ac39ef9dd447cac465ee7403b85d8bdd8219ba590c0d43442852e67f5efe531",
+    "public_path": "results/exo/q1/EXO-Q1-003_2026-12-02/validation/symbolic.log",
+    "public_sha256": "945a56fd37fb0ce2837619852ceec9d623bd66b55b2b05ef920575d4e820ddb4",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "raw-validation/unit-tests.log",
+    "raw_sha256": "fb99b15c511a5c5cc86293b376dfc7d50cb112f7e90683a643ecd13d743ca7b5",
+    "public_path": "results/exo/q1/EXO-Q1-003_2026-12-02/validation/unit-tests.log",
+    "public_sha256": "762e608979e7be1bb877943215f4f16cf9fa1f7a4929d2498448766562bbb46c",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "raw-validation/wearing.log",
+    "raw_sha256": "ef509cbfb50fddfbc77d610ed8d44b6e0b3a217b650aa01be515ba6870bcae92",
+    "public_path": "results/exo/q1/EXO-Q1-003_2026-12-02/validation/wearing.log",
+    "public_sha256": "f08e5ae09d54bec854c4b77ad3e8fd8d227dc2e016d0c38abe867c3c4ab28ddb",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "build-en-01/build-report.json",
+    "raw_sha256": "4575abd4afbac39e1b0893a77501cc3246dcd6e81061f66c8c921c3ac7d41d4f",
+    "public_path": "paper/exo-2027/q1-draft/validation/en/build-report.json",
+    "public_sha256": "e041842fd6a5203f24e924451971bdc3ada7f5ee56ae443679fa0c021b43bfbd",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "build-en-01/logs/engine-01.txt",
+    "raw_sha256": "c31097e8b4f71e55c9d5f5a29708938f553b7fd9e2b3065b8d1162d36dd66a5d",
+    "public_path": "paper/exo-2027/q1-draft/validation/en/engine-01.txt",
+    "public_sha256": "4397267df903a8af6e2531be5dfd9ef6d85acc8791cd15bb685a1d9d034a1a12",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "build-en-01/logs/engine-02.txt",
+    "raw_sha256": "b23660c83d15a3a408bb2347c761e5e1f53c3ee1b2827684c567f7943eb0c5f5",
+    "public_path": "paper/exo-2027/q1-draft/validation/en/engine-02.txt",
+    "public_sha256": "7608ba3e6c74e6bc7445c8dc634539b4d13e5891b13b814a10415100373fef6e",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "build-zh-01/build-report.json",
+    "raw_sha256": "6d995ebaa49192411b8352a6d24aab566852dc6a677ded4324fdb8bf38288f66",
+    "public_path": "paper/exo-2027/q1-draft/validation/zh/build-report.json",
+    "public_sha256": "a4e21dd4e7ccef678203e77c8271c6077a0d37c0807a0674723b31dabd7a12a8",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "build-zh-01/logs/engine-01.txt",
+    "raw_sha256": "079a93549dd08e81029f74f97292895f333124f80aacc5a68d4504ff3b035507",
+    "public_path": "paper/exo-2027/q1-draft/validation/zh/engine-01.txt",
+    "public_sha256": "1ad08ac9db99f8601d18aae0e2c7e632f38be31fdf214c43b0ae63cb432ac542",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "build-zh-01/logs/engine-02.txt",
+    "raw_sha256": "803fffd2cabac26b5e2535d6bd74b15d1d9725f2022216188269e21918fb21fb",
+    "public_path": "paper/exo-2027/q1-draft/validation/zh/engine-02.txt",
+    "public_sha256": "642acb620edb41caf368d996294e89fec7f7d573b8eb4c5b4f46161420107086",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "build-full-01/build-report.json",
+    "raw_sha256": "692128ce5f8f296e1b3e8d54f378da4b5d58af83d33569bb5d9d58a38d306090",
+    "public_path": "paper/exo-2027/q1-draft/validation/full/build-report.json",
+    "public_sha256": "b469cbd07bf8485c82f4d5d666e4916c67e63a33ff137e6c9e49ef3e38cfefb2",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "build-full-01/logs/engine-01.txt",
+    "raw_sha256": "9f01f911ba942797a84dbe8428a0c3714de28a60d08f32b0b27367cf54700116",
+    "public_path": "paper/exo-2027/q1-draft/validation/full/engine-01.txt",
+    "public_sha256": "dfe8fa5b839e82e6cf3eb871111cdd630aaf5275a8dae28540a3b149d7362564",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  },
+  {
+    "local_raw": "build-full-01/logs/engine-02.txt",
+    "raw_sha256": "e70ffd8ec3f03ed50aaaf67ad288485cffffe33381e09eefa31e85c46bf0071d",
+    "public_path": "paper/exo-2027/q1-draft/validation/full/engine-02.txt",
+    "public_sha256": "45815e19f9b792dfbf53f9f743bf272bdba2b10db57d81022c228e0a0d157274",
+    "transformation": "UTF-8 text; absolute task-root prefix -> <TASK_ROOT>; case-insensitive, including TeX path line wraps"
+  }
+]

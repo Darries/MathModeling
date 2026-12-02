@@ -1,0 +1,15 @@
+person,scenario,kind,slope_deg,speed_m_s,P_met_W,E_10min_kJ,domain_status
+tourist,ramp-5,ramp,5,1.0,403.2877798736173,241.97266792417037,extrapolation
+tourist,ramp-10,ramp,10,1.0,611.6136336666757,366.9681802000054,extrapolation
+tourist,ramp-20,ramp,20,1.0,1051.63706325957,630.9822379557419,extrapolation
+tourist,ramp-30,ramp,30,1.0,1552.0132451549978,931.2079470929987,extrapolation
+tourist,stairs-0.25,stairs,,0.25,542.8110843447815,325.6866506068689,assumption_based
+tourist,stairs-0.3,stairs,,0.3,615.6171344597102,369.3702806758261,assumption_based
+tourist,stairs-0.4,stairs,,0.4,756.4501186735531,453.8700712041319,assumption_based
+rescuer,ramp-5,ramp,5,1.0,547.4891997768826,328.4935198661296,in_domain
+rescuer,ramp-10,ramp,10,1.0,836.6579222060535,501.9947533236321,extrapolation
+rescuer,ramp-20,ramp,20,1.0,1447.4367125364886,868.4620275218931,extrapolation
+rescuer,ramp-30,ramp,30,1.0,2141.9887262122315,1285.1932357273388,extrapolation
+rescuer,stairs-0.25,stairs,,0.25,735.18553498604,441.111320991624,assumption_based
+rescuer,stairs-0.3,stairs,,0.3,836.2446791754187,501.7468075052512,assumption_based
+rescuer,stairs-0.4,stairs,,0.4,1031.7292692035885,619.037561522153,assumption_based

@@ -1,0 +1,95 @@
+{
+  "data_status": "transcribed published group means; no individual data",
+  "Giovanelli2016": "doi:10.1152/japplphysiol.00546.2015, Table 1 p.372; Cvert multiplied by stated 0.35 m/s; table 44.01 retained despite prose 44.10",
+  "Ortiz2017": "doi:10.1007/s00421-017-3677-y, Table 1 walking gross-power column; 0.9 m/s n=1 excluded from summary",
+  "rows": [
+    {
+      "study": "Giovanelli2016",
+      "angle_deg": 15.8,
+      "speed_m_s": 1.29,
+      "walk_n": 15,
+      "gross_W_kg_reference": 16.3555,
+      "included_in_group_summary": true
+    },
+    {
+      "study": "Giovanelli2016",
+      "angle_deg": 20.4,
+      "speed_m_s": 1.0,
+      "walk_n": 15,
+      "gross_W_kg_reference": 15.480499999999997,
+      "included_in_group_summary": true
+    },
+    {
+      "study": "Giovanelli2016",
+      "angle_deg": 24.8,
+      "speed_m_s": 0.83,
+      "walk_n": 15,
+      "gross_W_kg_reference": 15.403499999999998,
+      "included_in_group_summary": true
+    },
+    {
+      "study": "Giovanelli2016",
+      "angle_deg": 30.0,
+      "speed_m_s": 0.7,
+      "walk_n": 15,
+      "gross_W_kg_reference": 15.350999999999999,
+      "included_in_group_summary": true
+    },
+    {
+      "study": "Ortiz2017",
+      "angle_deg": 30.0,
+      "speed_m_s": 0.3,
+      "walk_n": 11,
+      "gross_W_kg_reference": 8.6,
+      "included_in_group_summary": true
+    },
+    {
+      "study": "Ortiz2017",
+      "angle_deg": 30.0,
+      "speed_m_s": 0.4,
+      "walk_n": 11,
+      "gross_W_kg_reference": 10.29,
+      "included_in_group_summary": true
+    },
+    {
+      "study": "Ortiz2017",
+      "angle_deg": 30.0,
+      "speed_m_s": 0.5,
+      "walk_n": 11,
+      "gross_W_kg_reference": 12.21,
+      "included_in_group_summary": true
+    },
+    {
+      "study": "Ortiz2017",
+      "angle_deg": 30.0,
+      "speed_m_s": 0.6,
+      "walk_n": 11,
+      "gross_W_kg_reference": 14.51,
+      "included_in_group_summary": true
+    },
+    {
+      "study": "Ortiz2017",
+      "angle_deg": 30.0,
+      "speed_m_s": 0.7,
+      "walk_n": 10,
+      "gross_W_kg_reference": 16.5,
+      "included_in_group_summary": true
+    },
+    {
+      "study": "Ortiz2017",
+      "angle_deg": 30.0,
+      "speed_m_s": 0.8,
+      "walk_n": 6,
+      "gross_W_kg_reference": 19.16,
+      "included_in_group_summary": true
+    },
+    {
+      "study": "Ortiz2017",
+      "angle_deg": 30.0,
+      "speed_m_s": 0.9,
+      "walk_n": 1,
+      "gross_W_kg_reference": 21.34,
+      "included_in_group_summary": false
+    }
+  ]
+}

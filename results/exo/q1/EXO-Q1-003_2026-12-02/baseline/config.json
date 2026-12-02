@@ -1,0 +1,91 @@
+{
+  "model_version": "q1-baseline-1.0.1",
+  "persons": {
+    "tourist": {
+      "body_mass_kg": 65,
+      "carried_load_kg": 2
+    },
+    "rescuer": {
+      "body_mass_kg": 75,
+      "carried_load_kg": 18
+    }
+  },
+  "scenarios": [
+    {
+      "id": "ramp-5",
+      "terrain": {
+        "kind": "ramp",
+        "slope_deg": 5,
+        "terrain_factor": 1
+      },
+      "speed_m_s": 1.0
+    },
+    {
+      "id": "ramp-10",
+      "terrain": {
+        "kind": "ramp",
+        "slope_deg": 10,
+        "terrain_factor": 1
+      },
+      "speed_m_s": 1.0
+    },
+    {
+      "id": "ramp-20",
+      "terrain": {
+        "kind": "ramp",
+        "slope_deg": 20,
+        "terrain_factor": 1
+      },
+      "speed_m_s": 1.0
+    },
+    {
+      "id": "ramp-30",
+      "terrain": {
+        "kind": "ramp",
+        "slope_deg": 30,
+        "terrain_factor": 1
+      },
+      "speed_m_s": 1.0
+    },
+    {
+      "id": "stairs-0.25",
+      "terrain": {
+        "kind": "stairs",
+        "riser_m": 0.18,
+        "tread_m": 0.3
+      },
+      "speed_m_s": 0.25
+    },
+    {
+      "id": "stairs-0.3",
+      "terrain": {
+        "kind": "stairs",
+        "riser_m": 0.18,
+        "tread_m": 0.3
+      },
+      "speed_m_s": 0.3
+    },
+    {
+      "id": "stairs-0.4",
+      "terrain": {
+        "kind": "stairs",
+        "riser_m": 0.18,
+        "tread_m": 0.3
+      },
+      "speed_m_s": 0.4
+    }
+  ],
+  "device": {
+    "mode": "none"
+  },
+  "assist": {
+    "mechanical_W": 0
+  },
+  "fatigue": {
+    "feedback": "none",
+    "state": 0
+  },
+  "random_seed": null,
+  "input_status": "constructed; not measured route data",
+  "energy_duration_s": 600
+}

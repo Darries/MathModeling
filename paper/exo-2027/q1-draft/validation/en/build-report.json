@@ -1,0 +1,221 @@
+{
+  "schema": 3,
+  "source": "<TASK_ROOT>\\work\\q1-release-review\\repo\\paper\\exo-2027\\q1-main.tex",
+  "jobname": "q1-main",
+  "source_sha256": "0e0409791e2a95d4949583bb90ac0ca2268f8063d676be9045858c6c1d69a5b2",
+  "engine": "xelatex",
+  "backend": null,
+  "requested_passes": 5,
+  "output": "<TASK_ROOT>\\work\\q1-release-review\\build-en-01",
+  "steps": [
+    {
+      "command": [
+        "E:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+        "-no-shell-escape",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-jobname=q1-main",
+        "-output-directory=<TASK_ROOT>\\work\\q1-release-review\\build-en-01",
+        "./q1-main.tex"
+      ],
+      "cwd": "<TASK_ROOT>\\work\\q1-release-review\\repo\\paper\\exo-2027",
+      "exit_code": 0,
+      "name": "engine-01",
+      "tool": "xelatex",
+      "timed_out": false,
+      "transcript": "logs/engine-01.txt",
+      "log": "logs/engine-01.log",
+      "recorder": "logs/engine-01.fls",
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "log_line": 492,
+          "message": "Package hyperref Warning: Rerun to get /PageLabels entry."
+        },
+        {
+          "severity": "warning",
+          "log_line": 513,
+          "message": "LaTeX Warning: Reference `fig:q1-three-states' on page 4 undefined on input lin"
+        },
+        {
+          "severity": "warning",
+          "log_line": 529,
+          "message": "LaTeX Warning: There were undefined references."
+        },
+        {
+          "severity": "warning",
+          "log_line": 532,
+          "message": "LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right."
+        },
+        {
+          "severity": "warning",
+          "log_line": 535,
+          "message": "Package rerunfilecheck Warning: File `q1-main.out' has changed."
+        }
+      ]
+    },
+    {
+      "command": [
+        "E:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+        "-no-shell-escape",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-jobname=q1-main",
+        "-output-directory=<TASK_ROOT>\\work\\q1-release-review\\build-en-01",
+        "./q1-main.tex"
+      ],
+      "cwd": "<TASK_ROOT>\\work\\q1-release-review\\repo\\paper\\exo-2027",
+      "exit_code": 0,
+      "name": "engine-02",
+      "tool": "xelatex",
+      "timed_out": false,
+      "transcript": "logs/engine-02.txt",
+      "log": "logs/engine-02.log",
+      "recorder": "logs/engine-02.fls",
+      "diagnostics": []
+    }
+  ],
+  "status": "success",
+  "pdf": "q1-main.pdf",
+  "diagnostics": [],
+  "failure": null,
+  "until_stable": true,
+  "require_resolved": true,
+  "auxiliary_stable": true,
+  "rerun_requested": false,
+  "unresolved_references": false,
+  "source_unchanged": true,
+  "failed_step": null,
+  "diagnostic_step": "engine-02",
+  "local_inputs": [
+    {
+      "path": "figures/q1/baseline-draft-v2.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "3074cec4f933d177fbf8154ccaa14f898e7f4f56a9ea7c2e7af067cb83d3a6a7",
+          "size": 50993,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "3074cec4f933d177fbf8154ccaa14f898e7f4f56a9ea7c2e7af067cb83d3a6a7",
+          "size": 50993,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "3074cec4f933d177fbf8154ccaa14f898e7f4f56a9ea7c2e7af067cb83d3a6a7",
+          "size": 50993,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "figures/q1/three-states-draft-v2.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "b543429ca7177e8b0677665d7eecb575320827555954b18e733bcb032f7a3108",
+          "size": 51923,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "b543429ca7177e8b0677665d7eecb575320827555954b18e733bcb032f7a3108",
+          "size": 51923,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "b543429ca7177e8b0677665d7eecb575320827555954b18e733bcb032f7a3108",
+          "size": 51923,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "figures/q1/threshold-and-electric-draft-v2.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "93797346964e4950dc374c021d9bb7df13d76f52ccf84e167008a599fb53e78d",
+          "size": 33198,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "93797346964e4950dc374c021d9bb7df13d76f52ccf84e167008a599fb53e78d",
+          "size": 33198,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "93797346964e4950dc374c021d9bb7df13d76f52ccf84e167008a599fb53e78d",
+          "size": 33198,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "q1-main.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "0e0409791e2a95d4949583bb90ac0ca2268f8063d676be9045858c6c1d69a5b2",
+          "size": 451,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "0e0409791e2a95d4949583bb90ac0ca2268f8063d676be9045858c6c1d69a5b2",
+          "size": 451,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "0e0409791e2a95d4949583bb90ac0ca2268f8063d676be9045858c6c1d69a5b2",
+          "size": 451,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/q1-energy.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "043454cf1547e1aadaa86ea97b4f7b4c85220a682e0b3e1511097dba27bbee19",
+          "size": 13164,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "043454cf1547e1aadaa86ea97b4f7b4c85220a682e0b3e1511097dba27bbee19",
+          "size": 13164,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "043454cf1547e1aadaa86ea97b4f7b4c85220a682e0b3e1511097dba27bbee19",
+          "size": 13164,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "input_tracking": {
+    "recorder_steps": [
+      "engine-01",
+      "engine-02"
+    ],
+    "watched_inputs": [],
+    "changed": [],
+    "unreadable": []
+  },
+  "pdf_sha256": "d3c422986ab755979837807f19bc2abf631193345c79249f7c5dc9def6950919"
+}

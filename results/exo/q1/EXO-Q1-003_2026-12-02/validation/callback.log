@@ -1,0 +1,30 @@
+{
+  "model_version": "q1-baseline-1.0.1",
+  "direct": {
+    "P_met_W": 403.2877798736173,
+    "P_assist_W": 0.0,
+    "P_electric_W": 0.0,
+    "domain_status": "extrapolation",
+    "source_ids": [
+      "S04-Pandolf1977-p578"
+    ],
+    "reasons": [
+      "backpack outside the inspected 10-30 kg comparison",
+      "Domain describes source comparison inputs, not individual validation"
+    ],
+    "model_version": "q1-baseline-1.0.1"
+  },
+  "callback": {
+    "P_met_W": 403.2877798736173,
+    "P_assist_W": 0.0,
+    "P_electric_W": 0.0,
+    "domain_status": "extrapolation",
+    "source_ids": [
+      "S04-Pandolf1977-p578"
+    ]
+  },
+  "identical": true,
+  "q2_rejects_extrapolation": true,
+  "status": "callback checked; joint team acceptance pending",
+  "simulation_scope": "rejection fixture only; no endurance result"
+}

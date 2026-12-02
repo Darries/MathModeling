@@ -1,0 +1,95 @@
+{
+  "experiment_id": "EXO-Q1-002_2026-12-02",
+  "input_status": "constructed parameter study; not measured equipment or approved SCENE-001",
+  "approval": "User approved model structure, matched positive power, neglected friction and mapping reference 0.41",
+  "duration_s": 600,
+  "persons": {
+    "tourist": {
+      "body_mass_kg": 65,
+      "carried_load_kg": 2
+    },
+    "rescuer": {
+      "body_mass_kg": 75,
+      "carried_load_kg": 18
+    }
+  },
+  "device": {
+    "body_mass_kg": 4.5,
+    "battery_mass_kg": 2,
+    "mass_distribution_kg": {
+      "waist": 4,
+      "thigh": 2.5,
+      "shank": 0,
+      "foot": 0
+    },
+    "distribution_note": "Battery 2 kg and hardware 2 kg at waist; hardware 2.5 kg on both thighs combined",
+    "power_state": "on",
+    "auxiliary_W": 5,
+    "electromechanical_efficiency": 0.6,
+    "efficiency_boundary": "drive chain only; auxiliary electrical input is added once",
+    "parameter_status": "body and battery reference masses; distribution, auxiliary load and efficiency point are explicit scenario choices"
+  },
+  "assist": {
+    "mechanical_W": 20,
+    "mapping_efficiency": 0.41,
+    "parameter_status": "20 W is constructed average positive power; 0.41 is the approved literature reference"
+  },
+  "fatigue": {
+    "feedback": "none",
+    "state": 0
+  },
+  "scenarios": [
+    {
+      "id": "ramp5",
+      "label": "Ramp 5 deg",
+      "terrain": {
+        "kind": "ramp",
+        "slope_deg": 5,
+        "terrain_factor": 1
+      },
+      "speed_m_s": 1
+    },
+    {
+      "id": "ramp15",
+      "label": "Ramp 15 deg",
+      "terrain": {
+        "kind": "ramp",
+        "slope_deg": 15,
+        "terrain_factor": 1
+      },
+      "speed_m_s": 1
+    },
+    {
+      "id": "ramp25",
+      "label": "Ramp 25 deg",
+      "terrain": {
+        "kind": "ramp",
+        "slope_deg": 25,
+        "terrain_factor": 1
+      },
+      "speed_m_s": 1
+    },
+    {
+      "id": "stairs60",
+      "label": "Stairs 60/min",
+      "terrain": {
+        "kind": "stairs",
+        "riser_m": 0.15,
+        "tread_m": 0.3,
+        "risers_per_s": 1
+      },
+      "speed_m_s": 0.33541019662496846
+    },
+    {
+      "id": "stairs80",
+      "label": "Stairs 80/min",
+      "terrain": {
+        "kind": "stairs",
+        "riser_m": 0.15,
+        "tread_m": 0.3,
+        "risers_per_s": 1.3333333333333333
+      },
+      "speed_m_s": 0.4472135954999579
+    }
+  ]
+}

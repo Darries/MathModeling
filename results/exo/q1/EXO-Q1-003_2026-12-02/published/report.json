@@ -1,0 +1,15 @@
+{
+  "source_sha256": "b1ffab88d516a3a98b3a0ad5fc1de7c73fb1012b3b98884517126c9fe1c4fcb2",
+  "summary": {
+    "Giovanelli2016": {
+      "conditions": 4,
+      "mean_absolute_percent_difference": 4.075703994719576
+    },
+    "Ortiz2017": {
+      "conditions": 6,
+      "mean_absolute_percent_difference": 3.804854858799441
+    }
+  },
+  "scope": "unloaded gross published condition means; no fitted coefficients or individual-error estimate",
+  "normalizer": "65 kg cancels for L=0; it is not the measured cohort mass"
+}

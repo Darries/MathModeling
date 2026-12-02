@@ -1,0 +1,6 @@
+{
+  "output": "<TASK_ROOT>\\work\\q1-release-review\\repo\\results\\exo\\q1\\EXO-Q1-003_2026-12-02\\baseline",
+  "rows": 14,
+  "model_version": "q1-baseline-1.0.1",
+  "callback_identical": true
+}

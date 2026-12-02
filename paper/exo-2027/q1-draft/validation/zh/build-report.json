@@ -1,0 +1,198 @@
+{
+  "schema": 3,
+  "source": "<TASK_ROOT>\\work\\q1-release-review\\repo\\paper\\exo-2027\\q1-energy-zh.tex",
+  "jobname": "q1-energy-zh",
+  "source_sha256": "98a9e1ea0ff6b2f13b8f064be8a72fbae15e4055b9a525ced37d7eace621ded7",
+  "engine": "xelatex",
+  "backend": null,
+  "requested_passes": 5,
+  "output": "<TASK_ROOT>\\work\\q1-release-review\\build-zh-01",
+  "steps": [
+    {
+      "command": [
+        "E:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+        "-no-shell-escape",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-jobname=q1-energy-zh",
+        "-output-directory=<TASK_ROOT>\\work\\q1-release-review\\build-zh-01",
+        "./q1-energy-zh.tex"
+      ],
+      "cwd": "<TASK_ROOT>\\work\\q1-release-review\\repo\\paper\\exo-2027",
+      "exit_code": 0,
+      "name": "engine-01",
+      "tool": "xelatex",
+      "timed_out": false,
+      "transcript": "logs/engine-01.txt",
+      "log": "logs/engine-01.log",
+      "recorder": "logs/engine-01.fls",
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "log_line": 908,
+          "message": "Package hyperref Warning: Rerun to get /PageLabels entry."
+        },
+        {
+          "severity": "warning",
+          "log_line": 961,
+          "message": "LaTeX Warning: Reference `fig:q1-three-states' on page 4 undefined on input lin"
+        },
+        {
+          "severity": "warning",
+          "log_line": 977,
+          "message": "LaTeX Warning: There were undefined references."
+        },
+        {
+          "severity": "warning",
+          "log_line": 980,
+          "message": "LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right."
+        },
+        {
+          "severity": "warning",
+          "log_line": 983,
+          "message": "Package rerunfilecheck Warning: File `q1-energy-zh.out' has changed."
+        }
+      ]
+    },
+    {
+      "command": [
+        "E:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+        "-no-shell-escape",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-jobname=q1-energy-zh",
+        "-output-directory=<TASK_ROOT>\\work\\q1-release-review\\build-zh-01",
+        "./q1-energy-zh.tex"
+      ],
+      "cwd": "<TASK_ROOT>\\work\\q1-release-review\\repo\\paper\\exo-2027",
+      "exit_code": 0,
+      "name": "engine-02",
+      "tool": "xelatex",
+      "timed_out": false,
+      "transcript": "logs/engine-02.txt",
+      "log": "logs/engine-02.log",
+      "recorder": "logs/engine-02.fls",
+      "diagnostics": []
+    }
+  ],
+  "status": "success",
+  "pdf": "q1-energy-zh.pdf",
+  "diagnostics": [],
+  "failure": null,
+  "until_stable": true,
+  "require_resolved": true,
+  "auxiliary_stable": true,
+  "rerun_requested": false,
+  "unresolved_references": false,
+  "source_unchanged": true,
+  "failed_step": null,
+  "diagnostic_step": "engine-02",
+  "local_inputs": [
+    {
+      "path": "figures/q1/baseline-draft-v2.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "3074cec4f933d177fbf8154ccaa14f898e7f4f56a9ea7c2e7af067cb83d3a6a7",
+          "size": 50993,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "3074cec4f933d177fbf8154ccaa14f898e7f4f56a9ea7c2e7af067cb83d3a6a7",
+          "size": 50993,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "3074cec4f933d177fbf8154ccaa14f898e7f4f56a9ea7c2e7af067cb83d3a6a7",
+          "size": 50993,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "figures/q1/three-states-draft-v2.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "b543429ca7177e8b0677665d7eecb575320827555954b18e733bcb032f7a3108",
+          "size": 51923,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "b543429ca7177e8b0677665d7eecb575320827555954b18e733bcb032f7a3108",
+          "size": 51923,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "b543429ca7177e8b0677665d7eecb575320827555954b18e733bcb032f7a3108",
+          "size": 51923,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "figures/q1/threshold-and-electric-draft-v2.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "93797346964e4950dc374c021d9bb7df13d76f52ccf84e167008a599fb53e78d",
+          "size": 33198,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "93797346964e4950dc374c021d9bb7df13d76f52ccf84e167008a599fb53e78d",
+          "size": 33198,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "93797346964e4950dc374c021d9bb7df13d76f52ccf84e167008a599fb53e78d",
+          "size": 33198,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "q1-energy-zh.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "98a9e1ea0ff6b2f13b8f064be8a72fbae15e4055b9a525ced37d7eace621ded7",
+          "size": 12873,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "98a9e1ea0ff6b2f13b8f064be8a72fbae15e4055b9a525ced37d7eace621ded7",
+          "size": 12873,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "98a9e1ea0ff6b2f13b8f064be8a72fbae15e4055b9a525ced37d7eace621ded7",
+          "size": 12873,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "input_tracking": {
+    "recorder_steps": [
+      "engine-01",
+      "engine-02"
+    ],
+    "watched_inputs": [],
+    "changed": [],
+    "unreadable": []
+  },
+  "pdf_sha256": "7908a9383fdff8d9e2b9150026224ff64585aeb93b0957f86d35b711d34648bd"
+}

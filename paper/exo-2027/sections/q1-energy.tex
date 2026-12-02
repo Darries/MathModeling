@@ -1,5 +1,136 @@
+% !TeX root = ../q1-main.tex
+% 第一问初稿 / Q1 first draft; steady-state scope, not target-device validation.
 \section{Task 1: Metabolic Energy Model}\label{sec:q1}
-\subsection{Baseline and assisted cases}
-\pending{Select a documented walking model with explicit speed, grade, step-height, and load handling. Explain its domain of validity. Separate metabolic, mechanical, and electrical power.}
-\subsection{Evidence and checks}
-\pending{Provide formula sources, parameter provenance, unit checks, and baseline comparisons. Any synthetic terrain must be identified as a constructed scenario.}
+\subsection{Approved no-device baseline}
+The steady-state baseline was approved on 2 December 2026. We use the original Pandolf equation for continuous ramps and interpolate published stair measurements with approved total-mass scaling and vertical-speed equivalence. Device mechanical and electrical powers are zero. Fatigue feedback is excluded from this baseline.
+
+Let $m$ and $L$ be body and backpack mass in kg, $v$ path speed in m/s, and $\theta$ slope angle. Ramp power is
+\begin{equation}
+P_{\mathrm{ramp}}=1.5m+2(m+L)(L/m)^2+
+k_t(m+L)(1.5v^2+0.35vG),\qquad G=100\tan\theta.
+\end{equation}
+The output is gross metabolic power in W. Tables and figures use I for source-comparison inputs, E for extrapolation and A for approved transfer assumptions; I does not certify individual validity. The original standing term $1.5m$ is retained. The coefficient $k_t=1$ corresponds to the treadmill reference. One inspected source comparison covers speeds 0.7--1.8 m/s, backpack loads 10--30 kg and grades 3--9\%. Inputs outside those conditions are flagged as extrapolation. Matching the source inputs establishes a numerical domain check, with individual validity still requiring evidence.\footnote{\href{https://doi.org/10.1152/jappl.1977.43.4.577}{Pandolf, Givoni and Goldman (1977)}, pp.~578--580. Formula and comparison conditions inspected in a scan of the original article.}
+
+For stairs with riser $h$ and tread depth $d$, single-riser progression gives
+\begin{equation}
+f=\frac{v}{\sqrt{h^2+d^2}},\qquad w=hf=v\sin\theta,\qquad \tan\theta=h/d.
+\end{equation}
+Luciano et al. report net transport costs of 33.5, 32.0 and 29.9 J/(kg m) at diagonal speeds 0.20, 0.25 and 0.36 m/s on a stair climber of grade 0.78. Multiplication by speed gives the following net power anchors and corresponding vertical speeds,
+\[
+(q_1,q_2,q_3)=(6.700,8.000,10.764)\ \mathrm{W/kg},
+\]
+\[
+(w_1,w_2,w_3)=(0.1230064,0.1537579,0.2214114)\ \mathrm{m/s}.
+\]
+These are source group means.\footnote{\href{https://doi.org/10.1098/rspb.2024.1220}{Luciano et al. (2024)}, Methods 2(a), equation (2.2) and Results 3(b).}
+
+Our empirical interpolation and gross power are
+\begin{align}
+q(w)&=q_j+\frac{q_{j+1}-q_j}{w_{j+1}-w_j}(w-w_j),
+\quad w_j\leq w\leq w_{j+1},\quad j=1,2,\\
+P_{\mathrm{stairs}}&=1.2m+(m+L)q(w).
+\end{align}
+The resting term uses the problem reference. Load scaling and geometry transfer are approved assumptions, recorded with an assumption-based flag. Independent step-height effects at equal vertical speed remain unresolved. Speeds outside the measured anchor interval return an unsupported status and no numerical metabolic prediction.
+
+Each segment selects either the ramp or stair formula. Elevation gain and load costs are counted once. For segment duration $\Delta t_i$,
+\begin{equation}
+E_{\mathrm{met}}=\sum_i P_i\Delta t_i\quad\mathrm{(J)},\qquad
+E_{\mathrm{Wh}}=E_{\mathrm{met}}/3600.
+\end{equation}
+The approximation describes sustained motion. Short bouts and repeated starts require separate assessment.
+
+\subsection{Calculations and software checks}
+Experiment EXO-Q1-001\_2026-12-02 (revision 03) uses model version 1.0.1. The 14 constructed combinations use the two reference body/backpack masses 65/2 kg and 75/18 kg. Ramp speed is 1 m/s and $k_t=1$, with slopes 5, 10, 20 and 30 degrees. Stair geometry is $h=0.18$ m and $d=0.30$ m, with path speeds 0.25, 0.30 and 0.40 m/s. A constant 600 s duration gives a comparable energy calculation, with no claim about endurance.
+
+\begin{table}[htbp]
+\centering
+\caption{Selected no-device predictions for constructed steady-state inputs.}
+\begin{tabular}{lrrc}
+\toprule
+Condition & Tourist (W) & Rescuer (W) & Flags (T/R)\\
+\midrule
+Ramp $5^{\circ}$, 1 m/s & 403.29 & 547.49 & E/I\\
+Ramp $10^{\circ}$, 1 m/s & 611.61 & 836.66 & E/E\\
+Stairs, 0.30 m/s & 615.62 & 836.24 & A/A\\
+\bottomrule
+\end{tabular}
+\end{table}
+At $5^{\circ}$, the tourist load lies outside the inspected ramp comparison range. The $10^{\circ}$ ramp exceeds its grade range for both persons. Stair predictions use the approved transfer assumptions. Large $30^{\circ}$ predictions illustrate extrapolation, with no inference that the person can sustain the corresponding intensity.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/q1/baseline-draft-v2.pdf}
+\caption{No-device model outputs. Ramps include extrapolation. Stairs use approved total-mass scaling and vertical-speed equivalence. Inputs are constructed scenarios.}\label{fig:q1-baseline}
+\end{figure}
+
+Twelve deterministic software tests passed, covering source anchors and interpolation midpoints, geometric endpoint rounding, geometry, mass scaling, input and range rejection, units, domain flags and absence of fatigue feedback. Endpoint comparisons allow four floating-point units of rounding. The shared tourist case returned 403.2877798736173 W directly and through a callback with member B's signature. B's simulator correctly rejected the extrapolated flag. The check establishes callback consistency. Human endurance, joint team acceptance and physiological validation remain pending. Source hashes, configuration and dependency versions are retained with the run.
+
+\subsection{Wearing cost and positive-power assistance}
+The wearing extension was subsequently approved on 2 December 2026. Let $D$ be total device mass, including the battery. The mass distribution is recorded at the waist, thighs, shanks and feet, with both legs combined. To retain terrain-dependent carriage cost, all $D$ is included once in the baseline load. An incremental location correction is
+\begin{equation}
+C_{\mathrm{dist}}=\sum_i(\beta_i-\beta_w)m_i
+=2.3m_t+2.3m_s+11.5m_f\quad\mathrm{(W)}.
+\end{equation}
+The coefficients are based on the rounded location factors reported by Mooney et al., with waist, thigh, shank and foot factors of 3.3, 5.6, 5.6 and 14.8 W/kg. Their subtraction relative to the waist is our approved terrain-transfer approximation.\footnote{\href{https://doi.org/10.1186/1743-0003-11-80}{Mooney, Rouse and Herr (2014)}, Augmentation factor equation (4) and Discussion.}
+
+Let $B_c(m,L)$ denote the approved baseline for terrain $c$. The three states are
+\begin{align}
+P_0 &= B_c(m,L),\\
+P_{\mathrm{off}} &= B_c(m,L+D)+C_{\mathrm{dist}},\\
+P_{\mathrm{on}} &= P_{\mathrm{off}}-p^+/\eta_{h,c}.
+\end{align}
+Here $P_{\mathrm{off}}$ denotes zero mechanical assistance, including a possible electronics-on state. Positive assistance is assumed phase matched, with no net dissipation or additional friction. The reference $\eta_{h,c}=0.41$ maps average positive mechanical assistance to metabolic saving. Its transfer to each terrain and joint remains an empirical assumption, with physiological calibration pending. The terrain baseline accounts for total device carriage once through $D$.
+
+Drive-chain efficiency excludes auxiliary electrical input in this implementation. For electronics on,
+\begin{equation}
+P_{\mathrm{electric}}=p^+/\eta_{\mathrm{em}}+P_{\mathrm{aux}}.
+\end{equation}
+Zero-assistance wear with electronics on draws $P_{\mathrm{aux}}$; an explicitly switched-off state draws zero. This choice defines the electrical boundary and separates it from the human mapping. For positive wearing cost $C_{\mathrm{mass}}=P_{\mathrm{off}}-P_0$, net metabolic benefit requires
+\begin{equation}
+p^+>\eta_{h,c}C_{\mathrm{mass}}.
+\end{equation}
+
+\subsection{Three-state constructed experiment}
+Experiment EXO-Q1-002\_2026-12-02 uses wearing version 1.0 and baseline version 1.0.1. Its 30 outputs combine two persons, five terrain conditions and three device states. Device mass is 6.5 kg, comprising 4.5 kg hardware and 2 kg battery. The constructed distribution places 4.0 kg at the waist, including the battery, and 2.5 kg on the thighs. Shank and foot added masses are zero. Thus $C_{\mathrm{dist}}=5.75$ W.
+
+The constructed assistance is 20 W of cycle-average positive mechanical power, with mapping 0.41, drive efficiency 0.60 and auxiliary input 5 W. The zero-assistance comparison retains electronics on. The resulting active electrical input is 38.33 W, while the predicted assistance-only metabolic saving is 48.78 W. Each constant-condition energy comparison uses 600 s. Mass distribution, assistance magnitude, efficiency point and auxiliary input are scenario choices, with target-device measurements pending.
+
+The ramps have slopes 5, 15 and 25 degrees at 1 m/s. The stairs have 0.15 m risers and 0.30 m treads, with 60 or 80 risers/min. The corresponding path speeds are 0.335410 and 0.447214 m/s. These stair settings lie inside the approved vertical-speed interpolation interval. These are local constructed comparisons. The stair protocol retains only these two interpolation-compatible cases and does not inherit the ramp speed. Formal route integration and overall scene approval remain pending.
+
+\begin{table}[htbp]
+\centering
+\caption{Human metabolic power in W for selected constructed conditions.}
+\small
+\begin{tabular}{llrrrc}
+\toprule
+Person & Terrain & No device & Zero assist & Active & Flag\\
+\midrule
+Tourist & Ramp $5^{\circ}$ & 403.29 & 441.08 & 392.30 & E\\
+Rescuer & Ramp $5^{\circ}$ & 547.49 & 593.41 & 544.63 & I/A/A\\
+Tourist & Stairs, 60/min & 603.36 & 660.07 & 611.29 & A\\
+Rescuer & Stairs, 60/min & 819.23 & 875.94 & 827.16 & A\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The constructed 20 W assistance offsets wearing cost on the $5^{\circ}$ ramp. On the 60/min stair condition the break-even assistance is 23.25 W, so active wear still requires 7.94 W more human metabolic power than no device. The equal stair increment across persons follows the approved linear mass scaling. At 15 and 25 degrees, ramp results retain extrapolation flags. For the rescue person at 5 degrees, the three table flags I/A/A refer to no device, zero-assistance wear and active assistance, respectively. Figure~\ref{fig:q1-three-states} compares all three states.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/q1/three-states-draft-v2.pdf}
+\caption{Three-state outputs under explicit constructed device and terrain settings. Assistance is 20 W of matched positive mechanical power. Ramps include extrapolation and stair transfer uses approved assumptions.}\label{fig:q1-three-states}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/q1/threshold-and-electric-draft-v2.pdf}
+\caption{Break-even mechanical assistance and battery electrical power in the constructed scenario. Zero-assistance wear retains electronics on.}
+\end{figure}
+
+Twenty-two software checks passed, including the 12 baseline checks and 10 wearing checks. The regression checks reproduce all 14 previous no-device numerical outputs. Wearing checks cover independent anchor arithmetic, incremental location cost, mass consistency, the two separate efficiencies, auxiliary input, zero assistance, explicit shutdown, invalid inputs and unsupported predictions. A below-resting prediction returns an unsupported status. Configurations, source snapshots, hashes and logs accompany the results. Target-device calibration, fatigue feedback, resting human metabolism and formal route integration remain pending.
+
+\subsection{External steep-slope mean comparisons}
+Independent literature provides steep-slope walking data. Minetti et al. tested gradients up to 0.45 (about 24.23 degrees), which alone does not cover 25 or 30 degrees.\footnote{\href{https://doi.org/10.1152/japplphysiol.01177.2001}{Minetti et al. (2002)}, Methods and Table 2. Their minimum net walking costs are not interchangeable with arbitrary-speed gross power.}
+Giovanelli et al. directly tested walking at 15.8, 20.4, 24.8 and 30 degrees, among other angles, at a fixed vertical speed of 0.35 m/s. Ortiz et al. tested multiple speeds at 30 degrees.\footnote{\href{https://doi.org/10.1152/japplphysiol.00546.2015}{Giovanelli et al. (2016)}, Methods and Table 1; \href{https://doi.org/10.1007/s00421-017-3677-y}{Ortiz et al. (2017)}, Metabolic measurements and Table 1.}
+For unloaded walking with $k_t=1$, Pandolf power normalized by body mass is $P/m=1.5+1.5v^2+35v\tan\theta$. Applying this unchanged expression to published gross group means gives mean absolute percentage differences of 4.08\% for four Giovanelli conditions and 3.80\% for six Ortiz conditions at 0.3--0.8 m/s. The single-person Ortiz 0.9 m/s row is retained in the data but excluded from that summary. These are unweighted condition-mean comparisons, not estimates of individual prediction error. No coefficients were fitted. The source table value 44.01 at 24.8 degrees is retained despite the source prose reporting 44.10.
+This adds numerical support for some unloaded steep conditions. Target backpack loads, device placement, assistance mapping and sustained walking at 30 degrees and 1 m/s remain unvalidated; the domain flags are retained.

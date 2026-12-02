@@ -1,0 +1,77 @@
+{
+  "commands": [
+    {
+      "name": "unit-tests",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "code/exo/q1",
+        "-p",
+        "test_*model.py",
+        "-v"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "callback",
+      "command": [
+        "python",
+        "-B",
+        "code/exo/q1/check_q2_interface.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "symbolic",
+      "command": [
+        "python",
+        "-B",
+        "code/exo/q1/verify_symbolic.py",
+        "--output",
+        "results/exo/q1/EXO-Q1-003_2026-12-02/symbolic.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "baseline",
+      "command": [
+        "python",
+        "-B",
+        "code/exo/q1/run_baseline.py",
+        "--output",
+        "results/exo/q1/EXO-Q1-003_2026-12-02/baseline"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "wearing",
+      "command": [
+        "python",
+        "-B",
+        "code/exo/q1/run_wearing.py",
+        "--config",
+        "code/exo/q1/wearing-cases.json",
+        "--output",
+        "results/exo/q1/EXO-Q1-003_2026-12-02/wearing"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "published",
+      "command": [
+        "python",
+        "-B",
+        "code/exo/q1/compare_published_means.py",
+        "--output",
+        "results/exo/q1/EXO-Q1-003_2026-12-02/published"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "old_csv_exactly_preserved": true,
+  "model_sha256": "59e52147e2e9f5be15984b37f5d586fdc6763f2ed5fae4f79e4b75d04570bb4b"
+}
