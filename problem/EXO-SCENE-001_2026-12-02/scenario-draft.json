@@ -1,0 +1,62 @@
+{
+  "protocol_id": "EXO-SCENE-001",
+  "version": "0.1",
+  "date": "2026-12-02",
+  "approved": false,
+  "runnable": false,
+  "data_status": "constructed_proposal",
+  "persons": [
+    {"id": "tourist", "body_mass_kg": 65, "load_kg": 2, "source": "problem_reference"},
+    {"id": "rescue", "body_mass_kg": 75, "load_kg": 18, "source": "problem_reference"}
+  ],
+  "device": {
+    "body_mass_kg": 4.5,
+    "battery_mass_kg_proposed": 2,
+    "specific_energy_Wh_kg": 180,
+    "nominal_energy_Wh": 360,
+    "initial_soc": null,
+    "usable_capacity_factor": null,
+    "electromechanical_efficiency": null,
+    "standby_power_W": null,
+    "mass_distribution": null
+  },
+  "fatigue": {
+    "initial_F": null,
+    "proposed_initial_F": 0,
+    "proposed_limit_F": 1,
+    "reference_accumulation_per_min": 0.008,
+    "reference_net_power_W": null,
+    "feedback_gamma": null,
+    "recovery_half_time_s": null
+  },
+  "route_R01": {
+    "type": "continuous_slope",
+    "segments": [
+      {"length_m": 200, "slope_deg": 5},
+      {"length_m": 200, "slope_deg": 15},
+      {"length_m": 200, "slope_deg": 25}
+    ],
+    "speed_definition": "along_path",
+    "speed_m_s_proposed": 1,
+    "energy_model_domain_reviewed": false
+  },
+  "stairs_R02": {
+    "enabled": false,
+    "reason": "geometry_adapter_and_energy_model_pending",
+    "riser_m_proposed": 0.15,
+    "tread_m_proposed": 0.30,
+    "flights_proposed": 2,
+    "steps_per_flight_proposed": 100,
+    "stairs_per_footfall_proposed": 1,
+    "landing_length_m_proposed": 0,
+    "source": "constructed_proposal"
+  },
+  "walking_protocols": [
+    {"id": "W0", "planned_rest": false},
+    {"id": "W1", "walk_interval_s_proposed": 600, "rest_duration_s_proposed": 120}
+  ],
+  "assist_U2": {"command_type": null, "value": null, "unit": null},
+  "limits": {"max_time_s_proposed": 28800, "max_R01_repeats_proposed": 20},
+  "versions": {"energy_model": null, "policy": null, "simulator": null},
+  "approval_log": []
+}
