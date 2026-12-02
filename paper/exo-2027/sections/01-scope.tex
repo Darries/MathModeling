@@ -1,0 +1,25 @@
+\section{Problem and Research Scope}\label{sec:scope}
+The supplied problem asks for a comparison of unassisted hiking and active exoskeleton assistance, followed by dynamic endurance prediction, risk analysis, and deployment decisions. Tourist and rescue scenarios must be considered separately.
+
+The English problem statement explicitly includes traveled trail distance as a state variable. The planned state record therefore contains fatigue, remaining battery energy, climbed elevation, and traveled distance. Definitions of net elevation gain and cumulative ascent require confirmation before implementation.
+
+\section{Assumptions and Notation}\label{sec:assumptions}
+\pending{Approve assumptions using the T01 decision checklist. Candidate assumptions in the planning document are not yet adopted mathematical assumptions.}
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Symbol & Intended meaning & Unit \\
+\midrule
+$t$ & Elapsed time & s \\
+$s(t)$ & Traveled trail distance & m \\
+$H(t)$ & Climbed elevation (definition pending) & m \\
+$F(t)$ & Fatigue state (normalization pending) & dimensionless \\
+$E(t)$ & Remaining battery energy & Wh \\
+$m_b$ & Battery mass & kg \\
+$P_{\mathrm{met}}$ & Human metabolic power & W \\
+$P_{\mathrm{assist}}$ & Mechanical assist power & W \\
+$\tau_{\mathrm{human}}$ & Net human joint torque & N\,m \\
+\bottomrule
+\end{tabular}
+\end{center}
+\pending{Finalize sign conventions, joint selection, and the remaining symbols after approving the model.}

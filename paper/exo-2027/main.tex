@@ -1,0 +1,40 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=2.54cm,headheight=16pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\newfontfamily\abstractfont{Arial}
+\usepackage{amsmath,amssymb,graphicx,booktabs,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Assistive Exoskeletons: Research Framework},pdfauthor={}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Exoskeleton study | Working draft}
+\fancyhead[R]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\pending}[1]{\par\textbf{Pending:} #1\par}
+\begin{document}
+\begin{center}
+{\Large\bfseries Performance Evaluation and Deployment Decision of Assistive Exoskeletons in Mountain Scenic Areas\par}
+\vspace{0.6cm}
+{\abstractfont\fontsize{15}{18}\selectfont\bfseries Abstract\par}
+\end{center}
+\input{sections/00-abstract}
+\clearpage
+\tableofcontents
+\clearpage
+\input{sections/01-scope}
+\input{sections/02-models}
+\input{sections/03-validation}
+\input{sections/04-conclusion}
+\section*{References}
+\addcontentsline{toc}{section}{References}
+\input{sections/05-references}
+% All report material, including any future appendices, must precede this label.
+\label{report:end}
+\clearpage
+\section*{AI Tool Usage Statement}
+\addcontentsline{toc}{section}{AI Tool Usage Statement}
+\label{ai:start}
+\input{sections/06-ai-use}
+\end{document}
