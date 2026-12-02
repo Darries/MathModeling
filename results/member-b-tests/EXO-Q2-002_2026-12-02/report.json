@@ -1,0 +1,2588 @@
+{
+  "status": "PASS",
+  "data_status": "SYNTHETIC SOFTWARE TEST ONLY",
+  "python": "3.15.2",
+  "grid_cases": 144,
+  "grid_stop_counts": {
+    "battery_depleted": 36,
+    "fatigue_limit": 36,
+    "route_completed": 72
+  },
+  "grid_axes": {
+    "electric_W": [
+      0,
+      1,
+      100,
+      10000
+    ],
+    "k_per_s": [
+      0,
+      0.0001,
+      0.004
+    ],
+    "recovery_per_s": [
+      0,
+      0.0057762265046662105,
+      10
+    ],
+    "rest_s": [
+      0,
+      60
+    ],
+    "dt_s": [
+      0.5,
+      30
+    ]
+  },
+  "edge_checks": {
+    "tiny_battery": {
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 3.6e-09,
+        "distance_m": 3.6e-09,
+        "elevation_m": 3.137606738915694e-10,
+        "ascent_m": 3.137606738915694e-10,
+        "fatigue": 0.10000000000021961,
+        "battery_Wh": 0,
+        "metabolic_J": 7.2e-07
+      }
+    },
+    "near_fatigue": {
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 4.098360994837586e-08,
+        "distance_m": 4.098360994837586e-08,
+        "elevation_m": 3.571956965531011e-09,
+        "ascent_m": 3.571956965531011e-09,
+        "fatigue": 1.0,
+        "battery_Wh": 19.999999998861565,
+        "metabolic_J": 8.196721989675172e-06
+      }
+    },
+    "long_rest": {
+      "stop": "time_limit",
+      "final": {
+        "time_s": 10,
+        "distance_m": 1,
+        "elevation_m": 0.08715574274765817,
+        "ascent_m": 0.08715574274765817,
+        "fatigue": 0.09499212196442991,
+        "battery_Wh": 19.959722222222222,
+        "metabolic_J": 902.0
+      }
+    },
+    "no_drivers": {
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720,
+        "distance_m": 600,
+        "elevation_m": 153.71860991817593,
+        "ascent_m": 153.71860991817593,
+        "fatigue": 0.04999999999999998,
+        "battery_Wh": 20.0,
+        "metabolic_J": 189360.0
+      }
+    },
+    "rest_only_depletion": {
+      "time_s": 11,
+      "distance_m": 1,
+      "elevation_m": 0.08715574274765817,
+      "ascent_m": 0.08715574274765817,
+      "fatigue": 0.09444500760124294,
+      "battery_Wh": 0,
+      "metabolic_J": 980.0
+    }
+  },
+  "invalid_rejected": [
+    "{'dt_s': -1}",
+    "{'dt_s': inf}",
+    "{'initial_battery_Wh': -1}",
+    "{'recovery_per_s': -1}",
+    "{'route': (Segment(length_m=1, slope_deg=90, speed_m_s=1),)}",
+    "{'route': (Segment(length_m=1, slope_deg=5, speed_m_s=0),)}",
+    "{'reference_net_metabolic_W': 0}"
+  ],
+  "convergence": [
+    {
+      "dt_s": 10,
+      "time_s": 79.57684898854589,
+      "absolute_error_s": 4.471051293943006
+    },
+    {
+      "dt_s": 5,
+      "time_s": 77.33702725083162,
+      "absolute_error_s": 2.2312295562287403
+    },
+    {
+      "dt_s": 2.5,
+      "time_s": 76.23603764252344,
+      "absolute_error_s": 1.1302399479205576
+    },
+    {
+      "dt_s": 1.25,
+      "time_s": 75.67468591224286,
+      "absolute_error_s": 0.5688882176399801
+    },
+    {
+      "dt_s": 0.625,
+      "time_s": 75.39122060748522,
+      "absolute_error_s": 0.2854229128823391
+    }
+  ],
+  "exact_feedback_event_s": 75.10579769460288,
+  "wall_time_s": 0.6346060999999281,
+  "source_hashes": {
+    "simulator.py": "685a38afb335074c6be9dc4c9ddeb45e9b39441bbc61519f896765c3ff610a9f",
+    "run_stress_tests.py": "0f31a4787abf5798ac8e165e6e7458748aa954cb04dae34ae5b6189610e30be3"
+  },
+  "runs": [
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 19.8333333333332,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 19.83333333333333,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.0499999999999999,
+        "battery_Wh": 19.8333333333332,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.049999999999999996,
+        "battery_Wh": 19.83333333333333,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.0,
+        "battery_Wh": 19.8333333333332,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.0,
+        "battery_Wh": 19.83333333333333,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 19.8333333333332,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 19.83333333333333,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.09813274708385897,
+        "battery_Wh": 19.8333333333332,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.09813274708385943,
+        "battery_Wh": 19.83333333333333,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 20.0,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.016100000000000062,
+        "battery_Wh": 19.8333333333332,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.0161,
+        "battery_Wh": 19.83333333333333,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 20.0,
+        "metabolic_J": 67837.83783783787
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 20.0,
+        "metabolic_J": 67837.83783783784
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 352.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 19.9166666666666,
+        "metabolic_J": 72517.83783783787
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 352.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 19.916666666666664,
+        "metabolic_J": 72517.83783783784
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 20.0,
+        "metabolic_J": 67837.83783783787
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 20.0,
+        "metabolic_J": 67837.83783783784
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 406.22601514389567,
+        "distance_m": 346.22601514389567,
+        "elevation_m": 55.277226158222,
+        "ascent_m": 55.277226158222,
+        "fatigue": 1.0,
+        "battery_Wh": 19.9166666666666,
+        "metabolic_J": 88547.80454316869
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 406.22601514389567,
+        "distance_m": 346.22601514389567,
+        "elevation_m": 55.27722615822144,
+        "ascent_m": 55.27722615822144,
+        "fatigue": 1.0,
+        "battery_Wh": 19.916666666666664,
+        "metabolic_J": 88547.80454316869
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 20.0,
+        "metabolic_J": 67837.83783783787
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 20.0,
+        "metabolic_J": 67837.83783783784
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 511.8633540372671,
+        "distance_m": 451.8633540372671,
+        "elevation_m": 91.11335810130845,
+        "ascent_m": 91.11335810130845,
+        "fatigue": 1.0,
+        "battery_Wh": 19.9166666666666,
+        "metabolic_J": 125425.34161490682
+      }
+    },
+    {
+      "electric_W": 0,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 511.8633540372671,
+        "distance_m": 451.8633540372671,
+        "elevation_m": 91.11335810130808,
+        "ascent_m": 91.11335810130808,
+        "fatigue": 1.0,
+        "battery_Wh": 19.916666666666664,
+        "metabolic_J": 125425.34161490682
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 19.833333333334906,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 19.833333333333343,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 19.666666666668107,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 19.66666666666667,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 19.833333333334906,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 19.833333333333343,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.0499999999999999,
+        "battery_Wh": 19.666666666668107,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.049999999999999996,
+        "battery_Wh": 19.66666666666667,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 19.833333333334906,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 19.833333333333343,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.0,
+        "battery_Wh": 19.666666666668107,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.0,
+        "battery_Wh": 19.66666666666667,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 19.833333333334906,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 19.833333333333343,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 19.666666666668107,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 19.66666666666667,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 19.833333333334906,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 19.833333333333343,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.09813274708385897,
+        "battery_Wh": 19.666666666668107,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.09813274708385943,
+        "battery_Wh": 19.66666666666667,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 19.833333333334906,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 19.833333333333343,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.016100000000000062,
+        "battery_Wh": 19.666666666668107,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.0161,
+        "battery_Wh": 19.66666666666667,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 19.918668668669437,
+        "metabolic_J": 67837.83783783787
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 19.91866866866867,
+        "metabolic_J": 67837.83783783784
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 352.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 19.835335335336037,
+        "metabolic_J": 72517.83783783787
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 352.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 19.835335335335333,
+        "metabolic_J": 72517.83783783784
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 19.918668668669437,
+        "metabolic_J": 67837.83783783787
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 19.91866866866867,
+        "metabolic_J": 67837.83783783784
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 406.22601514389567,
+        "distance_m": 346.22601514389567,
+        "elevation_m": 55.277226158222,
+        "ascent_m": 55.277226158222,
+        "fatigue": 1.0,
+        "battery_Wh": 19.82049277357198,
+        "metabolic_J": 88547.80454316869
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 406.22601514389567,
+        "distance_m": 346.22601514389567,
+        "elevation_m": 55.27722615822144,
+        "ascent_m": 55.27722615822144,
+        "fatigue": 1.0,
+        "battery_Wh": 19.82049277357114,
+        "metabolic_J": 88547.80454316869
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 19.918668668669437,
+        "metabolic_J": 67837.83783783787
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 19.91866866866867,
+        "metabolic_J": 67837.83783783784
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 511.8633540372671,
+        "distance_m": 451.8633540372671,
+        "elevation_m": 91.11335810130845,
+        "ascent_m": 91.11335810130845,
+        "fatigue": 1.0,
+        "battery_Wh": 19.7911490683241,
+        "metabolic_J": 125425.34161490682
+      }
+    },
+    {
+      "electric_W": 1,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 511.8633540372671,
+        "distance_m": 451.8633540372671,
+        "elevation_m": 91.11335810130808,
+        "ascent_m": 91.11335810130808,
+        "fatigue": 1.0,
+        "battery_Wh": 19.791149068322984,
+        "metabolic_J": 125425.34161490682
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 3.3333333333328814,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 3.3333333333333344,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 3.166666666666194,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 3.166666666666669,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 3.3333333333328814,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 3.3333333333333344,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.0499999999999999,
+        "battery_Wh": 3.166666666666194,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.049999999999999996,
+        "battery_Wh": 3.166666666666669,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1,
+        "battery_Wh": 3.3333333333328814,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1,
+        "battery_Wh": 3.3333333333333344,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.0,
+        "battery_Wh": 3.166666666666194,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.0,
+        "battery_Wh": 3.166666666666669,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 3.3333333333328814,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 3.3333333333333344,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 3.166666666666194,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 3.166666666666669,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 3.3333333333328814,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 3.3333333333333344,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.09813274708385897,
+        "battery_Wh": 3.166666666666194,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.09813274708385943,
+        "battery_Wh": 3.166666666666669,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.1666000000000079,
+        "battery_Wh": 3.3333333333328814,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 600.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.1666,
+        "battery_Wh": 3.3333333333333344,
+        "metabolic_J": 180000.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.71860991817536,
+        "ascent_m": 153.71860991817536,
+        "fatigue": 0.016100000000000062,
+        "battery_Wh": 3.166666666666194,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "route_completed",
+      "final": {
+        "time_s": 720.0,
+        "distance_m": 600.0,
+        "elevation_m": 153.7186099181757,
+        "ascent_m": 153.7186099181757,
+        "fatigue": 0.0161,
+        "battery_Wh": 3.166666666666669,
+        "metabolic_J": 189360.0
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 11.866866866866634,
+        "metabolic_J": 67837.83783783787
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 11.86686686686687,
+        "metabolic_J": 67837.83783783784
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 352.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 11.783533533533234,
+        "metabolic_J": 72517.83783783787
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 352.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 11.783533533533538,
+        "metabolic_J": 72517.83783783784
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 11.866866866866634,
+        "metabolic_J": 67837.83783783787
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 11.86686686686687,
+        "metabolic_J": 67837.83783783784
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 406.22601514389567,
+        "distance_m": 346.22601514389567,
+        "elevation_m": 55.277226158222,
+        "ascent_m": 55.277226158222,
+        "fatigue": 1.0,
+        "battery_Wh": 10.29927735711367,
+        "metabolic_J": 88547.80454316869
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 406.22601514389567,
+        "distance_m": 346.22601514389567,
+        "elevation_m": 55.27722615822144,
+        "ascent_m": 55.27722615822144,
+        "fatigue": 1.0,
+        "battery_Wh": 10.299277357114013,
+        "metabolic_J": 88547.80454316869
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927929,
+        "distance_m": 292.7927927927929,
+        "elevation_m": 41.447690572558585,
+        "ascent_m": 41.447690572558585,
+        "fatigue": 1.0,
+        "battery_Wh": 11.866866866866634,
+        "metabolic_J": 67837.83783783787
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 292.7927927927928,
+        "distance_m": 292.7927927927928,
+        "elevation_m": 41.44769057255833,
+        "ascent_m": 41.44769057255833,
+        "fatigue": 1.0,
+        "battery_Wh": 11.86686686686687,
+        "metabolic_J": 67837.83783783784
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 511.8633540372671,
+        "distance_m": 451.8633540372671,
+        "elevation_m": 91.11335810130845,
+        "ascent_m": 91.11335810130845,
+        "fatigue": 1.0,
+        "battery_Wh": 7.364906832297715,
+        "metabolic_J": 125425.34161490682
+      }
+    },
+    {
+      "electric_W": 100,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "fatigue_limit",
+      "final": {
+        "time_s": 511.8633540372671,
+        "distance_m": 451.8633540372671,
+        "elevation_m": 91.11335810130808,
+        "ascent_m": 91.11335810130808,
+        "fatigue": 1.0,
+        "battery_Wh": 7.364906832298139,
+        "metabolic_J": 125425.34161490682
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.10043920000000005,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1004392,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.10043920000000005,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1004392,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.10043920000000005,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1004392,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.10043920000000005,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1004392,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.10043920000000005,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1004392,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.10043920000000005,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.0001,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.1004392,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.11756799999999999,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.117568,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.11756799999999999,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.117568,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.11756799999999999,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.117568,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.11756799999999999,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 0.0057762265046662105,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.117568,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.11756799999999999,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 0,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.117568,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 0.5,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.199999999999998,
+        "distance_m": 7.199999999999998,
+        "elevation_m": 0.6275213477831386,
+        "ascent_m": 0.6275213477831386,
+        "fatigue": 0.11756799999999999,
+        "battery_Wh": 0,
+        "metabolic_J": 1439.9999999999998
+      }
+    },
+    {
+      "electric_W": 10000,
+      "k_per_s": 0.004,
+      "recovery_per_s": 10,
+      "rest_s": 60,
+      "dt_s": 30,
+      "stop": "battery_depleted",
+      "final": {
+        "time_s": 7.2,
+        "distance_m": 7.2,
+        "elevation_m": 0.6275213477831388,
+        "ascent_m": 0.6275213477831388,
+        "fatigue": 0.117568,
+        "battery_Wh": 0,
+        "metabolic_J": 1440.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "route": [
+    {
+      "length_m": 200,
+      "slope_deg": 5,
+      "speed_m_s": 1
+    },
+    {
+      "length_m": 200,
+      "slope_deg": 15,
+      "speed_m_s": 1
+    },
+    {
+      "length_m": 200,
+      "slope_deg": 25,
+      "speed_m_s": 1
+    }
+  ],
+  "person": {
+    "mass_kg": 65,
+    "load_kg": 2
+  },
+  "device": {
+    "body_mass_kg": 4.5,
+    "battery_mass_kg": 2,
+    "note": "test_stub ignores device and person mass"
+  },
+  "initial_fatigue": 0.1,
+  "fatigue_limit": 1,
+  "initial_battery_Wh": 10,
+  "battery_enabled": true,
+  "resting_metabolic_W": 78,
+  "reference_net_metabolic_W": 200,
+  "accumulation_per_s": 0.0001,
+  "recovery_per_s": 0.0057762265046662105,
+  "walk_interval_s": 250,
+  "rest_duration_s": 60,
+  "dt_s": 1,
+  "max_time_s": 2000,
+  "event_time_tolerance_s": 1e-08
+}

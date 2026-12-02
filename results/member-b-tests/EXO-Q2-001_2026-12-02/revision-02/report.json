@@ -1,0 +1,68 @@
+{
+  "data_status": "SYNTHETIC SOFTWARE TEST ONLY",
+  "python": "3.15.2",
+  "model": "test_stub; no physiological calibration",
+  "checks": {
+    "route_completed_trigger": true,
+    "route_completed_monotone_energy": true,
+    "route_completed_rest_stationary": true,
+    "route_completed_states_bounded": true,
+    "battery_depleted_trigger": true,
+    "battery_depleted_monotone_energy": true,
+    "battery_depleted_rest_stationary": true,
+    "battery_depleted_states_bounded": true,
+    "fatigue_limit_trigger": true,
+    "fatigue_limit_monotone_energy": true,
+    "fatigue_limit_rest_stationary": true,
+    "fatigue_limit_states_bounded": true,
+    "completion_time_720s": true,
+    "completion_distance_600m": true,
+    "height_geometry": true,
+    "electric_energy_balance": true,
+    "metabolic_energy_balance": true,
+    "depletion_analytic": true,
+    "fatigue_analytic": true,
+    "route_completed_halved_step_same_event": true,
+    "route_completed_halved_step_time": true,
+    "battery_depleted_halved_step_same_event": true,
+    "battery_depleted_halved_step_time": true,
+    "fatigue_limit_halved_step_same_event": true,
+    "fatigue_limit_halved_step_time": true
+  },
+  "summary": {
+    "route_completed": {
+      "stop_reason": "route_completed",
+      "time_s": 720,
+      "distance_m": 600,
+      "elevation_m": 153.71860991817474,
+      "ascent_m": 153.71860991817474,
+      "fatigue": 0.09813274708385873,
+      "battery_Wh": 3.166666666666373,
+      "metabolic_J": 189360
+    },
+    "battery_depleted": {
+      "stop_reason": "battery_depleted",
+      "time_s": 416.9999999999984,
+      "distance_m": 356.9999999999984,
+      "elevation_m": 58.06573863062683,
+      "ascent_m": 58.06573863062683,
+      "fatigue": 0.09513882348471639,
+      "battery_Wh": 0,
+      "metabolic_J": 91779.99999999952
+    },
+    "fatigue_limit": {
+      "stop_reason": "fatigue_limit",
+      "time_s": 406.22601514389595,
+      "distance_m": 346.22601514389595,
+      "elevation_m": 55.277226158221396,
+      "ascent_m": 55.277226158221396,
+      "fatigue": 1.0,
+      "battery_Wh": 10.299277357113768,
+      "metabolic_J": 88547.8045431688
+    }
+  },
+  "source_hashes": {
+    "simulator.py": "685a38afb335074c6be9dc4c9ddeb45e9b39441bbc61519f896765c3ff610a9f",
+    "run_constructed_route.py": "0c422d1ac6308fbd6fc78f83237a59ed9cee031d68f474d038e8372039195340"
+  }
+}
