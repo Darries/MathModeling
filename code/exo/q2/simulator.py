@@ -2,8 +2,9 @@
 
 No physiological defaults or production energy model are supplied.
 """
-from dataclasses import dataclass
-from math import sin, radians, exp, isfinite, hypot, atan2, degrees
+from dataclasses import dataclass, replace
+from math import sin, radians, isfinite, hypot, atan2, degrees
+from recovery import RecoveryParameters,fatigue_after_rest
 
 
 @dataclass(frozen=True)
@@ -102,7 +103,9 @@ class Config:
     accepted_domain_statuses: tuple = ('in_domain',)
 
 
-def simulate(config, energy_model, policy):
+def simulate(config, energy_model, policy, *, rest_after_segments=None,
+             extrapolation_approval=None, speed_ratio_model=None,
+             repeat_route=False, node_rest_model=None):
     """energy_model(person, segment, device, state, mode, assist) -> Power.
 
     Policy(state, segment, mode) returns caller-defined assist settings.
@@ -111,8 +114,25 @@ def simulate(config, energy_model, policy):
     At a boundary rest uses the upcoming segment; mode='rest' must govern power.
     """
     c = config
+    rest_plan = {} if rest_after_segments is None else dict(rest_after_segments)
+    if type(repeat_route) is not bool:
+        raise ValueError('repeat_route must be boolean')
+    if node_rest_model is not None and (rest_plan or c.rest_duration_s):
+        raise ValueError('State-based node rests cannot combine with other rest schedules')
+    if rest_plan and c.rest_duration_s:
+        raise ValueError('Node rests and periodic rests cannot be combined')
+    for index, duration in rest_plan.items():
+        if (type(index) is not int or not 0 <= index < len(c.route)-(0 if repeat_route else 1)
+                or isinstance(duration,bool) or not isinstance(duration,(int,float))
+                or not isfinite(duration) or duration <= 0):
+            raise ValueError('Node rests require a nonterminal segment index and positive seconds')
+    allowed = ('in_domain','assumption_based')
+    if extrapolation_approval is not None:
+        if not isinstance(extrapolation_approval,str) or not extrapolation_approval.strip():
+            raise ValueError('Explicit nonempty extrapolation approval record required')
+        allowed += ('extrapolation',)
     if (not c.accepted_domain_statuses or
-            any(s not in ('in_domain','assumption_based') for s in c.accepted_domain_statuses)):
+            any(s not in allowed for s in c.accepted_domain_statuses)):
         raise ValueError('Only in_domain and explicitly approved assumption_based may be accepted')
     numeric = [c.initial_fatigue, c.fatigue_limit, c.initial_battery_Wh,
                c.resting_metabolic_W, c.reference_net_metabolic_W,
@@ -130,11 +150,16 @@ def simulate(config, energy_model, policy):
             raise ValueError('Non-finite segment')
         if seg.length_m <= 0 or seg.speed_m_s <= 0 or abs(seg.slope_deg) >= 90:
             raise ValueError('Invalid segment')
+    recovery_params = RecoveryParameters(c.recovery_per_s)
     state = State(0, 0, 0, 0, c.initial_fatigue, c.initial_battery_Wh, 0)
     trajectory = []
+    cycle = 0
     def finish(reason):
         return dict(final_state=state, stop_reason=reason, trajectory=trajectory,
                     numerical_method='piecewise-frozen rates; exact rest decay',
+                    rest_after_segments=rest_plan,
+                    extrapolation_approval=extrapolation_approval,
+                    repeat_route=repeat_route, completed_cycles=cycle,
                     scientific_validation='not performed')
     battery_hit = c.battery_enabled and state.battery_Wh <= 0
     fatigue_hit = state.fatigue >= c.fatigue_limit
@@ -144,6 +169,18 @@ def simulate(config, energy_model, policy):
     index, boundary, mode, mode_left = 0, c.route[0].length_m, 'walk', c.walk_interval_s
     while state.time_s < c.max_time_s:
         seg = c.route[index]
+        ratio = 1.0
+        if mode == 'walk' and speed_ratio_model is not None:
+            ratio = speed_ratio_model(state, seg)
+            if (isinstance(ratio,bool) or not isinstance(ratio,(int,float))
+                    or not isfinite(ratio) or not 0 < ratio <= 1):
+                raise ValueError('Speed ratio must be finite and in (0,1]')
+            if isinstance(seg, StairSegment):
+                seg = replace(seg,cadence_footfalls_s=seg.cadence_footfalls_s*ratio)
+            elif isinstance(seg, Segment):
+                seg = replace(seg,speed_m_s=seg.speed_m_s*ratio)
+            else:
+                raise ValueError('Unsupported segment type for speed adaptation')
         assist = policy(state, seg, mode)
         p = energy_model(c.person, seg, c.device, state, mode, assist)
         if (not all(isfinite(v) and v >= 0 for v in
@@ -171,20 +208,37 @@ def simulate(config, energy_model, policy):
         state = State(old.time_s+h, old.distance_m+speed*h, old.elevation_m+dh,
                       old.ascent_m+max(dh, 0),
                       old.fatigue+rate*h if mode == 'walk' else
-                      old.fatigue*exp(-c.recovery_per_s*h),
+                      fatigue_after_rest(old.fatigue,h,recovery_params),
                       max(0, old.battery_Wh-p.P_electric_W*h/3600)
                       if c.battery_enabled else old.battery_Wh,
                       old.metabolic_J+p.P_met_W*h)
         trajectory.append(dict(start=old, end=state, mode=mode, power=p,
-                               segment_index=index))
+                               segment_index=index, speed_m_s=speed,
+                               cycle_index=cycle,
+                               speed_ratio=ratio if mode=='walk' else 0,
+                               cadence_risers_min=(seg.cadence_footfalls_s*seg.stairs_per_footfall*60
+                                                   if mode=='walk' and isinstance(seg,StairSegment) else None)))
         if bh or fh:
             return finish('simultaneous' if bh and fh else
                           'battery_depleted' if bh else 'fatigue_limit')
         if speed and state.distance_m >= boundary-1e-9:
+            completed_index = index
             index += 1
             if index == len(c.route):
-                return finish('route_completed')
+                if not repeat_route:
+                    return finish('route_completed')
+                index = 0
+                cycle += 1
             boundary += c.route[index].length_m
+            rest_seconds = rest_plan.get(completed_index,0)
+            if node_rest_model is not None:
+                rest_seconds = node_rest_model(state,completed_index,c)
+                if (isinstance(rest_seconds,bool) or not isinstance(rest_seconds,(int,float))
+                        or not isfinite(rest_seconds) or rest_seconds < 0):
+                    raise ValueError('Node rest callback must return finite nonnegative seconds')
+            if rest_seconds > 0:
+                mode, mode_left = 'rest', rest_seconds
+                continue
         mode_left -= h
         if mode_left <= 1e-9:
             if mode == 'walk' and c.rest_duration_s > 0:
