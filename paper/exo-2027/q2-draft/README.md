@@ -11,3 +11,5 @@ main.tex使用首行缩进2em（含标题后首段），段间距0；新增q2fig
 本地完整结果在provenance.json记录的目录；源码基准和图文哈希也在其中。论文仍待团队核验引用、参数依据及统一格式。不上传题目PDF或原始轨迹。
 
 新增fatigue-feedback机制图；运行q2-draft/draw_feedback.py（需要matplotlib），输出到figures/q2。图内a=0.008/(60C)，恢复仅在休息模式生效。
+
+总摘要已按参考论文的总体导语、For Problem 1–4、Finally、Keywords安排。仅Problem 2写入已完成摘要，其余明确留占位；不虚构其他问题结论。关键词为当前暂定项。
