@@ -50,6 +50,21 @@ class ApiTests(unittest.TestCase):
         self.assertAlmostEqual(r['summary']['since_depletion_s'],2)
         self.assertTrue(all(x['power'].P_electric_W==0 and x['power'].P_assist_W==0 for x in r['trajectory']))
         self.assertEqual(r['trajectory'][0]['start'],State(**cp['state']))
+    def test_output_config_preserves_mass_and_disables_supply(self):
+        case,cp=fixture();r=api.simulate_depletion(case,cp,max_duration_s=2)
+        c=r['config'];original=case['config']['device']
+        for field in ('body_mass_kg','battery_mass_kg','mass_distribution_kg'):
+            self.assertEqual(c['device'][field],original[field])
+        self.assertEqual(c['device']['power_state'],'off')
+        self.assertEqual(c['device']['mode'],'unpowered')
+        self.assertEqual(c['device']['auxiliary_W'],0)
+        self.assertFalse(c['battery_enabled'])
+    def test_tiny_depletion_residue_is_retained_without_power(self):
+        case,cp=fixture();cp['state']['battery_Wh']=4e-19
+        r=api.simulate_depletion(case,cp,max_duration_s=2)
+        self.assertEqual(r['trajectory'][0]['start'].battery_Wh,4e-19)
+        self.assertEqual(r['final_state'].battery_Wh,4e-19)
+        self.assertTrue(all(x['power'].P_electric_W==0 for x in r['trajectory']))
     def test_simultaneous_origin_cannot_continue(self):
         case,cp=fixture(fatigue=1);cp['source_stop_reason']='simultaneous'
         r=api.simulate_depletion(case,cp);self.assertEqual(r['stop_reason'],'fatigue_limit');self.assertFalse(r['trajectory'])

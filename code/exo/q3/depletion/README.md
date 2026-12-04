@@ -1,5 +1,13 @@
 # Q3断电负担：首版接口（2026-12-04）
 
+## 最新进展（2026-12-05，本地待团队审阅）
+
+从90组Q2中选择33组实际电空案例，完整重放Q2断电状态并续行到下一平台；495/495项检查通过，独立导出审计48623个区间通过。游客26/30到达、4/30途中疲劳到限，救援3/3到达。救援均为T1、C=1.2条件，不能将这一条件筛选结果当作人群风险比较或安全概率。未更改数学参数。Q2原76项测试、Q3增至22项测试通过。
+
+本地有效证据：results/q3-depletion-batch33-20261205-r4/REPORT.md、summary.csv、manifest.json、report.json、export-audit.json，以及cases下完整检查点/配置/导出轨迹。图为figures-r2/next-platform-outcomes.pdf。早期失败记录留存但不计入结果。
+
+新增入口run_batch.py（--q2-run <原90组目录> --output <新目录>）、audit_batch.py/plot_batch.py/summarize_batch.py（--run <批量目录>）。续行API新增config只读输出以核验质量与关机配置，不改变计算。电空接受既有1e-8Wh容差，续行电量保持常量，电功率严格为0。原始批量轨迹未推送；本轮结果未写入正式论文结论。
+
 ## 已完成
 
 用户已确认全关机、继续穿戴、继承Q2状态、前方下一平台为目标。已实现checkpoint_from_q2、next_platform_target、simulate_depletion、compare_transition_power。共用code/exo/q2/simulator.py的唯一积分器，Q2默认首次停止行为不变。

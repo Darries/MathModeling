@@ -115,7 +115,7 @@ def simulate_depletion(case,checkpoint,*,target=None,dt_s=.5,max_duration_s=None
         extrapolation_approval=p.approval,initial_state=state,initial_context=copy.deepcopy(checkpoint['resume_context']),target_distance_m=target['distance_m'])
     end=result['final_state'];tr=result['trajectory'];walk=sum(x['end'].time_s-x['start'].time_s for x in tr if x['mode']=='walk');rest_time=end.time_s-state.time_s-walk
     reached=result['stop_reason'] in ('target_reached','target_already_reached','simultaneous_target_fatigue')
-    result.update(initial_checkpoint=copy.deepcopy(checkpoint),target=target,target_reached=reached,fatigue_hit=end.fatigue>=c.fatigue_limit-1e-9,
+    result.update(config=asdict(c),initial_checkpoint=copy.deepcopy(checkpoint),target=target,target_reached=reached,fatigue_hit=end.fatigue>=c.fatigue_limit-1e-9,
         censored=result['stop_reason']=='time_limit',fatigue_margin=c.fatigue_limit-end.fatigue,decision_log=copy.deepcopy(rest.decisions),
         summary=dict(case_id=case['case_id'],stop_reason=result['stop_reason'],since_depletion_s=end.time_s-state.time_s,
         distance_m=end.distance_m-state.distance_m,elevation_change_m=end.elevation_m-state.elevation_m,ascent_m=end.ascent_m-state.ascent_m,
