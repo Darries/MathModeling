@@ -1,0 +1,47 @@
+{
+  "base_commit": "24e8527dab8adf48c7c3c7b05bc8dbfe4de8b08c",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.10.8"
+  },
+  "source_sha256": {
+    "extract_grimmer.py": "7f3a6724340458d3e26a503002338f9e46ceff3e1ec6f2bc3f2b1660d5aa3117",
+    "joint_model.py": "932ddcb857ac16eb7c0ca0257e3ac904a3f2fb04848c42cd536f045ab15f2847",
+    "run_joint.py": "54cc07544a2646147b8bbdfa250b8584701fe2d7512f5e44bbd6d523f55c16af",
+    "test_joint_model.py": "825a314d9f0679a52288bbe7c045c2d5901d588c7503b925f4e59304faec2efa"
+  },
+  "template_sha256": "eeae87c824a5f34de821d407be28ec18fef2ca96d654b3a9d8b105df5f585898",
+  "source_files": [
+    {
+      "file": "Grimmer2023-s002.mat",
+      "sha256": "225344ea41d42d54a13b81b654793f9050336f8898b9e848dc667ef758e8c708",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0294161.s002&type=supplementary"
+    },
+    {
+      "file": "Grimmer2023-s003.mat",
+      "sha256": "b67daee37f7c3e39cc4f54266486208fb53692df480ccc18fbe39ca3da944045",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0294161.s003&type=supplementary"
+    },
+    {
+      "file": "Grimmer2023-s004.mat",
+      "sha256": "dcdc6a4d9647941c8f6538d5452041c445392a9185b872fe9d15975299636a7c",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0294161.s004&type=supplementary"
+    }
+  ],
+  "rows": 864,
+  "summary_rows": 36,
+  "q1_vertical_speed_compatible_source_templates": 24,
+  "source_timing_cases": 72,
+  "random_seed": null,
+  "validation_scope": "software/PWL arithmetic and literature-template scenario; no device or human validation",
+  "scope": "stairs only; source h=.10/.17/.24,tread=.29,preferred pace; no interpolation to shared h=.15,d=.30/60,80 per min",
+  "missing": [
+    "joint actuator coverage",
+    "torque/speed/power/rate limits",
+    "delivered torque trajectories",
+    "fatigue dependence",
+    "Q2 route gait mapping",
+    "ramp kinetic templates"
+  ]
+}

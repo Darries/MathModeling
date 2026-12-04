@@ -1,0 +1,277 @@
+{
+  "schema": 3,
+  "source": "<TASK_ROOT>\\work\\q3-joint-review\\q3-review-main.tex",
+  "jobname": "q3-review-main",
+  "source_sha256": "eae615591a61d4814e42f2f346cf0b192264766e6e1c7455c5218b8ceeed9534",
+  "engine": "xelatex",
+  "backend": null,
+  "requested_passes": 5,
+  "output": "<TASK_ROOT>\\work\\q3-joint-review\\build-en-03",
+  "steps": [
+    {
+      "command": [
+        "E:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+        "-no-shell-escape",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-jobname=q3-review-main",
+        "-output-directory=<TASK_ROOT>\\work\\q3-joint-review\\build-en-03",
+        "./q3-review-main.tex"
+      ],
+      "cwd": "<TASK_ROOT>\\work\\q3-joint-review",
+      "exit_code": 0,
+      "name": "engine-01",
+      "tool": "xelatex",
+      "timed_out": false,
+      "transcript": "logs/engine-01.txt",
+      "log": "logs/engine-01.log",
+      "recorder": "logs/engine-01.fls",
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "log_line": 492,
+          "message": "Package hyperref Warning: Rerun to get /PageLabels entry."
+        },
+        {
+          "severity": "warning",
+          "log_line": 508,
+          "message": "LaTeX Warning: Reference `eq:q3-template' on page 1 undefined on input line 19."
+        },
+        {
+          "severity": "warning",
+          "log_line": 515,
+          "message": "LaTeX Warning: Reference `tab:q3-joint' on page 2 undefined on input line 51."
+        },
+        {
+          "severity": "warning",
+          "log_line": 529,
+          "message": "LaTeX Warning: Reference `eq:q3-template' on page 5 undefined on input line 89."
+        },
+        {
+          "severity": "warning",
+          "log_line": 548,
+          "message": "LaTeX Warning: There were undefined references."
+        },
+        {
+          "severity": "warning",
+          "log_line": 551,
+          "message": "LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right."
+        },
+        {
+          "severity": "warning",
+          "log_line": 554,
+          "message": "Package rerunfilecheck Warning: File `q3-review-main.out' has changed."
+        }
+      ]
+    },
+    {
+      "command": [
+        "E:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+        "-no-shell-escape",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-jobname=q3-review-main",
+        "-output-directory=<TASK_ROOT>\\work\\q3-joint-review\\build-en-03",
+        "./q3-review-main.tex"
+      ],
+      "cwd": "<TASK_ROOT>\\work\\q3-joint-review",
+      "exit_code": 0,
+      "name": "engine-02",
+      "tool": "xelatex",
+      "timed_out": false,
+      "transcript": "logs/engine-02.txt",
+      "log": "logs/engine-02.log",
+      "recorder": "logs/engine-02.fls",
+      "diagnostics": []
+    }
+  ],
+  "status": "success",
+  "pdf": "q3-review-main.pdf",
+  "diagnostics": [],
+  "failure": null,
+  "until_stable": true,
+  "require_resolved": true,
+  "auxiliary_stable": true,
+  "rerun_requested": false,
+  "unresolved_references": false,
+  "source_unchanged": true,
+  "failed_step": null,
+  "diagnostic_step": "engine-02",
+  "local_inputs": [
+    {
+      "path": "q3-review-main.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "eae615591a61d4814e42f2f346cf0b192264766e6e1c7455c5218b8ceeed9534",
+          "size": 500,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "eae615591a61d4814e42f2f346cf0b192264766e6e1c7455c5218b8ceeed9534",
+          "size": 500,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "eae615591a61d4814e42f2f346cf0b192264766e6e1c7455c5218b8ceeed9534",
+          "size": 500,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "repo/paper/exo-2027/figures/q3/joint/assist-required.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "f28cba10100b2171a813308a55bc552ff640587439f225355c672c0fd4b05bed",
+          "size": 39892,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "f28cba10100b2171a813308a55bc552ff640587439f225355c672c0fd4b05bed",
+          "size": 39892,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "f28cba10100b2171a813308a55bc552ff640587439f225355c672c0fd4b05bed",
+          "size": 39892,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "repo/paper/exo-2027/figures/q3/joint/device-reference-screen.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "ad283b9e7cc752481cc823ae7eb02f8a6ab33dcf5dc51a3529c63ca1fe7ef57b",
+          "size": 35344,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "ad283b9e7cc752481cc823ae7eb02f8a6ab33dcf5dc51a3529c63ca1fe7ef57b",
+          "size": 35344,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "ad283b9e7cc752481cc823ae7eb02f8a6ab33dcf5dc51a3529c63ca1fe7ef57b",
+          "size": 35344,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "repo/paper/exo-2027/figures/q3/joint/peak-threshold.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "b7e55610d02a952285f73e572e5253ec8126fb225e39ccfdde59462f324d026d",
+          "size": 39085,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "b7e55610d02a952285f73e572e5253ec8126fb225e39ccfdde59462f324d026d",
+          "size": 39085,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "b7e55610d02a952285f73e572e5253ec8126fb225e39ccfdde59462f324d026d",
+          "size": 39085,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "repo/paper/exo-2027/figures/q3/joint/ramp-peak-threshold.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "a301a06beb4577a445fcdd4ccb21dd137243f2d90de533caeab3b58a5d68da04",
+          "size": 43017,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "a301a06beb4577a445fcdd4ccb21dd137243f2d90de533caeab3b58a5d68da04",
+          "size": 43017,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "a301a06beb4577a445fcdd4ccb21dd137243f2d90de533caeab3b58a5d68da04",
+          "size": 43017,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "repo/paper/exo-2027/figures/q3/joint/waveform-reference.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "9917c4e33cd5384a698d09a85626684372f4dd9d6013c524bb54ae2cab2e85a1",
+          "size": 36025,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "9917c4e33cd5384a698d09a85626684372f4dd9d6013c524bb54ae2cab2e85a1",
+          "size": 36025,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "9917c4e33cd5384a698d09a85626684372f4dd9d6013c524bb54ae2cab2e85a1",
+          "size": 36025,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "repo/paper/exo-2027/sections/q3-joint.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "1d404e065f12ae8d6720b0037e807735f67eb5818c1d47950f069806470d3f64",
+          "size": 15837,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "1d404e065f12ae8d6720b0037e807735f67eb5818c1d47950f069806470d3f64",
+          "size": 15837,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "1d404e065f12ae8d6720b0037e807735f67eb5818c1d47950f069806470d3f64",
+          "size": 15837,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "input_tracking": {
+    "recorder_steps": [
+      "engine-01",
+      "engine-02"
+    ],
+    "watched_inputs": [],
+    "changed": [],
+    "unreadable": []
+  },
+  "pdf_sha256": "c5122b5c389e3a026d2dd2b51ea49f60c9530e0f3147fceb65540e13b2be064d"
+}

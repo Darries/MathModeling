@@ -1,0 +1,17 @@
+# Q3关节证据台账（2026-12-02）
+
+|ID|实际核验来源|用途与限度|
+|---|---|---|
+|P09|用户原题PDF第1页，中文参数表；已提取并渲染核对|120N m为题面参考，不是医学通用伤害阈值。逐关节/侧/矢状面绝对峰值口径由用户本轮明确确认。|
+|S08|Panizzolo等2016，J Neuroeng Rehabil13:43；[10.1186/s12984-016-0150-9](https://doi.org/10.1186/s12984-016-0150-9)，Methods: Joints kinematics and kinetics；Biological joint work|同步测量、同关节总力矩减设备力矩获得生物净力矩；不能把髋助力直接扣膝。该文30%负重平地1.5m/s的设备结果不直接作为本题坡道/台阶实测。|
+|S09|Grimmer, Zeiss, Weigand, Zhao(2023), PLOS ONE18(11):e0294161；[论文](https://doi.org/10.1371/journal.pone.0294161)、S1/S2/S3 Data(.s002/.s003/.s004)|实际读取三份MAT数值附件，仅data变量。数据CC BY；来源文件哈希与抽取字段见模板JSON。未运行作者脚本。|
+|S09-DOC|Darmstadt stair ambulation dataset，版本1.0，DOI[10.48328/tudatalib-1182](https://doi.org/10.48328/tudatalib-1182)，Documentation.pdf(2023-05-25)，第3-6、18-24页|12名年轻男性，0.10/.17/.24m级高、.29m踏面、自由优选速度；体重归一，正号髋屈/膝伸/踝背屈；A5右、A6左。原处理剔除95条不合理动力学步态，不能恢复成原始实测单步峰值。文档ZIP MD5核验4bbb4a2ce50c043f7fc40e66fa66018c。完整数据ZIP多次429未获取，改用正式论文附件；不称全库已验证。|
+|S10|Grimmer等2020，PLOS ONE15(9):e0239148；[论文](https://doi.org/10.1371/journal.pone.0239148)，Methods/Data processing、Fig2-5、Statistics|A5/A6登阶参考、两侧与过渡差异、关节运动学与动力学的来源；没有把来源统计结论当人体安全标定。|
+|S11|[OpenSim Getting Started with Inverse Dynamics](https://opensimconfluence.atlassian.net/wiki/spaces/OpenSim/pages/53090063/Getting+Started+with+Inverse+Dynamics)，[How Inverse Dynamics Works](https://opensimconfluence.atlassian.net/wiki/spaces/OpenSim/pages/53090079/How+Inverse+Dynami)|净力矩需运动、惯性参数和外载；关节净力矩与骨接触力、单肌力不同。本轮自编Newton-Euler参考只做解析测试，未运行OpenSim。|
+|S12|Reznick等2021 Scientific Data8，DOI[10.1038/s41597-021-01057-9](https://doi.org/10.1038/s41597-021-01057-9)，[Normalized Dataset v1](https://doi.org/10.6084/m9.figshare.14558184.v1)，[README v1](https://doi.org/10.6084/m9.figshare.14125814.v1)，[Vicon手册第45页](https://help.vicon.com/download/attachments/11611993/Plug-in%20Gait%20Reference%20Guide.pdf#page=45)|以CC0文件HDF5的Walk/s1/i5和StrideDetails提取双侧髋膝踝X分量。源README确认体重归一与已处理成内部力矩，第45页确认矢状面为X。用462条有限完整步态生成60条源均值波形。保留71个读取块的SHA256，完整1.53GB文件MD5未验证。数据集坡道0/±5/±10度，台阶无力矩。|
+|A-Q3|本轮用户两次确认|三关节阈值口径；固定文献波形+总承载质量比例缩放。加载、穿戴和个人差异仍属假设迁移，assumption_based标记不取消。|
+|S13|Hypershell原厂[当前产品页](https://hypershell.tech/products/new-hypershell-x-series)、[原厂2026-11规格对照](https://hypershell.tech/en-us/blogs/news/hypershell-black-friday-2026-get-ready-for-the-deals)、原厂2026-05-20[发布稿](https://www.prnewswire.com/news-releases/worlds-most-intuitive-exoskeleton-hypershell-introduces-the-new-hypershell-x-series-302777482.html)|X Pro S是髋助力设备，穿戴质量2585g；最大电机力矩18Nm，不等于已知每侧关节端持续力矩。未找到完整关节端力矩-转速/热/制动包络，不采用营销的功率/跑速反算关节能力。只作无直接膝/踝助力的结构对照。|
+|S14|Mooney等2014，DOI10.1186/1743-0003-11-80，Methods: Exoskeleton设计与控制；Actuator testing；Results|自主踝关节系统共4.0kg；推蹬开始43%周期，约50ms内增加120Nm跖屈力矩；1000Hz控制；总平均正功23±2W，不是峰值。120为近似报告的变化幅度，不能自动变连续额定上限。实测为平地1.5m/s、23kg背负；只做乐观幅值参照，不称已验证台阶控制。正/负功传递效率测量不等于完整可控制动包络。|
+|S15|Bryan等，[IJRR设备原文DOI10.1177/0278364920961452](https://journals.sagepub.com/eprint/UUS25GVMI4GUHSIM5X92/full)，Design、Benchtop experiments §4.2-4.6、Fig19；[JNER2021 DOI10.1186/s12984-021-00955-8](https://doi.org/10.1186/s12984-021-00955-8)，Exoskeleton hardware/control|髋屈/伸及踝跖屈200Nm，膝伸250Nm、膝屈140Nm；穿戴13.5kg，机外电机与Bowden缆。峰值在刚性台架以0.25s脉冲测试；速度/功率为基于电机规格估计，不当联合实测持续包络。至少18Hz力矩带宽、每关节可用功率超过4.5kW均不保证人体舒适或野外电池续航。此系统仅实验参照，不是便携部署方案。|
+
+原题、来源 MAT、说明 PDF 和运行依赖保存在本地证据目录。GitHub 交付使用上述署名和变换说明下的提取数值。台阶源数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名，坡道源数据按 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 使用。

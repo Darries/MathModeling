@@ -1,0 +1,138 @@
+{
+  "rows": 1296,
+  "summary_rows": 54,
+  "sources": {
+    "date_checked": "2026-12-02",
+    "role": "separate source-device reference cases, not replacements for the confirmed Q1 6.5 kg device",
+    "scope": "optimistic peak-amplitude screening only; not a torque-speed envelope or field safety validation",
+    "devices": [
+      {
+        "id": "hypershell_pro_s",
+        "name": "Hypershell X Pro S",
+        "worn_mass_kg": 2.585,
+        "actuated_joints": [
+          "hip"
+        ],
+        "manufacturer_max_motor_torque_Nm": 18,
+        "joint_output_torque_Nm": null,
+        "bounds_Nm": {
+          "hip": [
+            0,
+            0
+          ],
+          "knee": [
+            0,
+            0
+          ],
+          "ankle": [
+            0,
+            0
+          ]
+        },
+        "bounds_note": "Hip output bounds are not established; conservatively credit no hip torque. Knee/ankle receive no direct assist. Fixed source motion excludes indirect gait adaptation.",
+        "source_urls": [
+          "https://hypershell.tech/products/new-hypershell-x-series",
+          "https://hypershell.tech/en-us/blogs/news/hypershell-black-friday-2026-get-ready-for-the-deals",
+          "https://www.prnewswire.com/news-releases/worlds-most-intuitive-exoskeleton-hypershell-introduces-the-new-hypershell-x-series-302777482.html"
+        ],
+        "source_ids": [
+          "S13-Hypershell-manufacturer-2026"
+        ],
+        "missing": [
+          "joint-end torque-speed map",
+          "continuous and peak duration limits",
+          "braking capability",
+          "delivered gait torque history"
+        ],
+        "field_deployment": "commercial hip-assist product; no site-specific validation asserted"
+      },
+      {
+        "id": "mooney_2014",
+        "name": "Mooney 2014 autonomous ankle prototype",
+        "worn_mass_kg": 4.0,
+        "actuated_joints": [
+          "ankle"
+        ],
+        "bounds_Nm": {
+          "hip": [
+            0,
+            0
+          ],
+          "knee": [
+            0,
+            0
+          ],
+          "ankle": [
+            -120,
+            0
+          ]
+        },
+        "bounds_note": "Approximate 120 N m plantarflexion torque rise over 50 ms is used as an optimistic amplitude reference, not a certified continuous maximum. Positive sign here is dorsiflexion. Source controller starts push-off at 43% stride; its actual waveform is not replayed.",
+        "source_urls": [
+          "https://doi.org/10.1186/1743-0003-11-80"
+        ],
+        "source_ids": [
+          "S14-Mooney2014-actuator"
+        ],
+        "reported_mean_positive_power_W_bilateral": 23,
+        "reported_control_frequency_Hz": 1000,
+        "source_test": "level treadmill 1.5 m/s, 23 kg vest, seven men; not a stair safety validation",
+        "missing": [
+          "full joint torque-speed map",
+          "sustained torque limit on stairs",
+          "stair torque tracking",
+          "negative-work control envelope"
+        ],
+        "field_deployment": "autonomous research prototype, not a specified commercial target"
+      },
+      {
+        "id": "stanford_emulator",
+        "name": "Bryan hip-knee-ankle laboratory emulator",
+        "worn_mass_kg": 13.5,
+        "actuated_joints": [
+          "hip",
+          "knee",
+          "ankle"
+        ],
+        "bounds_Nm": {
+          "hip": [
+            -200,
+            200
+          ],
+          "knee": [
+            -140,
+            250
+          ],
+          "ankle": [
+            -200,
+            0
+          ]
+        },
+        "bounds_note": "Reported peak limits by anatomical direction, mapped to source signs: hip flexion/extension +/-200; knee flexion -140 and extension +250; ankle plantarflexion -200. These are peak bench capabilities, not all-angle continuous guarantees.",
+        "source_urls": [
+          "https://doi.org/10.1177/0278364920961452",
+          "https://doi.org/10.1186/s12984-021-00955-8"
+        ],
+        "source_ids": [
+          "S15-Bryan2021-emulator"
+        ],
+        "reported_min_torque_bandwidth_Hz": 18,
+        "reported_peak_test_hold_s": 0.25,
+        "reported_available_power_W_lower_bound_per_joint": 4500,
+        "missing": [
+          "portable battery supply",
+          "outdoor operation validation",
+          "full task-specific torque-speed/time/comfort envelope"
+        ],
+        "field_deployment": "offboard motor tethered lab emulator; not portable or a scenic-area deployment candidate"
+      }
+    ]
+  },
+  "sha256": {
+    "joint_model.py": "932ddcb857ac16eb7c0ca0257e3ac904a3f2fb04848c42cd536f045ab15f2847",
+    "check_device_references.py": "2042d2d9b16f71d8ae0a1d45d93b9ef6fef32835201045c1bd58e6619114526d",
+    "device-references.json": "5c34641eae3e568a321c66c94805fd1aefa01317b21013100bcd700341527afa"
+  },
+  "assumptions": "user-approved fixed-shape mass scaling; device-specific mass only in separately named reference cases",
+  "limitation": "peak only, necessary not sufficient; failure rules out these fixed-shape constraints; pass remains conditional"
+}

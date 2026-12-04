@@ -1,0 +1,34 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "code/exo/q3/joint",
+    "-p",
+    "test_joint_model.py",
+    "-v"
+  ],
+  "exit_code": 0,
+  "test_count": 32,
+  "source_curves_exactly_matched": 216,
+  "independent_peak_and_assist_checks": 864,
+  "revision_01_02_numerical_csv_bytes_identical": true,
+  "random_seed": null,
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "versions": {
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.8",
+    "h5py": "3.15.1"
+  },
+  "note": "Version h5py records candidate source inspection only; not used for stair result.",
+  "file_hashes": {
+    "code/exo/q3/joint/joint_model.py": "932ddcb857ac16eb7c0ca0257e3ac904a3f2fb04848c42cd536f045ab15f2847",
+    "code/exo/q3/joint/run_joint.py": "54cc07544a2646147b8bbdfa250b8584701fe2d7512f5e44bbd6d523f55c16af",
+    "code/exo/q3/joint/test_joint_model.py": "825a314d9f0679a52288bbe7c045c2d5901d588c7503b925f4e59304faec2efa",
+    "code/exo/q3/joint/grimmer-2023-templates.json": "eeae87c824a5f34de821d407be28ec18fef2ca96d654b3a9d8b105df5f585898"
+  }
+}

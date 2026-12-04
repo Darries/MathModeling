@@ -1,0 +1,27 @@
+{
+  "experiment_id": "EXO-Q3-001_2026-12-02",
+  "input_status": "constructed target mass cases driven by published unloaded subject-mean kinematics/kinetics",
+  "threshold_Nm": 120,
+  "threshold_source": "problem p1/P09; per-joint/side sagittal absolute peak and strict greater-than approved in chat 2026-12-02",
+  "mass_scaling_approval": "USER-Q3-mass-scaling-2026-12-02",
+  "persons": {
+    "tourist": {
+      "body_mass_kg": 65,
+      "load_kg": 2
+    },
+    "rescue": {
+      "body_mass_kg": 75,
+      "load_kg": 18
+    }
+  },
+  "device_mass_kg": 6.5,
+  "device_mass_source": "reuse confirmed Q1 constructed 4.5 kg hardware + 2 kg battery",
+  "device_distribution_treatment": "approved total-mass scaling only; no calibrated local inertia or separate metabolic position correction applied",
+  "assistance_analysis": "minimum same-axis torque required, no rated actuator capability assumed",
+  "fatigue_feedback": "none; no unapproved moment multiplier or threshold derating",
+  "source_strides": {
+    "right": "A5",
+    "left": "A6"
+  },
+  "route_status": "local literature-condition scenarios, not the shared route"
+}
