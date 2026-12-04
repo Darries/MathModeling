@@ -59,3 +59,7 @@ State：time_s、distance_m、elevation_m、ascent_m、fatigue、battery_Wh、me
 4. 结果按配置/源码哈希归档；作图同时交数据与脚本。公开上传仍需指定文件授权。
 
 本次范围仅程序、配置、说明/协定、地形说明与地形图；实验轨迹、终点表、结果图、原始题目与参考PDF留在本地。q2-dynamics.tex、q3-depletion.tex本次未编辑，不把它们列为已交付。
+
+## Q3断电协议设计更新（2026-12-04）
+
+已确认的全关机、继续穿戴、继承状态与下一平台目标见[断电协议](../q3/depletion/PROTOCOL-2026-12-04.md)；计划字段与函数见[接口设计](../q3/depletion/INTERFACE-DESIGN.md)。目前仅完成设计，重启函数尚未实现，以上Q2首限行为不变。
