@@ -19,7 +19,7 @@ Figure~\ref{fig:q2-terrain} shows the previously established profiles on common 
 
 
 
-The main design contains two personnel scenarios, five terrain profiles, and three initial fatigue values $F_0\in\{0,0.2,0.4\}$, with $C=1$. Four additional cases vary $C$ to 0.8 and 1.2 at T0 and $F_0=0.2$. Battery mass, capacity, efficiency, and recovery parameters are held fixed. Thus the capacity comparison is local rather than a full factorial design.
+The full factorial design crosses two personnel scenarios, five terrain profiles, three initial fatigue values $F_0\in\{0,0.2,0.4\}$, and three capacity scales $C\in\{0.8,1.0,1.2\}$, giving 90 cases. Battery mass, capacity, efficiency, and recovery parameters are held fixed. Capacity changes fatigue accumulation only. All 90 cases were recomputed; the original 34 configurations and their key outputs were reproduced.
 
 
 \subsection{Coupled Fatigue--Battery Model}
@@ -93,38 +93,36 @@ After one rest the user resumes walking unless a stopping event occurs. Insuffic
 
 The run stops at the first $E=0$ or $F=1$ event; a tie within numerical tolerance is recorded separately. Battery depletion during rest truncates that rest. A 48 h protection limit is numerical censoring, not a physiological endurance estimate. The reported height is $H(t_*)$ at the first event.
 
-The shared \texttt{simulate} integrator uses piecewise-frozen walking rates, exact exponential rest updates, and interval truncation at route boundaries, mode changes, and stopping events. A 1 s versus 0.5 s comparison checks stopping classifications and endpoint differences. The 34-case run passed all 544 numerical checks; exported intervals also passed independent bookkeeping checks. These checks address numerical consistency rather than physiological calibration.
+The shared \texttt{simulate} integrator uses piecewise-frozen walking rates, exact exponential rest updates, and interval truncation at route boundaries, mode changes, and stopping events. A 1 s versus 0.5 s comparison checks stopping classifications and endpoint differences. The 90-case run passed all 1440 numerical checks; exported intervals also passed independent bookkeeping checks. These checks address numerical consistency rather than physiological calibration.
 
 
 \subsection{Results and Analysis}
-Across all 34 cases, 13 stopped by battery depletion and 21 by fatigue. In the 30 main cases, all 15 rescue scenarios and the three tourist T4 cases stopped by fatigue; the remaining 12 tourist cases depleted the battery. The additional capacity cases contributed one battery and three fatigue stops. These are constructed conditional predictions.
+Across 90 constructed cases, 33 stopped by battery depletion and 57 by fatigue. The tourist scenarios contain 30 battery and 15 fatigue stops; rescue scenarios contain 3 battery and 42 fatigue stops. In the rescue grid, battery depletion occurs only on T1 at $C=1.2$. These counts describe the selected deterministic cases, not population probabilities.
 
 \begin{q2figure}
-\includegraphics[width=\linewidth]{figures/q2/01-ascent-and-stop.pdf}
-\caption{Cumulative ascent for the 30 main cases. Bar colors identify initial fatigue; triangles mark fatigue-limit stops, and unmarked bars indicate battery depletion.}\label{fig:q2-comparison}
+\includegraphics[width=\linewidth]{figures/q2/factorial90-ascent.pdf}
+\caption{Cumulative ascent across all 90 cases. Rows separate personnel scenarios; columns separate initial fatigue. Each panel crosses terrain and capacity. Cell values are rounded metres; E and F denote battery depletion and fatigue-limit stops. All panels share one color scale.}\label{fig:q2-comparison}
 \end{q2figure}
 
-
-At T0 and $F_0=0.2$, the tourist scenario reaches 4038.71 m in 11.121 h and depletes its battery; the rescue scenario reaches 825.44 m in 1.953 h and stops by fatigue. At T4 with the same initial fatigue, the tourist scenario reaches 2925.79 m before fatigue reaches its limit. These differences describe the specified mass and rest conditions, not general tourist or rescue capability.
+For the $C=1$ slice, at T0 and $F_0=0.2$, the tourist scenario reaches 4038.71 m in 11.121 h and depletes its battery; the rescue scenario reaches 825.44 m in 1.953 h and stops by fatigue. At T4 with the same initial fatigue, the tourist scenario reaches 2925.79 m before fatigue reaches its limit. These differences describe the specified mass and rest conditions, not general tourist or rescue capability.
 
 \begin{q2figure}
 \includegraphics[width=0.82\linewidth]{figures/q2/02-state-trajectories.pdf}
-\caption{Representative fatigue and battery trajectories. Shaded intervals indicate rest. Fatigue reference lines mark 0.8 and the stopping limit 1. Each endpoint marks the run termination, not necessarily a limit of that plotted variable.}\label{fig:q2-trajectories}
+\caption{Representative fatigue and battery trajectories at $C=1$ and $F_0=0.2$. Shaded intervals indicate rest. Fatigue reference lines mark 0.8 and the stopping limit 1. Each endpoint marks the run termination, not necessarily a limit of that plotted variable.}\label{fig:q2-trajectories}
 \end{q2figure}
 
 
 The T0 tourist example approaches repeated fatigue cycles and eventually depletes its battery. For the T4 tourist example, successive pre-rest fatigue peaks rise until the fatigue limit is reached despite seven rests. Initial fatigue need not produce a monotonic ascent ranking: it can alter the discrete platform-rest decisions. Such reversals reflect the policy and must not be interpreted as a benefit of starting more fatigued.
 
 
-\subsection{Uncertainty and Local Sensitivity}
+\subsection{Uncertainty and Factorial Sensitivity}
 The predictions depend on three main sources of uncertainty: initial endurance, physiological parameters, and the idealized terrain and rest protocol. Initial fatigue $F_0$ and capacity scale $C$ describe different aspects of the user: $F_0$ sets the departure state, whereas $C$ changes fatigue accumulation during walking. Neither is a measured population distribution here. Consequently, the scenario results do not define probabilities or confidence intervals.
 
-At T0 and $F_0=0.2$, varying $C$ from 0.8 to 1.2 changes the tourist prediction from 1375.74 to 4070.59 m, with the stopping cause switching from fatigue to battery depletion. The corresponding rescue predictions range from 777.47 to 2201.18 m and remain fatigue-limited. This local comparison shows that endurance assumptions can affect both reachable height and the active constraint; it does not establish robustness to all physiological parameters.
+At T0 and $F_0=0.2$, varying $C$ from 0.8 to 1.2 changes the tourist prediction from 1375.74 to 4070.59 m, with the stopping cause switching from fatigue to battery depletion. The corresponding rescue predictions range from 777.47 to 2201.18 m and remain fatigue-limited. This slice of the factorial grid shows that endurance assumptions can affect both reachable height and the active constraint; it does not establish robustness to all physiological parameters.
 
-\begin{q2figure}
-\includegraphics[width=0.64\linewidth]{figures/q2/03-capacity-sensitivity.pdf}
-\caption{Local capacity-scale sensitivity at T0 and $F_0=0.2$. Circles denote battery depletion and triangles denote fatigue-limit stops.}\label{fig:q2-capacity}
-\end{q2figure}
+The fixed platform-rest policy can produce non-monotonic responses. For rescue on T2 at $F_0=0.4$, increasing $C$ from 1.0 to 1.2 reduces predicted ascent from 1052.58 to 824.02 m. Decision logs show three rests in the former case and only one in the latter: the lower-capacity case rests early at the first platform, whereas the higher-capacity case postpones rest until fatigue is close to its limit. One fixed-duration rest then fails to restore enough endurance for the next platform. This reversal exposes a policy effect and should not be interpreted as a physiological disadvantage of greater capacity.
+
+
 
 
 

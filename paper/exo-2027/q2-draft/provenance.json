@@ -1,13 +1,13 @@
 {
   "baseline_commit": "a75a7bffdae6eef9a6b242e44a4b9c0729f4744b",
-  "case_count": 34,
+  "case_count": 90,
   "stops": {
-    "battery_depleted": 13,
-    "fatigue_limit": 21
+    "battery_depleted": 33,
+    "fatigue_limit": 57
   },
-  "checks_passed": 544,
-  "checks_total": 544,
-  "source_run": "C:/Users/18801/Documents/Codex/Q2-test-20261204-full34",
+  "checks_passed": 1440,
+  "checks_total": 1440,
+  "source_run": "C:\\Users\\18801\\Documents\\Codex\\Q2-factorial90-20261204",
   "excluded": "intermediate-rest comparisons; raw trajectories; private PDFs",
   "files": {
     "sections\\q2-dynamics.tex": "babca44e2171ed4110f199dbbf136ba33aa9fa2f3b5e834764173ffcb58a84b0",
@@ -15,10 +15,14 @@
     "figures\\q2\\02-state-trajectories.pdf": "7dccddd1d9606d5ca1a6320a9df3c1fc7539912693dc6859e4fe0bca5f975ef3",
     "figures\\q2\\03-capacity-sensitivity.pdf": "f109dc7672842095f714b5568360e433d5f8d297c67b57d09c952c28a62c89d1",
     "figures\\q2\\terrain-route-comparison.pdf": "6cf4e729192bef63f2de6b324d94000cd6b330ebd317150faf67977c5fa4d6b4",
-    "sections/q2-dynamics.tex": "a278f7332ceb335dff3f3cbd9b3d5c9d633cd4da41a8abe686b13a58bd6a8ac8",
+    "sections/q2-dynamics.tex": "47bf4f3615f33a9f0580fcc440dfd2187a221b048cfaf7757d40c15042aeafe1",
     "figures/q2/fatigue-feedback.pdf": "09d32d2057aa7ba75364a6a91be4b7ba384ee77fd3ed5597087c8d1755af7155",
     "figures/q2/fatigue-feedback.png": "b441cda891e4146f2de7144b619214b2543fab2fa94b9d41f10087aa43c4be39",
     "figures/q2/fatigue-feedback.svg": "edf857165f5e171e3cefe7338e8ec4e792741ee057009cbdc3afcc1f585701a8",
-    "q2-draft/draw_feedback.py": "0a04ee40e8b7236c98f6cce33e48e1d546fbeff08902d0c3d6e5b2aaf0c17842"
-  }
+    "q2-draft/draw_feedback.py": "0a04ee40e8b7236c98f6cce33e48e1d546fbeff08902d0c3d6e5b2aaf0c17842",
+    "figures/q2/factorial90-ascent.pdf": "c215f4f2f89724aa2c21f78c21e0954a9bdd5e14db2bf004f86e49f3598c9bed"
+  },
+  "previous34_reproduced": true,
+  "figure_script": "code/exo/q2/plot_factorial_heatmap.py",
+  "figure_script_sha256": "9f63cf7de240a4efe48c23573aedee06d6ca7758430b09b6a54bd71b48b3da3f"
 }
