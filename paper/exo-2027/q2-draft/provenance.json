@@ -1,0 +1,20 @@
+{
+  "baseline_commit": "a75a7bffdae6eef9a6b242e44a4b9c0729f4744b",
+  "case_count": 34,
+  "stops": {
+    "battery_depleted": 13,
+    "fatigue_limit": 21
+  },
+  "checks_passed": 544,
+  "checks_total": 544,
+  "source_run": "C:/Users/18801/Documents/Codex/Q2-test-20261204-full34",
+  "excluded": "intermediate-rest comparisons; raw trajectories; private PDFs",
+  "files": {
+    "sections\\q2-dynamics.tex": "babca44e2171ed4110f199dbbf136ba33aa9fa2f3b5e834764173ffcb58a84b0",
+    "figures\\q2\\01-ascent-and-stop.pdf": "aeef7b22de423c7b9aea6b48c062f644e8b728f1199665061df49ef278d41530",
+    "figures\\q2\\02-state-trajectories.pdf": "7dccddd1d9606d5ca1a6320a9df3c1fc7539912693dc6859e4fe0bca5f975ef3",
+    "figures\\q2\\03-capacity-sensitivity.pdf": "f109dc7672842095f714b5568360e433d5f8d297c67b57d09c952c28a62c89d1",
+    "figures\\q2\\terrain-route-comparison.pdf": "6cf4e729192bef63f2de6b324d94000cd6b330ebd317150faf67977c5fa4d6b4",
+    "sections/q2-dynamics.tex": "12a415ed8a74444af7b2298d4f59fe36814e53d6662fa9f779af6ed669a68880"
+  }
+}
