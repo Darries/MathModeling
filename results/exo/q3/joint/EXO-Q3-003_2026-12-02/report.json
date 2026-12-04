@@ -1,0 +1,14 @@
+{
+  "rows": 240,
+  "summary_rows": 12,
+  "source_doi": "10.6084/m9.figshare.14558184.v1",
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "matplotlib": "3.10.8",
+  "sha256": {
+    "ramps-5deg-templates.json": "e9fe4a351ee72c986c086fa6ff78eea4ebe130340d3571bece5de1438b757060",
+    "joint-cases.json": "f9282272bda42b538645136d7a38d3193f2cf59102fc923fd8a3a6f29fc8eb5b",
+    "run_ramp_reference.py": "bb8591d1097b87cbe09958db0f4f3ca73cddf77fb8c09902d279cd307edff419",
+    "joint_model.py": "932ddcb857ac16eb7c0ca0257e3ac904a3f2fb04848c42cd536f045ab15f2847"
+  }
+}

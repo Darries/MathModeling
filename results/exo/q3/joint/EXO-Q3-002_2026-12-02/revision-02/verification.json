@@ -1,0 +1,7 @@
+{
+  "device_rows_verified": 1296,
+  "summary_rows_verified": 54,
+  "revision_01_02_same_values": true,
+  "check": "endpoint distance to constant torque interval",
+  "scope": "amplitude-only algebra, with source template mass scaling"
+}

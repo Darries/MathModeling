@@ -1,2 +1,106 @@
-\subsection{Joint torque and overload}
-\pending{Define joint-specific torque independently of mean metabolic power; report peak torque, threshold evidence, and exceedance duration.}
+% Q3 joint module draft, 2026-12-02; owner A. Not the complete Q3 risk synthesis.
+\subsection{Joint torque and overload}\label{sec:q3-joint}
+\subsubsection{Quantity, evidence and approved scope}
+We evaluate the sagittal-plane net biological moment separately for the left and right hip, knee and ankle. On 2 December 2026, the user approved comparing the absolute moment at each joint and side with the problem's reference threshold $T_j=120\ \mathrm{N\,m}$; equality is not classified as overload. This is a problem-specific screening rule, not a universal injury threshold. Net moment does not identify individual muscle forces, co-contraction or joint contact pressure.
+
+Let $D_{j\ell}(t)$ be the total moment required at joint $j$, side $\ell$, with body, backpack and device mass accounted for once. Let $u_{j\ell}(t)$ be the delivered exoskeleton interaction moment in the same axis, sign convention and synchronized clock. Then
+\begin{equation}\label{eq:q3-sharing}
+H_{j\ell}(t)=D_{j\ell}(t)-u_{j\ell}(t).
+\end{equation}
+This separation follows joint-level exosuit analyses.\footnote{Panizzolo et al. (2016), \href{https://doi.org/10.1186/s12984-016-0150-9}{doi:10.1186/s12984-016-0150-9}, Methods: Joints kinematics and kinetics; Biological joint work.} Hip assistance cannot be subtracted from knee demand, and motor-shaft torque is not automatically the delivered joint torque. Total demand must be evaluated for the assisted motion; subtracting assistance from an unassisted trajectory assumes that motion and contact loading are unchanged.
+
+Inverse dynamics would obtain $D$ from segment masses and inertias, joint motion and external loads. A planar Newton--Euler reference implementation is provided and checked on analytical fixtures; no target-subject OpenSim run was performed. Mean metabolic power, the Q1 mapping reference $0.41$, and average device output $20\ \mathrm W$ do not determine peak joint moment. In particular, nonzero static moment can coexist with zero mechanical power.
+
+\subsubsection{Literature-template estimate}
+The user separately approved a fixed-shape, total-carried-mass approximation. For an unloaded, body-mass-normalized source curve $c_{j\ell}(t)$ in $\mathrm{N\,m/kg}$, we use
+\begin{equation}\label{eq:q3-template}
+D_{j\ell}(t)=(m+L+D_{\mathrm{dev}})c_{j\ell}(t).
+\end{equation}
+Equation~\eqref{eq:q3-template} is an approved scenario approximation. It differs from the normalization in the source study and does not validate the response to backpack load. It retains the source movement and does not resolve local device inertia, postural adaptation or fatigue-induced gait changes. No additional metabolic mass-position term in watts is added to moment in newton metres.
+
+We extracted the actual numerical S1/S2/S3 Data of Grimmer et al. (2023), using only the MATLAB \texttt{data} variable.\footnote{Grimmer, Zeiss, Weigand and Zhao (2023), \href{https://doi.org/10.1371/journal.pone.0294161}{doi:10.1371/journal.pone.0294161}, Methods and S1/S2/S3 Data; Darmstadt dataset \href{https://doi.org/10.48328/tudatalib-1182}{doi:10.48328/tudatalib-1182}, Documentation v1.0 (25 May 2023), pp.~3--6 and 18--24. Data attribution and file hashes accompany the extracted templates.} Twelve healthy young men walked barefoot at preferred pace. Riser heights were $0.10$, $0.17$ and $0.24\ \mathrm m$, with a $0.29\ \mathrm m$ tread. The source ascent references A5 and A6 correspond to the right and left sides, respectively. Positive signs denote hip flexion, knee extension and ankle dorsiflexion.
+
+Each curve is a subject mean over trials, with 100 source samples. We place these samples uniformly over that subject's reported mean stride duration, and use an explicit piecewise-linear representation. We do not reconstruct discarded trials or call a subject-mean peak a maximum single-stride observation. The $216$ curves comprise three geometries, twelve source subjects, two sides and three joints. Two target mass cases and two mass states yield $864$ estimates: tourist $65+2\ \mathrm{kg}$, rescue $75+18\ \mathrm{kg}$; device mass is zero or the Q1 constructed $6.5\ \mathrm{kg}$.
+
+\subsubsection{Overload metrics and assistance feasibility}
+For each observed interval $\mathcal I$, we report
+\begin{align}
+H^{\mathrm{pk}}_{j\ell}&=\max_{t\in\mathcal I}|H_{j\ell}(t)|,
+&e^{\mathrm{pk}}_{j\ell}&=(H^{\mathrm{pk}}_{j\ell}-T_j)_+,\\
+t^{\mathrm{exc}}_{j\ell}&=\int_{\mathcal I}\mathbf1_{\{|H_{j\ell}(t)|>T_j\}}\,dt,
+&A^{\mathrm{exc}}_{j\ell}&=\int_{\mathcal I}(|H_{j\ell}(t)|-T_j)_+\,dt.
+\end{align}
+Here $(x)_+=\max(x,0)$. The excess integral has units $\mathrm{N\,m\,s}$ and is a severity descriptor, not an injury probability. Both positive and negative threshold crossings are inserted before integration. Missing-data gaps are rejected. A sampled/piecewise-linear peak need not capture the true intersample peak; one-cycle coverage does not establish full-route exposure. Joint and side durations are not summed as if simultaneous intervals were disjoint.
+
+The instantaneous admissible assist set is
+\begin{equation}\label{eq:q3-feasible}
+\mathcal U_{j\ell}(t)=
+[D_{j\ell}(t)-T_j,D_{j\ell}(t)+T_j]
+\cap[\underline u_{j\ell}(t),\overline u_{j\ell}(t)].
+\end{equation}
+The second interval must represent actual actuator coverage, torque--speed capability, battery state and any imposed power, phase or rate restriction. An unactuated joint has bounds $[0,0]$. If the intersection is empty, no admissible moment satisfies this screening constraint at that time. If nonempty, projecting zero onto the intersection gives the minimum-magnitude pointwise assist. This does not prove horizon-wide feasibility with rate or battery coupling.
+
+Without actuator bounds, the algebraic minimum is
+\begin{equation}\label{eq:q3-ideal}
+u^*_{j\ell}(t)=\operatorname{sgn}(D_{j\ell}(t))
+(|D_{j\ell}(t)|-T_j)_+.
+\end{equation}
+Clipping the human moment to $[-T_j,T_j]$ by this construction describes required assistance, not achieved device performance. If $u^*_{j\ell}\dot q_{j\ell}<0$, negative mechanical work is required and Q1's positive-power-only assistance assumption is insufficient. Motor and thermal capability are also needed for static holding moments. A device's average positive power cannot replace these constraints.
+
+\subsubsection{Conditional results and sensitive parameters}
+Table~\ref{tab:q3-joint} summarizes the $0.17\ \mathrm m$ source stair with worn, zero-assistance mass. For each source subject we first select the larger left/right peak, then summarize the twelve template peaks. Reported ranges describe these templates; they are neither confidence intervals nor a target-population distribution.
+\begin{table}[htbp]\centering\small
+\caption{Assumption-based worn, zero-assist peak moments: median [minimum, maximum], in $\mathrm{N\,m}$; source riser/tread $0.17/0.29\ \mathrm m$, preferred pace.}\label{tab:q3-joint}
+\begin{tabular}{lcc}\toprule
+Joint & Tourist & Rescue\\\midrule
+Hip & $54.02\ [38.64,69.11]$ & $73.13\ [52.30,93.56]$\\
+Knee & $72.19\ [55.33,94.16]$ & $97.73\ [74.91,127.47]$\\
+Ankle & $119.90\ [95.74,140.41]$ & $162.31\ [129.61,190.08]$\\\bottomrule
+\end{tabular}\end{table}
+
+The ankle is the most demanding joint in this template comparison. The tourist median near $120$ does not rule out exceedance among the templates; the rescue knee also has a maximum above threshold despite a median below it. For the rescue ankle, the median pointwise peak-assist requirement is $42.31\ \mathrm{N\,m}$; covering the largest peak in this finite template set requires at least $70.08\ \mathrm{N\,m}$ in the relevant ankle direction and phase, before additional margins or actuator constraints. The fixed S01/A6-left example has a $156.09\ \mathrm{N\,m}$ peak and $0.1134\ \mathrm s$ of estimated exceedance in its mean cycle. These are scenario outputs, not measured target-user performance.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/q3/joint/peak-threshold.pdf}
+\caption{Joint peaks versus the problem threshold. Points are medians over twelve source subject-mean templates after selecting each template's larger side; whiskers are minimum--maximum. All mass-transferred cases are assumption-based.}\label{fig:q3-peak}
+\end{figure}
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/q3/joint/assist-required.pdf}
+\caption{Minimum peak assistance required by the algebraic moment constraint. Actual actuator feasibility is unknown. The median of individual excesses need not equal the positive excess of the median peak.}\label{fig:q3-assist}
+\end{figure}
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/q3/joint/waveform-reference.pdf}
+\caption{A fixed source-template illustration for the rescue mass case. The dashed clipped trajectory is an unconstrained algebraic reference, not a measured active-device result.}\label{fig:q3-waveform}
+\end{figure}
+
+For fixed source shape, the peak sensitivity to an added kilogram is $\max_t|c_{j\ell}(t)|\ \mathrm{N\,m/kg}$, and the unassisted added-load boundary is
+\begin{equation}
+L_{\mathrm{crit},j\ell}=\frac{T_j}{\max_t|c_{j\ell}(t)|}-m-D_{\mathrm{dev}}.
+\end{equation}
+The larger rescue peaks partly follow by construction from the approved mass scaling; they are not independent evidence of a population difference. Joint waveform, geometry, cadence, load, delivered assist timing and actuator coverage can change the overload assessment. Fatigue is not silently multiplied into moment or used to lower the threshold.
+
+\subsubsection{Public device references and the distinction between power and coverage}
+We separately inspected manufacturer information and original device papers, without replacing the confirmed $6.5\ \mathrm{kg}$ Q1 case. The Hypershell X Pro S is a hip-assist product with a reported worn mass of $2.585\ \mathrm{kg}$ and a maximum motor torque of $18\ \mathrm{N\,m}$; that motor figure is not a verified joint-end torque--speed envelope.\footnote{Hypershell manufacturer product page and November 2026 specification comparison; \href{https://hypershell.tech/en-us/blogs/news/hypershell-black-friday-2026-get-ready-for-the-deals}{manufacturer specifications}, checked 2 December 2026.} Under fixed motion it provides no direct knee or ankle moment subtraction; no unverified hip torque is credited in our reference calculation.
+
+Mooney et al.'s autonomous ankle prototype has a total mass of $4.0\ \mathrm{kg}$ and reports an approximately $120\ \mathrm{N\,m}$ plantarflexion torque increase over $50\ \mathrm{ms}$, with push-off initiated at $43\%$ of gait.\footnote{Mooney, Rouse and Herr (2014), \href{https://doi.org/10.1186/1743-0003-11-80}{doi:10.1186/1743-0003-11-80}, exoskeleton design/control and actuator testing. The authors estimated average bilateral positive power of $23\pm2\ \mathrm W$ from a calibrated actuator model.} We use $[-120,0]\ \mathrm{N\,m}$ as an optimistic ankle-amplitude reference. Its hip and knee limits are zero. Continuous torque and stair-specific tracking are unverified.
+
+Bryan et al.'s laboratory hip--knee--ankle emulator reports $200\ \mathrm{N\,m}$ for hip flexion/extension and ankle plantarflexion, $250\ \mathrm{N\,m}$ for knee extension and $140\ \mathrm{N\,m}$ for knee flexion. The worn end effector is $13.5\ \mathrm{kg}$ and is driven by offboard motors.\footnote{Bryan et al., \href{https://doi.org/10.1177/0278364920961452}{doi:10.1177/0278364920961452}, design and benchtop experiments, Fig.~19; \href{https://doi.org/10.1186/s12984-021-00955-8}{doi:10.1186/s12984-021-00955-8}, Exoskeleton hardware. Maximum-torque tests used $0.25\ \mathrm s$ pulses on a rigid stand; reported speed/power capabilities include estimates from motor specifications.} It is a laboratory comparator, not an autonomous scenic-area product. Peak torque is not a human comfort limit, and a no-load speed must not be combined with peak torque as a simultaneously available operating point.
+
+In the separately named source-device reference cases, each device's own reported mass enters Eq.~\eqref{eq:q3-template}. The $0.17/0.29\ \mathrm m$ rescue case gives maximum knee/ankle reference peaks of $122.46/182.60\ \mathrm{N\,m}$ with hip-only assistance credited as above. The ankle-only prototype's relaxed amplitude screen can cover the ankle requirement but leaves a knee peak of $124.27\ \mathrm{N\,m}$. The whole-leg emulator passes the relaxed amplitude inequalities for these templates, while its torque--speed, phase, thermal, comfort and outdoor battery feasibility remain unverified. Thus neither a large power advertisement nor sufficient torque at the wrong joint resolves the joint constraint.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/q3/joint/device-reference-screen.pdf}
+\caption{Separate public device references, using each device's reported worn mass. Residual peaks follow minimum-required assistance within optimistic amplitude bounds, saturating when infeasible. Passing is only a necessary amplitude screen; the figure is not observed device performance or a field-safety certification.}\label{fig:q3-device}
+\end{figure}
+
+\subsubsection{Coverage and handoff}
+The code exposes \texttt{joint\_risk} and the feasibility interval to the risk integrator. It must receive synchronized gait-level histories from, or mapped to, Q2. The shared $h=0.15\ \mathrm m$, $d=0.30\ \mathrm m$, $60/80$ risers/min cases do not match these source geometries and preferred speeds; no transfer to them is silently performed. Only $24$ of the $72$ source side/subject timing cases lie within Q1's current stair vertical-speed interpolation interval. A valid Q3 kinetic source therefore does not establish a valid Q1 energy call. The high stair condition is a literature benchmark extension, not a $30^\circ$ ramp prediction.
+
+For the shared $5^\circ$, $1\ \mathrm{m/s}$ ramp input, we independently extracted the sagittal (X) moments from the matching Reznick treadmill data.\footnote{Reznick et al. (2021), \href{https://doi.org/10.1038/s41597-021-01057-9}{doi:10.1038/s41597-021-01057-9}, Data Records and official README, \href{https://doi.org/10.6084/m9.figshare.14558184.v1}{Normalized Dataset v1, CC0}. See the Vicon Plug-in Gait Reference Guide, p.~45, for sagittal components.} The side code comes from the stride metadata. We averaged the phase-normalized X traces within each subject and side using $462$ of $463$ source strides, excluding one stride with a missing component. The source sign is retained for absolute-peak screening. Under the same approved mass transfer, worn zero-assist ankle peak medians were $129.88$ and $175.83\ \mathrm{N\,m}$ for the tourist and rescue scenarios. Their maxima were $142.53$ and $192.95\ \mathrm{N\,m}$, respectively. These are summaries of ten source subject means (larger side first), with no active device effect inferred.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.90\linewidth]{figures/q3/joint/ramp-peak-threshold.pdf}
+\caption{Matched $5^\circ$ treadmill-source condition at $1\ \mathrm{m/s}$. The points and whiskers summarize the median and range of ten subject-mean templates under the approved mass scaling.}\label{fig:q3-ramp}
+\end{figure}
+
+The source does not cover $15/25/30^\circ$ ramp kinetics. The target device's torque--speed/rate limits, negative-work capability and synchronized moments remain unverified. For Q2 integration, retain worn mass and set actual active assistance to zero upon depletion. If the assist interval is empty, mark the state infeasible and screen alternative supported load or terrain conditions before continuing the simulation. The three-risk priority and full-route fatigue/depletion synthesis remain with the other Q3 modules.

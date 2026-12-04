@@ -1,0 +1,846 @@
+{
+  "schema": 3,
+  "source": "<TASK_ROOT>\\work\\q3-joint-review\\repo\\paper\\exo-2027\\main.tex",
+  "jobname": "main",
+  "source_sha256": "a291fba067aeaa257d60f02dfd562ca0b5dbf34bb66c83b08d642b79059f4817",
+  "engine": "xelatex",
+  "backend": null,
+  "requested_passes": 5,
+  "output": "<TASK_ROOT>\\work\\q3-joint-review\\build-full-03",
+  "steps": [
+    {
+      "command": [
+        "E:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+        "-no-shell-escape",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-jobname=main",
+        "-output-directory=<TASK_ROOT>\\work\\q3-joint-review\\build-full-03",
+        "./main.tex"
+      ],
+      "cwd": "<TASK_ROOT>\\work\\q3-joint-review\\repo\\paper\\exo-2027",
+      "exit_code": 0,
+      "name": "engine-01",
+      "tool": "xelatex",
+      "timed_out": false,
+      "transcript": "logs/engine-01.txt",
+      "log": "logs/engine-01.log",
+      "recorder": "logs/engine-01.fls",
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "log_line": 536,
+          "message": "Package hyperref Warning: Rerun to get /PageLabels entry."
+        },
+        {
+          "severity": "warning",
+          "log_line": 574,
+          "message": "LaTeX Warning: Reference `fig:q1-three-states' on page 6 undefined on input lin"
+        },
+        {
+          "severity": "warning",
+          "log_line": 591,
+          "message": "LaTeX Warning: Reference `eq:q3-template' on page 9 undefined on input line 19."
+        },
+        {
+          "severity": "warning",
+          "log_line": 596,
+          "message": "LaTeX Warning: Reference `tab:q3-joint' on page 10 undefined on input line 51."
+        },
+        {
+          "severity": "warning",
+          "log_line": 607,
+          "message": "LaTeX Warning: Reference `eq:q3-template' on page 13 undefined on input line 89"
+        },
+        {
+          "severity": "warning",
+          "log_line": 645,
+          "message": "LaTeX Warning: There were undefined references."
+        },
+        {
+          "severity": "warning",
+          "log_line": 648,
+          "message": "LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right."
+        },
+        {
+          "severity": "warning",
+          "log_line": 651,
+          "message": "Package rerunfilecheck Warning: File `main.out' has changed."
+        }
+      ]
+    },
+    {
+      "command": [
+        "E:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+        "-no-shell-escape",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-jobname=main",
+        "-output-directory=<TASK_ROOT>\\work\\q3-joint-review\\build-full-03",
+        "./main.tex"
+      ],
+      "cwd": "<TASK_ROOT>\\work\\q3-joint-review\\repo\\paper\\exo-2027",
+      "exit_code": 0,
+      "name": "engine-02",
+      "tool": "xelatex",
+      "timed_out": false,
+      "transcript": "logs/engine-02.txt",
+      "log": "logs/engine-02.log",
+      "recorder": "logs/engine-02.fls",
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "log_line": 633,
+          "message": "LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right."
+        }
+      ]
+    },
+    {
+      "command": [
+        "E:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+        "-no-shell-escape",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-jobname=main",
+        "-output-directory=<TASK_ROOT>\\work\\q3-joint-review\\build-full-03",
+        "./main.tex"
+      ],
+      "cwd": "<TASK_ROOT>\\work\\q3-joint-review\\repo\\paper\\exo-2027",
+      "exit_code": 0,
+      "name": "engine-03",
+      "tool": "xelatex",
+      "timed_out": false,
+      "transcript": "logs/engine-03.txt",
+      "log": "logs/engine-03.log",
+      "recorder": "logs/engine-03.fls",
+      "diagnostics": []
+    }
+  ],
+  "status": "success",
+  "pdf": "main.pdf",
+  "diagnostics": [],
+  "failure": null,
+  "until_stable": true,
+  "require_resolved": true,
+  "auxiliary_stable": true,
+  "rerun_requested": false,
+  "unresolved_references": false,
+  "source_unchanged": true,
+  "failed_step": null,
+  "diagnostic_step": "engine-03",
+  "local_inputs": [
+    {
+      "path": "figures/q1/baseline-draft-v2.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "3074cec4f933d177fbf8154ccaa14f898e7f4f56a9ea7c2e7af067cb83d3a6a7",
+          "size": 50993,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "3074cec4f933d177fbf8154ccaa14f898e7f4f56a9ea7c2e7af067cb83d3a6a7",
+          "size": 50993,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "3074cec4f933d177fbf8154ccaa14f898e7f4f56a9ea7c2e7af067cb83d3a6a7",
+          "size": 50993,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "3074cec4f933d177fbf8154ccaa14f898e7f4f56a9ea7c2e7af067cb83d3a6a7",
+          "size": 50993,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "figures/q1/three-states-draft-v2.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "b543429ca7177e8b0677665d7eecb575320827555954b18e733bcb032f7a3108",
+          "size": 51923,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "b543429ca7177e8b0677665d7eecb575320827555954b18e733bcb032f7a3108",
+          "size": 51923,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "b543429ca7177e8b0677665d7eecb575320827555954b18e733bcb032f7a3108",
+          "size": 51923,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "b543429ca7177e8b0677665d7eecb575320827555954b18e733bcb032f7a3108",
+          "size": 51923,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "figures/q1/threshold-and-electric-draft-v2.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "93797346964e4950dc374c021d9bb7df13d76f52ccf84e167008a599fb53e78d",
+          "size": 33198,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "93797346964e4950dc374c021d9bb7df13d76f52ccf84e167008a599fb53e78d",
+          "size": 33198,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "93797346964e4950dc374c021d9bb7df13d76f52ccf84e167008a599fb53e78d",
+          "size": 33198,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "93797346964e4950dc374c021d9bb7df13d76f52ccf84e167008a599fb53e78d",
+          "size": 33198,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "figures/q3/joint/assist-required.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "f28cba10100b2171a813308a55bc552ff640587439f225355c672c0fd4b05bed",
+          "size": 39892,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "f28cba10100b2171a813308a55bc552ff640587439f225355c672c0fd4b05bed",
+          "size": 39892,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "f28cba10100b2171a813308a55bc552ff640587439f225355c672c0fd4b05bed",
+          "size": 39892,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "f28cba10100b2171a813308a55bc552ff640587439f225355c672c0fd4b05bed",
+          "size": 39892,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "figures/q3/joint/device-reference-screen.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "ad283b9e7cc752481cc823ae7eb02f8a6ab33dcf5dc51a3529c63ca1fe7ef57b",
+          "size": 35344,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "ad283b9e7cc752481cc823ae7eb02f8a6ab33dcf5dc51a3529c63ca1fe7ef57b",
+          "size": 35344,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "ad283b9e7cc752481cc823ae7eb02f8a6ab33dcf5dc51a3529c63ca1fe7ef57b",
+          "size": 35344,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "ad283b9e7cc752481cc823ae7eb02f8a6ab33dcf5dc51a3529c63ca1fe7ef57b",
+          "size": 35344,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "figures/q3/joint/peak-threshold.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "b7e55610d02a952285f73e572e5253ec8126fb225e39ccfdde59462f324d026d",
+          "size": 39085,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "b7e55610d02a952285f73e572e5253ec8126fb225e39ccfdde59462f324d026d",
+          "size": 39085,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "b7e55610d02a952285f73e572e5253ec8126fb225e39ccfdde59462f324d026d",
+          "size": 39085,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "b7e55610d02a952285f73e572e5253ec8126fb225e39ccfdde59462f324d026d",
+          "size": 39085,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "figures/q3/joint/ramp-peak-threshold.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "a301a06beb4577a445fcdd4ccb21dd137243f2d90de533caeab3b58a5d68da04",
+          "size": 43017,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "a301a06beb4577a445fcdd4ccb21dd137243f2d90de533caeab3b58a5d68da04",
+          "size": 43017,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "a301a06beb4577a445fcdd4ccb21dd137243f2d90de533caeab3b58a5d68da04",
+          "size": 43017,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "a301a06beb4577a445fcdd4ccb21dd137243f2d90de533caeab3b58a5d68da04",
+          "size": 43017,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "figures/q3/joint/waveform-reference.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "9917c4e33cd5384a698d09a85626684372f4dd9d6013c524bb54ae2cab2e85a1",
+          "size": 36025,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "9917c4e33cd5384a698d09a85626684372f4dd9d6013c524bb54ae2cab2e85a1",
+          "size": 36025,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "9917c4e33cd5384a698d09a85626684372f4dd9d6013c524bb54ae2cab2e85a1",
+          "size": 36025,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "9917c4e33cd5384a698d09a85626684372f4dd9d6013c524bb54ae2cab2e85a1",
+          "size": 36025,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "main.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "a291fba067aeaa257d60f02dfd562ca0b5dbf34bb66c83b08d642b79059f4817",
+          "size": 1384,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "a291fba067aeaa257d60f02dfd562ca0b5dbf34bb66c83b08d642b79059f4817",
+          "size": 1384,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "a291fba067aeaa257d60f02dfd562ca0b5dbf34bb66c83b08d642b79059f4817",
+          "size": 1384,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "a291fba067aeaa257d60f02dfd562ca0b5dbf34bb66c83b08d642b79059f4817",
+          "size": 1384,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/00-abstract.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "af95b9269e9a12421ec033a8c7893f2a79e81410d884689064b0b28a7335e948",
+          "size": 457,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "af95b9269e9a12421ec033a8c7893f2a79e81410d884689064b0b28a7335e948",
+          "size": 457,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "af95b9269e9a12421ec033a8c7893f2a79e81410d884689064b0b28a7335e948",
+          "size": 457,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "af95b9269e9a12421ec033a8c7893f2a79e81410d884689064b0b28a7335e948",
+          "size": 457,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/01-scope.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "03f6144ccc292f3273717edf213b749a56f85770e01ba9fb48efb0bbf97fe870",
+          "size": 1512,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "03f6144ccc292f3273717edf213b749a56f85770e01ba9fb48efb0bbf97fe870",
+          "size": 1512,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "03f6144ccc292f3273717edf213b749a56f85770e01ba9fb48efb0bbf97fe870",
+          "size": 1512,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "03f6144ccc292f3273717edf213b749a56f85770e01ba9fb48efb0bbf97fe870",
+          "size": 1512,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/02-models.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "a4fc23f196a7f0b3e2ec16ea085dc5f40bc96254828722e68a26e2bdf8e3ff4f",
+          "size": 114,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "a4fc23f196a7f0b3e2ec16ea085dc5f40bc96254828722e68a26e2bdf8e3ff4f",
+          "size": 114,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "a4fc23f196a7f0b3e2ec16ea085dc5f40bc96254828722e68a26e2bdf8e3ff4f",
+          "size": 114,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "a4fc23f196a7f0b3e2ec16ea085dc5f40bc96254828722e68a26e2bdf8e3ff4f",
+          "size": 114,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/03-validation.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "8108b0047f1944e0d1f1a821d161ac29046931211a76d12153b3239480952e1f",
+          "size": 700,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "8108b0047f1944e0d1f1a821d161ac29046931211a76d12153b3239480952e1f",
+          "size": 700,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "8108b0047f1944e0d1f1a821d161ac29046931211a76d12153b3239480952e1f",
+          "size": 700,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "8108b0047f1944e0d1f1a821d161ac29046931211a76d12153b3239480952e1f",
+          "size": 700,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/04-conclusion.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "3fa8c4406ba9d13bad2a8a15ce17acd67d6ef28839781ceea7b9a5c058348830",
+          "size": 211,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "3fa8c4406ba9d13bad2a8a15ce17acd67d6ef28839781ceea7b9a5c058348830",
+          "size": 211,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "3fa8c4406ba9d13bad2a8a15ce17acd67d6ef28839781ceea7b9a5c058348830",
+          "size": 211,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "3fa8c4406ba9d13bad2a8a15ce17acd67d6ef28839781ceea7b9a5c058348830",
+          "size": 211,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/05-references.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "724c520f820116edaf694c027091bc6d3ac63724c228ecd0a60e9c0c103045c6",
+          "size": 280,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "724c520f820116edaf694c027091bc6d3ac63724c228ecd0a60e9c0c103045c6",
+          "size": 280,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "724c520f820116edaf694c027091bc6d3ac63724c228ecd0a60e9c0c103045c6",
+          "size": 280,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "724c520f820116edaf694c027091bc6d3ac63724c228ecd0a60e9c0c103045c6",
+          "size": 280,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/06-ai-use.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "04a1602a54c2bf32a60e20a2d923f31cb01ae17771ac26914538e5762813af73",
+          "size": 977,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "04a1602a54c2bf32a60e20a2d923f31cb01ae17771ac26914538e5762813af73",
+          "size": 977,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "04a1602a54c2bf32a60e20a2d923f31cb01ae17771ac26914538e5762813af73",
+          "size": 977,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "04a1602a54c2bf32a60e20a2d923f31cb01ae17771ac26914538e5762813af73",
+          "size": 977,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/q1-energy.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "043454cf1547e1aadaa86ea97b4f7b4c85220a682e0b3e1511097dba27bbee19",
+          "size": 13164,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "043454cf1547e1aadaa86ea97b4f7b4c85220a682e0b3e1511097dba27bbee19",
+          "size": 13164,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "043454cf1547e1aadaa86ea97b4f7b4c85220a682e0b3e1511097dba27bbee19",
+          "size": 13164,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "043454cf1547e1aadaa86ea97b4f7b4c85220a682e0b3e1511097dba27bbee19",
+          "size": 13164,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/q2-dynamics.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "638611ed75d244f7496b3b630970e1bed3bfb685c42f49751b7a5907c4d336f2",
+          "size": 499,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "638611ed75d244f7496b3b630970e1bed3bfb685c42f49751b7a5907c4d336f2",
+          "size": 499,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "638611ed75d244f7496b3b630970e1bed3bfb685c42f49751b7a5907c4d336f2",
+          "size": 499,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "638611ed75d244f7496b3b630970e1bed3bfb685c42f49751b7a5907c4d336f2",
+          "size": 499,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/q3-depletion.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "860edc3ebd5117860f896801d4d99b51786b5c2d32b7d025a43da1fa4bebfb4b",
+          "size": 187,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "860edc3ebd5117860f896801d4d99b51786b5c2d32b7d025a43da1fa4bebfb4b",
+          "size": 187,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "860edc3ebd5117860f896801d4d99b51786b5c2d32b7d025a43da1fa4bebfb4b",
+          "size": 187,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "860edc3ebd5117860f896801d4d99b51786b5c2d32b7d025a43da1fa4bebfb4b",
+          "size": 187,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/q3-gait.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "0fcb93743858db4eb9b14e2323b2e10cce0c8ceac5c994d577f3432428d3d1c4",
+          "size": 154,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "0fcb93743858db4eb9b14e2323b2e10cce0c8ceac5c994d577f3432428d3d1c4",
+          "size": 154,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "0fcb93743858db4eb9b14e2323b2e10cce0c8ceac5c994d577f3432428d3d1c4",
+          "size": 154,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "0fcb93743858db4eb9b14e2323b2e10cce0c8ceac5c994d577f3432428d3d1c4",
+          "size": 154,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/q3-joint.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "1d404e065f12ae8d6720b0037e807735f67eb5818c1d47950f069806470d3f64",
+          "size": 15837,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "1d404e065f12ae8d6720b0037e807735f67eb5818c1d47950f069806470d3f64",
+          "size": 15837,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "1d404e065f12ae8d6720b0037e807735f67eb5818c1d47950f069806470d3f64",
+          "size": 15837,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "1d404e065f12ae8d6720b0037e807735f67eb5818c1d47950f069806470d3f64",
+          "size": 15837,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/q3-risk.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "cfa734c137dad43f8b52c073af0313c8454724da82c33a2682617d929bd1dfac",
+          "size": 162,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "cfa734c137dad43f8b52c073af0313c8454724da82c33a2682617d929bd1dfac",
+          "size": 162,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "cfa734c137dad43f8b52c073af0313c8454724da82c33a2682617d929bd1dfac",
+          "size": 162,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "cfa734c137dad43f8b52c073af0313c8454724da82c33a2682617d929bd1dfac",
+          "size": 162,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/q3-summary.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "9ee181fad43ad0b2304367582dab315ab04bce4ee7dad33023a83f4522a51fd1",
+          "size": 201,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "9ee181fad43ad0b2304367582dab315ab04bce4ee7dad33023a83f4522a51fd1",
+          "size": 201,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "9ee181fad43ad0b2304367582dab315ab04bce4ee7dad33023a83f4522a51fd1",
+          "size": 201,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "9ee181fad43ad0b2304367582dab315ab04bce4ee7dad33023a83f4522a51fd1",
+          "size": 201,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "sections/q4-decision.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "2a81f749f5bf686784b65bb7e3c5e8c8958d264ab60b8183bb51dd9511ba86da",
+          "size": 515,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "2a81f749f5bf686784b65bb7e3c5e8c8958d264ab60b8183bb51dd9511ba86da",
+          "size": 515,
+          "error": null
+        },
+        {
+          "step": "engine-03",
+          "sha256": "2a81f749f5bf686784b65bb7e3c5e8c8958d264ab60b8183bb51dd9511ba86da",
+          "size": 515,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "2a81f749f5bf686784b65bb7e3c5e8c8958d264ab60b8183bb51dd9511ba86da",
+          "size": 515,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "input_tracking": {
+    "recorder_steps": [
+      "engine-01",
+      "engine-02",
+      "engine-03"
+    ],
+    "watched_inputs": [],
+    "changed": [],
+    "unreadable": []
+  },
+  "pdf_sha256": "00fa8473d0722b4a13b143c74f0dc7f9ff530d1c50e6dd9b28e6083a16023047"
+}

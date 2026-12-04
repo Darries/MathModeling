@@ -1,0 +1,37 @@
+test_already_loaded_template_rejected (test_joint_model.TestAssist.test_already_loaded_template_rejected) ... ok
+test_exact_minimum (test_joint_model.TestAssist.test_exact_minimum) ... ok
+test_ideal_projection_identity (test_joint_model.TestAssist.test_ideal_projection_identity) ... ok
+test_insufficient_actuator (test_joint_model.TestAssist.test_insufficient_actuator) ... ok
+test_mass_scaling_approved_fixture (test_joint_model.TestAssist.test_mass_scaling_approved_fixture) ... ok
+test_negative_moment (test_joint_model.TestAssist.test_negative_moment) ... ok
+test_overassist_reverse_load (test_joint_model.TestAssist.test_overassist_reverse_load) ... ok
+test_unactuated_joint (test_joint_model.TestAssist.test_unactuated_joint) ... ok
+test_coverage_not_extended (test_joint_model.TestJointRisk.test_coverage_not_extended) ... ok
+test_crosses_both_signs (test_joint_model.TestJointRisk.test_crosses_both_signs) ... ok
+test_matched_assistance (test_joint_model.TestJointRisk.test_matched_assistance) ... ok
+test_mismatched_joint_rejected (test_joint_model.TestJointRisk.test_mismatched_joint_rejected) ... ok
+test_mismatched_phase_peak_subtraction_invalid (test_joint_model.TestJointRisk.test_mismatched_phase_peak_subtraction_invalid) ... ok
+test_nan_rejected (test_joint_model.TestJointRisk.test_nan_rejected) ... ok
+test_negative_threshold_equality (test_joint_model.TestJointRisk.test_negative_threshold_equality) ... ok
+test_nonuniform_time (test_joint_model.TestJointRisk.test_nonuniform_time) ... ok
+test_one_sided_triangle (test_joint_model.TestJointRisk.test_one_sided_triangle) ... ok
+test_refinement_preserves_exact_pwl_metrics (test_joint_model.TestJointRisk.test_refinement_preserves_exact_pwl_metrics) ... ok
+test_threshold_equality_not_exceeded (test_joint_model.TestJointRisk.test_threshold_equality_not_exceeded) ... ok
+test_time_and_gap_rejected (test_joint_model.TestJointRisk.test_time_and_gap_rejected) ... ok
+test_too_few_or_misaligned_samples (test_joint_model.TestJointRisk.test_too_few_or_misaligned_samples) ... ok
+test_wrong_side_rejected (test_joint_model.TestJointRisk.test_wrong_side_rejected) ... ok
+test_action_reaction_chain (test_joint_model.TestNewtonEuler.test_action_reaction_chain) ... ok
+test_gravity_lever (test_joint_model.TestNewtonEuler.test_gravity_lever) ... ok
+test_rotational_inertia (test_joint_model.TestNewtonEuler.test_rotational_inertia) ... ok
+test_static_contact_moment_arm (test_joint_model.TestNewtonEuler.test_static_contact_moment_arm) ... ok
+test_domain_rejects_shared_stair_geometry (test_joint_model.TestPowerAndDomain.test_domain_rejects_shared_stair_geometry) ... ok
+test_domain_rejects_steep_ramp_extrapolation (test_joint_model.TestPowerAndDomain.test_domain_rejects_steep_ramp_extrapolation) ... ok
+test_negative_work (test_joint_model.TestPowerAndDomain.test_negative_work) ... ok
+test_quadratic_work_exact (test_joint_model.TestPowerAndDomain.test_quadratic_work_exact) ... ok
+test_sign_crossing (test_joint_model.TestPowerAndDomain.test_sign_crossing) ... ok
+test_static_torque_not_zero (test_joint_model.TestPowerAndDomain.test_static_torque_not_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.001s
+
+OK

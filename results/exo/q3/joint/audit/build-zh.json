@@ -1,0 +1,206 @@
+{
+  "schema": 3,
+  "source": "<TASK_ROOT>\\work\\q3-joint-review\\q3-review-zh.tex",
+  "jobname": "q3-review-zh",
+  "source_sha256": "bf6d948b1e27ab98e2c1b28028a5a0bf411fde425437bf0f4294ceed1626bf68",
+  "engine": "xelatex",
+  "backend": null,
+  "requested_passes": 5,
+  "output": "<TASK_ROOT>\\work\\q3-joint-review\\build-zh-02",
+  "steps": [
+    {
+      "command": [
+        "E:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+        "-no-shell-escape",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-jobname=q3-review-zh",
+        "-output-directory=<TASK_ROOT>\\work\\q3-joint-review\\build-zh-02",
+        "./q3-review-zh.tex"
+      ],
+      "cwd": "<TASK_ROOT>\\work\\q3-joint-review",
+      "exit_code": 0,
+      "name": "engine-01",
+      "tool": "xelatex",
+      "timed_out": false,
+      "transcript": "logs/engine-01.txt",
+      "log": "logs/engine-01.log",
+      "recorder": "logs/engine-01.fls",
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "log_line": 908,
+          "message": "Package hyperref Warning: Rerun to get /PageLabels entry."
+        },
+        {
+          "severity": "warning",
+          "log_line": 981,
+          "message": "Package rerunfilecheck Warning: File `q3-review-zh.out' has changed."
+        }
+      ]
+    },
+    {
+      "command": [
+        "E:\\texlive\\2026\\bin\\windows\\xelatex.EXE",
+        "-no-shell-escape",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-jobname=q3-review-zh",
+        "-output-directory=<TASK_ROOT>\\work\\q3-joint-review\\build-zh-02",
+        "./q3-review-zh.tex"
+      ],
+      "cwd": "<TASK_ROOT>\\work\\q3-joint-review",
+      "exit_code": 0,
+      "name": "engine-02",
+      "tool": "xelatex",
+      "timed_out": false,
+      "transcript": "logs/engine-02.txt",
+      "log": "logs/engine-02.log",
+      "recorder": "logs/engine-02.fls",
+      "diagnostics": []
+    }
+  ],
+  "status": "success",
+  "pdf": "q3-review-zh.pdf",
+  "diagnostics": [],
+  "failure": null,
+  "until_stable": true,
+  "require_resolved": true,
+  "auxiliary_stable": true,
+  "rerun_requested": false,
+  "unresolved_references": false,
+  "source_unchanged": true,
+  "failed_step": null,
+  "diagnostic_step": "engine-02",
+  "local_inputs": [
+    {
+      "path": "q3-review-zh.tex",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "bf6d948b1e27ab98e2c1b28028a5a0bf411fde425437bf0f4294ceed1626bf68",
+          "size": 11442,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "bf6d948b1e27ab98e2c1b28028a5a0bf411fde425437bf0f4294ceed1626bf68",
+          "size": 11442,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "bf6d948b1e27ab98e2c1b28028a5a0bf411fde425437bf0f4294ceed1626bf68",
+          "size": 11442,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "repo/paper/exo-2027/figures/q3/joint/assist-required.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "f28cba10100b2171a813308a55bc552ff640587439f225355c672c0fd4b05bed",
+          "size": 39892,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "f28cba10100b2171a813308a55bc552ff640587439f225355c672c0fd4b05bed",
+          "size": 39892,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "f28cba10100b2171a813308a55bc552ff640587439f225355c672c0fd4b05bed",
+          "size": 39892,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "repo/paper/exo-2027/figures/q3/joint/device-reference-screen.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "ad283b9e7cc752481cc823ae7eb02f8a6ab33dcf5dc51a3529c63ca1fe7ef57b",
+          "size": 35344,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "ad283b9e7cc752481cc823ae7eb02f8a6ab33dcf5dc51a3529c63ca1fe7ef57b",
+          "size": 35344,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "ad283b9e7cc752481cc823ae7eb02f8a6ab33dcf5dc51a3529c63ca1fe7ef57b",
+          "size": 35344,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "repo/paper/exo-2027/figures/q3/joint/peak-threshold.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "b7e55610d02a952285f73e572e5253ec8126fb225e39ccfdde59462f324d026d",
+          "size": 39085,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "b7e55610d02a952285f73e572e5253ec8126fb225e39ccfdde59462f324d026d",
+          "size": 39085,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "b7e55610d02a952285f73e572e5253ec8126fb225e39ccfdde59462f324d026d",
+          "size": 39085,
+          "error": null
+        }
+      ]
+    },
+    {
+      "path": "repo/paper/exo-2027/figures/q3/joint/ramp-peak-threshold.pdf",
+      "observations": [
+        {
+          "step": "engine-01",
+          "sha256": "a301a06beb4577a445fcdd4ccb21dd137243f2d90de533caeab3b58a5d68da04",
+          "size": 43017,
+          "error": null
+        },
+        {
+          "step": "engine-02",
+          "sha256": "a301a06beb4577a445fcdd4ccb21dd137243f2d90de533caeab3b58a5d68da04",
+          "size": 43017,
+          "error": null
+        },
+        {
+          "step": "final",
+          "sha256": "a301a06beb4577a445fcdd4ccb21dd137243f2d90de533caeab3b58a5d68da04",
+          "size": 43017,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "input_tracking": {
+    "recorder_steps": [
+      "engine-01",
+      "engine-02"
+    ],
+    "watched_inputs": [],
+    "changed": [],
+    "unreadable": []
+  },
+  "pdf_sha256": "7ab225d2c66cba10b98e753a029cd4df78ff2da01946483af71199e7f1eb7746"
+}
