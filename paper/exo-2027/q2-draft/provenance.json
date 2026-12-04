@@ -15,6 +15,10 @@
     "figures\\q2\\02-state-trajectories.pdf": "7dccddd1d9606d5ca1a6320a9df3c1fc7539912693dc6859e4fe0bca5f975ef3",
     "figures\\q2\\03-capacity-sensitivity.pdf": "f109dc7672842095f714b5568360e433d5f8d297c67b57d09c952c28a62c89d1",
     "figures\\q2\\terrain-route-comparison.pdf": "6cf4e729192bef63f2de6b324d94000cd6b330ebd317150faf67977c5fa4d6b4",
-    "sections/q2-dynamics.tex": "12a415ed8a74444af7b2298d4f59fe36814e53d6662fa9f779af6ed669a68880"
+    "sections/q2-dynamics.tex": "a278f7332ceb335dff3f3cbd9b3d5c9d633cd4da41a8abe686b13a58bd6a8ac8",
+    "figures/q2/fatigue-feedback.pdf": "09d32d2057aa7ba75364a6a91be4b7ba384ee77fd3ed5597087c8d1755af7155",
+    "figures/q2/fatigue-feedback.png": "b441cda891e4146f2de7144b619214b2543fab2fa94b9d41f10087aa43c4be39",
+    "figures/q2/fatigue-feedback.svg": "edf857165f5e171e3cefe7338e8ec4e792741ee057009cbdc3afcc1f585701a8",
+    "q2-draft/draw_feedback.py": "0a04ee40e8b7236c98f6cce33e48e1d546fbeff08902d0c3d6e5b2aaf0c17842"
   }
 }

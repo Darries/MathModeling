@@ -38,6 +38,13 @@ The human-assistance mapping coefficient 0.41 is distinct from drive efficiency.
 Two distinct fatigue-dependent pathways are retained. At fixed motion and assistance, higher $F$ raises net metabolic power through $(1+\gamma F)$, which raises the accumulation rate: this is a positive fatigue--energy feedback. In contrast, $r(F)$ decreases with fatigue and reduces speed and stair cadence, providing a motion-level negative feedback. The adjusted motion is passed back to Task 1 rather than applying an additional power multiplier. The total effect on metabolic power depends on the Task 1 response to speed and assistance; slowing down does not mathematically guarantee a lower energy cost per metre or a greater reachable height. The floor $r=0.85$ limits further slowing. During rest, $\dot F=-k_rF$ is a separate recovery process.
 
 
+Figure~\ref{fig:q2-feedback} summarizes these pathways. The blue branch passes fatigue-adjusted motion back to Task 1; the red branch increases metabolic demand at fixed motion. Rest switches to a recovery equation rather than adding recovery during walking.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.96\linewidth]{figures/q2/fatigue-feedback.pdf}
+\caption{Fatigue feedback and mode-dependent recovery. Signs indicate local effects of fatigue, not a guaranteed sign for the full energy response. In the accumulation block, $a=0.008/(60C)$; recovery applies only during rest.}\label{fig:q2-feedback}
+\end{figure}
+
 \subsubsection{State evolution and recovery}
 
 For capacity scale $C$, walking fatigue follows

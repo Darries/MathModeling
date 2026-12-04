@@ -9,3 +9,5 @@ main.tex使用首行缩进2em（含标题后首段），段间距0；新增q2fig
 休息公式对应程序，不是新增策略。现实依据、未获支持的3分钟说法和来源边界见REST-POLICY-SOURCES.md。体能系数已有局部敏感性测试，不宣称恢复参数已完成稳健性验证。
 
 本地完整结果在provenance.json记录的目录；源码基准和图文哈希也在其中。论文仍待团队核验引用、参数依据及统一格式。不上传题目PDF或原始轨迹。
+
+新增fatigue-feedback机制图；运行q2-draft/draw_feedback.py（需要matplotlib），输出到figures/q2。图内a=0.008/(60C)，恢复仅在休息模式生效。
