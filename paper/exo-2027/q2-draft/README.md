@@ -15,3 +15,5 @@ main.tex使用首行缩进2em（含标题后首段），段间距0；新增q2fig
 总摘要已按参考论文的总体导语、For Problem 1–4、Finally、Keywords安排。仅Problem 2写入已完成摘要，其余明确留占位；不虚构其他问题结论。关键词为当前暂定项。
 
 Q2现已扩展至90组，正文综合热力图替代原30组柱图与局部体能图；旧图文件和34组历史记录保留。最新热力图为figures/q2/factorial90-ascent.pdf，数值来源见provenance.json；完整复核与策略反常点见EXPERIMENT-90-2026-12-04.md。
+
+停止原因现用星号（电空）/三角形（疲劳），新增三维对照，q2-3d-preview.tex及preview/q2-3d-review.pdf包含3个初始疲劳切片。正文放F0=.2切片，不对地形类别作连续曲面拟合。

@@ -15,14 +15,19 @@
     "figures\\q2\\02-state-trajectories.pdf": "7dccddd1d9606d5ca1a6320a9df3c1fc7539912693dc6859e4fe0bca5f975ef3",
     "figures\\q2\\03-capacity-sensitivity.pdf": "f109dc7672842095f714b5568360e433d5f8d297c67b57d09c952c28a62c89d1",
     "figures\\q2\\terrain-route-comparison.pdf": "6cf4e729192bef63f2de6b324d94000cd6b330ebd317150faf67977c5fa4d6b4",
-    "sections/q2-dynamics.tex": "47bf4f3615f33a9f0580fcc440dfd2187a221b048cfaf7757d40c15042aeafe1",
+    "sections/q2-dynamics.tex": "515262ca6c1267f652e2747e5e41280121f6f47eec22747e915aa7d705450b5f",
     "figures/q2/fatigue-feedback.pdf": "09d32d2057aa7ba75364a6a91be4b7ba384ee77fd3ed5597087c8d1755af7155",
     "figures/q2/fatigue-feedback.png": "b441cda891e4146f2de7144b619214b2543fab2fa94b9d41f10087aa43c4be39",
     "figures/q2/fatigue-feedback.svg": "edf857165f5e171e3cefe7338e8ec4e792741ee057009cbdc3afcc1f585701a8",
     "q2-draft/draw_feedback.py": "0a04ee40e8b7236c98f6cce33e48e1d546fbeff08902d0c3d6e5b2aaf0c17842",
-    "figures/q2/factorial90-ascent.pdf": "c215f4f2f89724aa2c21f78c21e0954a9bdd5e14db2bf004f86e49f3598c9bed"
+    "figures/q2/factorial90-ascent.pdf": "217474b6c9d21641c85b342b448c702bbbab023c3481cc6e8a07e152ca307d77",
+    "figures/q2/factorial90-3d-F0.pdf": "466de3cc8ecc56c683007dc5c4693b086ef370b47cafca0abe5c678a40f0d55a",
+    "figures/q2/factorial90-3d-F0.2.pdf": "581e989ae789190d172326da8603e96e7b9f61fd7692ae5cd82524275eb42c52",
+    "figures/q2/factorial90-3d-F0.4.pdf": "7b3878beaa2c1123469f53def888fe347978a846d0dfb5cca8ac8aaffe46660a"
   },
   "previous34_reproduced": true,
   "figure_script": "code/exo/q2/plot_factorial_heatmap.py",
-  "figure_script_sha256": "9f63cf7de240a4efe48c23573aedee06d6ca7758430b09b6a54bd71b48b3da3f"
+  "figure_script_sha256": "00018589b457173efc8476d567e3ad4f16a2d03e5df2c1699056564ecb43f12c",
+  "three_dimensional_script": "code/exo/q2/plot_factorial_3d.py",
+  "three_dimensional_script_sha256": "3c8fa51499fa0ff4c34c05115c3498051fa85ea50f11a2f5d98737192b380631"
 }
