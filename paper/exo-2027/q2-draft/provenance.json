@@ -10,12 +10,12 @@
   "source_run": "C:\\Users\\18801\\Documents\\Codex\\Q2-factorial90-20261204",
   "excluded": "intermediate-rest comparisons; raw trajectories; private PDFs",
   "files": {
-    "sections\\q2-dynamics.tex": "babca44e2171ed4110f199dbbf136ba33aa9fa2f3b5e834764173ffcb58a84b0",
+    "sections\\q2-dynamics.tex": "e42a808c30deaab1b5b530942c7d877b21b90c35157949d4375330ae0154528b",
     "figures\\q2\\01-ascent-and-stop.pdf": "aeef7b22de423c7b9aea6b48c062f644e8b728f1199665061df49ef278d41530",
     "figures\\q2\\02-state-trajectories.pdf": "7dccddd1d9606d5ca1a6320a9df3c1fc7539912693dc6859e4fe0bca5f975ef3",
     "figures\\q2\\03-capacity-sensitivity.pdf": "f109dc7672842095f714b5568360e433d5f8d297c67b57d09c952c28a62c89d1",
     "figures\\q2\\terrain-route-comparison.pdf": "6cf4e729192bef63f2de6b324d94000cd6b330ebd317150faf67977c5fa4d6b4",
-    "sections/q2-dynamics.tex": "515262ca6c1267f652e2747e5e41280121f6f47eec22747e915aa7d705450b5f",
+    "sections/q2-dynamics.tex": "e42a808c30deaab1b5b530942c7d877b21b90c35157949d4375330ae0154528b",
     "figures/q2/fatigue-feedback.pdf": "09d32d2057aa7ba75364a6a91be4b7ba384ee77fd3ed5597087c8d1755af7155",
     "figures/q2/fatigue-feedback.png": "b441cda891e4146f2de7144b619214b2543fab2fa94b9d41f10087aa43c4be39",
     "figures/q2/fatigue-feedback.svg": "edf857165f5e171e3cefe7338e8ec4e792741ee057009cbdc3afcc1f585701a8",
@@ -23,11 +23,31 @@
     "figures/q2/factorial90-ascent.pdf": "217474b6c9d21641c85b342b448c702bbbab023c3481cc6e8a07e152ca307d77",
     "figures/q2/factorial90-3d-F0.pdf": "466de3cc8ecc56c683007dc5c4693b086ef370b47cafca0abe5c678a40f0d55a",
     "figures/q2/factorial90-3d-F0.2.pdf": "581e989ae789190d172326da8603e96e7b9f61fd7692ae5cd82524275eb42c52",
-    "figures/q2/factorial90-3d-F0.4.pdf": "7b3878beaa2c1123469f53def888fe347978a846d0dfb5cca8ac8aaffe46660a"
+    "figures/q2/factorial90-3d-F0.4.pdf": "7b3878beaa2c1123469f53def888fe347978a846d0dfb5cca8ac8aaffe46660a",
+    "q2-3d-preview.tex": "91bf3175c01e821a38534f89de254a5cac2b44e2c147686f6c52be8d325885f7",
+    "figures/q2/factorial90-3d-lighting-F0.pdf": "cd544b31ee7de34e73fef8f9a75846a7e085cf0f5f1da25e8e1d5ed7d8ce9919",
+    "figures/q2/factorial90-3d-lighting-F0.2.pdf": "07c70f899be5cc5eec41a31af196049ae6e5a2d081c7723a6d30cbd34acaa88b",
+    "figures/q2/factorial90-3d-lighting-F0.4.pdf": "192ebc19420976221eb77f6eda468386bab6b836c365204e0ceb627d912507e6",
+    "main.tex": "66782b75b8c7451c4a7154d46b75aa4ea909c93c7241b857c94d399873f7272f",
+    "q2-preview.tex": "a43beac6f44afd4cc5c9e069de2b0a608533a1fd628cfc4bbd49c71aab9a70be",
+    "sections/q1-energy.tex": "b15b02e0f6f8efcbf0a6360fd5d788a2346ed57c80c4f148cf0e4eb2760d9f6e",
+    "sections/q3-joint.tex": "364e9a7568a97435f779adf6d7e5817c0bcd8fccaf4647efd010fbd9ea3feefd",
+    "sections/05-references.tex": "ca4fc48568314da6f3064eddcd1e4fc21448279d09969f1784e0f0d602f58e02",
+    "sections/q2-references.tex": "e0ae0d7b9faad4a5ba905795dc7b9911d452259e45845529d69882cee388c9cf",
+    "figures/q2/factorial90-thin-wire-F0.2.pdf": "396416a949f83d328c2ed8808291a1c4f964f7e18f7c77913aae62d9048b354b",
+    "sections/06-ai-use.tex": "6a0ee0f2663607ed75116600e21a4ebc68a0644385b8554aff270d9d1bb9a39d",
+    "figures/q2/factorial90-translucent-F0.2.pdf": "9943b6494990d216a9a001ce29b43e12240e776f7d0d9031d1ac15be50f8f744"
   },
   "previous34_reproduced": true,
-  "figure_script": "code/exo/q2/plot_factorial_heatmap.py",
-  "figure_script_sha256": "00018589b457173efc8476d567e3ad4f16a2d03e5df2c1699056564ecb43f12c",
+  "figure_script": "code/exo/q2/plot_factorial_lighting.py --fatigue 0.2 --trend-surface",
+  "figure_script_sha256": "8b0b99f00e4a543cf6fbd8d3c480c9b4a6728f105e09eb922ccab43ba4667f5b",
   "three_dimensional_script": "code/exo/q2/plot_factorial_3d.py",
-  "three_dimensional_script_sha256": "3c8fa51499fa0ff4c34c05115c3498051fa85ea50f11a2f5d98737192b380631"
+  "three_dimensional_script_sha256": "3c8fa51499fa0ff4c34c05115c3498051fa85ea50f11a2f5d98737192b380631",
+  "active_results_figures": [
+    "figures/q2/factorial90-ascent.pdf",
+    "figures/q2/factorial90-translucent-F0.2.pdf"
+  ],
+  "figure_render_run": "results\\q2-translucent-trend-20261205",
+  "inactive_figures_retained": "heatmap and previous unlit bars; removed from Q2 manuscript",
+  "references_format": "13 original source notes moved to numbered end references; Q2 preview includes its 2 notes, 3 websites; source text and links preserved"
 }

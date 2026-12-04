@@ -9,7 +9,7 @@ Let $m$ and $L$ be body and backpack mass in kg, $v$ path speed in m/s, and $\th
 P_{\mathrm{ramp}}=1.5m+2(m+L)(L/m)^2+
 k_t(m+L)(1.5v^2+0.35vG),\qquad G=100\tan\theta.
 \end{equation}
-The output is gross metabolic power in W. Tables and figures use I for source-comparison inputs, E for extrapolation and A for approved transfer assumptions; I does not certify individual validity. The original standing term $1.5m$ is retained. The coefficient $k_t=1$ corresponds to the treadmill reference. One inspected source comparison covers speeds 0.7--1.8 m/s, backpack loads 10--30 kg and grades 3--9\%. Inputs outside those conditions are flagged as extrapolation. Matching the source inputs establishes a numerical domain check, with individual validity still requiring evidence.\footnote{\href{https://doi.org/10.1152/jappl.1977.43.4.577}{Pandolf, Givoni and Goldman (1977)}, pp.~578--580. Formula and comparison conditions inspected in a scan of the original article.}
+The output is gross metabolic power in W. Tables and figures use I for source-comparison inputs, E for extrapolation and A for approved transfer assumptions; I does not certify individual validity. The original standing term $1.5m$ is retained. The coefficient $k_t=1$ corresponds to the treadmill reference. One inspected source comparison covers speeds 0.7--1.8 m/s, backpack loads 10--30 kg and grades 3--9\%. Inputs outside those conditions are flagged as extrapolation. Matching the source inputs establishes a numerical domain check, with individual validity still requiring evidence.~\cite{q1-energy-source-01}
 
 For stairs with riser $h$ and tread depth $d$, single-riser progression gives
 \begin{equation}
@@ -22,7 +22,7 @@ Luciano et al. report net transport costs of 33.5, 32.0 and 29.9 J/(kg m) at dia
 \[
 (w_1,w_2,w_3)=(0.1230064,0.1537579,0.2214114)\ \mathrm{m/s}.
 \]
-These are source group means.\footnote{\href{https://doi.org/10.1098/rspb.2024.1220}{Luciano et al. (2024)}, Methods 2(a), equation (2.2) and Results 3(b).}
+These are source group means.~\cite{q1-energy-source-02}
 
 Our empirical interpolation and gross power are
 \begin{align}
@@ -71,7 +71,7 @@ The wearing extension was subsequently approved on 2 December 2026. Let $D$ be t
 C_{\mathrm{dist}}=\sum_i(\beta_i-\beta_w)m_i
 =2.3m_t+2.3m_s+11.5m_f\quad\mathrm{(W)}.
 \end{equation}
-The coefficients are based on the rounded location factors reported by Mooney et al., with waist, thigh, shank and foot factors of 3.3, 5.6, 5.6 and 14.8 W/kg. Their subtraction relative to the waist is our approved terrain-transfer approximation.\footnote{\href{https://doi.org/10.1186/1743-0003-11-80}{Mooney, Rouse and Herr (2014)}, Augmentation factor equation (4) and Discussion.}
+The coefficients are based on the rounded location factors reported by Mooney et al., with waist, thigh, shank and foot factors of 3.3, 5.6, 5.6 and 14.8 W/kg. Their subtraction relative to the waist is our approved terrain-transfer approximation.~\cite{q1-energy-source-03}
 
 Let $B_c(m,L)$ denote the approved baseline for terrain $c$. The three states are
 \begin{align}
@@ -130,7 +130,7 @@ The constructed 20 W assistance offsets wearing cost on the $5^{\circ}$ ramp. On
 Twenty-two software checks passed, including the 12 baseline checks and 10 wearing checks. The regression checks reproduce all 14 previous no-device numerical outputs. Wearing checks cover independent anchor arithmetic, incremental location cost, mass consistency, the two separate efficiencies, auxiliary input, zero assistance, explicit shutdown, invalid inputs and unsupported predictions. A below-resting prediction returns an unsupported status. Configurations, source snapshots, hashes and logs accompany the results. Target-device calibration, fatigue feedback, resting human metabolism and formal route integration remain pending.
 
 \subsection{External steep-slope mean comparisons}
-Independent literature provides steep-slope walking data. Minetti et al. tested gradients up to 0.45 (about 24.23 degrees), which alone does not cover 25 or 30 degrees.\footnote{\href{https://doi.org/10.1152/japplphysiol.01177.2001}{Minetti et al. (2002)}, Methods and Table 2. Their minimum net walking costs are not interchangeable with arbitrary-speed gross power.}
-Giovanelli et al. directly tested walking at 15.8, 20.4, 24.8 and 30 degrees, among other angles, at a fixed vertical speed of 0.35 m/s. Ortiz et al. tested multiple speeds at 30 degrees.\footnote{\href{https://doi.org/10.1152/japplphysiol.00546.2015}{Giovanelli et al. (2016)}, Methods and Table 1; \href{https://doi.org/10.1007/s00421-017-3677-y}{Ortiz et al. (2017)}, Metabolic measurements and Table 1.}
+Independent literature provides steep-slope walking data. Minetti et al. tested gradients up to 0.45 (about 24.23 degrees), which alone does not cover 25 or 30 degrees.~\cite{q1-energy-source-04}
+Giovanelli et al. directly tested walking at 15.8, 20.4, 24.8 and 30 degrees, among other angles, at a fixed vertical speed of 0.35 m/s. Ortiz et al. tested multiple speeds at 30 degrees.~\cite{q1-energy-source-05}
 For unloaded walking with $k_t=1$, Pandolf power normalized by body mass is $P/m=1.5+1.5v^2+35v\tan\theta$. Applying this unchanged expression to published gross group means gives mean absolute percentage differences of 4.08\% for four Giovanelli conditions and 3.80\% for six Ortiz conditions at 0.3--0.8 m/s. The single-person Ortiz 0.9 m/s row is retained in the data but excluded from that summary. These are unweighted condition-mean comparisons, not estimates of individual prediction error. No coefficients were fitted. The source table value 44.01 at 24.8 degrees is retained despite the source prose reporting 44.10.
 This adds numerical support for some unloaded steep conditions. Target backpack loads, device placement, assistance mapping and sustained walking at 30 degrees and 1 m/s remain unvalidated; the domain flags are retained.

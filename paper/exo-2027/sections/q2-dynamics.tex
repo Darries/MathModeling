@@ -10,11 +10,11 @@ The Task 1 function supplies baseline metabolic power $P_{\mathrm{met},0}$, mech
 
 The configured route repeats without a prescribed endpoint. T0 combines 9-degree ramps, stairs of height 0.15 m, and level sections; T1 changes ramp angle to 6 degrees, T2 places stairs before ramps, and T3/T4 use stair heights 0.18/0.20 m. Exact lengths, counts, and order are preserved in the configuration. Changing stair height also changes cycle ascent and equivalent stair slope; T3/T4 are terrain-profile comparisons, not fixed-elevation height-only experiments.
 
-Figure~\ref{fig:q2-terrain} shows the previously established profiles on common axes. Each configured cycle contains six repeated modules; the drawing displays two cycles, while simulation continues until the first limit. Open circles denote eligible rest sites, not observed rest events.
+Each configured cycle contains six repeated modules. Figure~\ref{fig:q2-terrain} compares the profiles used in the repeated-route simulations.
 
 \begin{figure}[!t]\centering
 \includegraphics[width=0.88\linewidth,height=0.60\textheight,keepaspectratio]{figures/q2/terrain-route-comparison.pdf}
-\caption{Constructed periodic terrain profiles. Colors identify ramp, stair, and level segments; circles mark rest sites. Dashed lines separate cycles. Distance follows the modeled path.}\label{fig:q2-terrain}
+\caption{Constructed terrain profiles over two cycles. Colors identify ramp, stair, and level segments; open circles mark eligible rest sites, not actual rest events. Dashed lines separate cycles; distance follows the modeled path.}\label{fig:q2-terrain}
 \end{figure}
 
 
@@ -38,7 +38,7 @@ The human-assistance mapping coefficient 0.41 is distinct from drive efficiency.
 Two distinct fatigue-dependent pathways are retained. At fixed motion and assistance, higher $F$ raises net metabolic power through $(1+\gamma F)$, which raises the accumulation rate: this is a positive fatigue--energy feedback. In contrast, $r(F)$ decreases with fatigue and reduces speed and stair cadence, providing a motion-level negative feedback. The adjusted motion is passed back to Task 1 rather than applying an additional power multiplier. The total effect on metabolic power depends on the Task 1 response to speed and assistance; slowing down does not mathematically guarantee a lower energy cost per metre or a greater reachable height. The floor $r=0.85$ limits further slowing. During rest, $\dot F=-k_rF$ is a separate recovery process.
 
 
-Figure~\ref{fig:q2-feedback} summarizes these pathways. The blue branch passes fatigue-adjusted motion back to Task 1; the red branch increases metabolic demand at fixed motion. Rest switches to a recovery equation rather than adding recovery during walking.
+Figure~\ref{fig:q2-feedback} summarizes the coupling and the switch between walking and recovery.
 
 \begin{figure}[!htbp]\centering
 \includegraphics[width=0.96\linewidth]{figures/q2/fatigue-feedback.pdf}
@@ -67,7 +67,7 @@ All three geometric rates vanish during rest. The speed factor is $r(F)=\max(0.8
 
 
 \subsubsection{Rest decisions and stopping conditions}
-Dedicated rest facilities motivate the baseline protocol. Huishan National Forest Park provides platforms, seating, and a service station, while Maluanshan Country Park has used reservations because its hiking trail is narrow.\footnote{Wuxi Municipal Government, 2024-12-30: \url{https://www.wuxi.gov.cn/doc/2024/12/30/4466282.shtml}; Maluanshan Country Park Management Center, 2026-04-28: \url{https://www.szpsq.gov.cn/zwgk/tzgg/content/post_12757054.html}.} We therefore use designated platforms as planned rest sites to separate prolonged stops from through-traffic. This is a modeling inference, not a universal park rule. Huolushan guidance identifies wet-trail hazards and advises timely rest when fatigued or unwell.\footnote{Guangzhou Tianhe District Government, 2026-07-14: \url{https://www.thnet.gov.cn/thdt/bmjd/content/post_10900778.html}.} The ten-minute duration remains a constructed protocol; emergency stops are outside this planned-rest abstraction.
+Dedicated rest facilities motivate the baseline protocol. Huishan National Forest Park provides platforms, seating, and a service station, while Maluanshan Country Park has used reservations because its hiking trail is narrow.~\cite{q2-dynamics-source-01} We therefore use designated platforms as planned rest sites to separate prolonged stops from through-traffic. This is a modeling inference, not a universal park rule. Huolushan guidance identifies wet-trail hazards and advises timely rest when fatigued or unwell.~\cite{q2-dynamics-source-02} The ten-minute duration remains a constructed protocol; emergency stops are outside this planned-rest abstraction.
 
 Let $\mathcal P$ be the eligible platform endpoints, and $t_i$ an arrival time before a physical stopping event. From the current state, the shared model forecasts travel to the next platform without rest. Define $A_i=1$ if this forecast ends at the fatigue limit (including a simultaneous fatigue--battery event), and $A_i=0$ otherwise. The scheduled rest duration is
 \begin{equation}
@@ -99,17 +99,21 @@ The shared \texttt{simulate} integrator uses piecewise-frozen walking rates, exa
 \subsection{Results and Analysis}
 Across 90 constructed cases, 33 stopped by battery depletion and 57 by fatigue. The tourist scenarios contain 30 battery and 15 fatigue stops; rescue scenarios contain 3 battery and 42 fatigue stops. In the rescue grid, battery depletion occurs only on T1 at $C=1.2$. These counts describe the selected deterministic cases, not population probabilities.
 
+Figure~\ref{fig:q2-comparison} provides the numerical overview of the factorial experiment.
+
 \begin{q2figure}
 \includegraphics[width=\linewidth]{figures/q2/factorial90-ascent.pdf}
-\caption{Cumulative ascent across all 90 cases. Rows separate personnel scenarios; columns separate initial fatigue. Each panel crosses terrain and capacity. Cell values are rounded metres; stars denote battery depletion and triangles denote fatigue-limit stops. All panels share one color scale.}\label{fig:q2-comparison}
+\caption{Cumulative ascent across 90 constructed cases. Rows separate personnel scenarios; columns separate initial fatigue. Cell labels are rounded metres. Stars mark battery depletion; triangles mark fatigue-limit stops. All panels share one color scale.}\label{fig:q2-comparison}
 \end{q2figure}
 
-A complementary three-dimensional view at $F_0=0.2$ is shown in Figure~\ref{fig:q2-3d}. Terrain is categorical, so separate bars are used without interpolation; heights and stopping markers represent the same simulated values as the heatmap.
+Figure~\ref{fig:q2-3d} highlights the contrast between the personnel scenarios at $F_0=0.2$; quantitative comparisons use the heatmap values.
 
 \begin{q2figure}
-\includegraphics[width=\linewidth]{figures/q2/factorial90-3d-F0.2.pdf}
-\caption{Discrete ascent response at $F_0=0.2$. Bar height gives cumulative ascent; stars mark battery depletion and triangles mark fatigue-limit stops. Terrain and capacity define the horizontal positions. Both personnel panels share the same vertical scale.}\label{fig:q2-3d}
+\includegraphics[width=\linewidth]{figures/q2/factorial90-translucent-F0.2.pdf}
+\caption{Ascent at $F_0=0.2$: tourist (left) and rescue (right). Thin columns show simulations; the translucent surface is bilinear display interpolation, not additional predictions. Terrain categories are not continuous. Stars mark battery depletion; triangles mark fatigue-limit stops.}\label{fig:q2-3d}
 \end{q2figure}
+
+Most tourist cases with $C=1.0$ or $1.2$ exhaust the battery, whereas most tourist cases with $C=0.8$ reach the fatigue limit. Rescue cases remain predominantly fatigue-limited. The contrast reflects the configured masses and rest protocol, rather than a general ranking of occupational endurance.
 
 For the $C=1$ slice, at T0 and $F_0=0.2$, the tourist scenario reaches 4038.71 m in 11.121 h and depletes its battery; the rescue scenario reaches 825.44 m in 1.953 h and stops by fatigue. At T4 with the same initial fatigue, the tourist scenario reaches 2925.79 m before fatigue reaches its limit. These differences describe the specified mass and rest conditions, not general tourist or rescue capability.
 

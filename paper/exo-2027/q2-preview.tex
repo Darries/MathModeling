@@ -1,7 +1,8 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=2.54cm]{geometry}
 \usepackage{fontspec}\setmainfont{Times New Roman}
-\usepackage{amsmath,amssymb,graphicx,booktabs,hyperref}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\usepackage[hidelinks,breaklinks=true]{hyperref}
 \usepackage{indentfirst}
 \setlength{\parindent}{2em}
 \setlength{\parskip}{0pt}
@@ -16,4 +17,7 @@
 \makeatother
 \begin{document}
 \input{sections/q2-dynamics}
+\clearpage
+\renewcommand{\refname}{References and Web Sources}
+\input{sections/q2-references}
 \end{document}
