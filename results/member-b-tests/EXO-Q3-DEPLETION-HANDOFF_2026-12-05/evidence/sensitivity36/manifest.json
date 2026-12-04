@@ -1,0 +1,6799 @@
+{
+  "cases": [
+    {
+      "case_id": "tourist-T0-F0.2-B1-eta0.6",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 1,
+          "mass_distribution_kg": {
+            "waist": 3,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 180,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "tourist-T0-F0.2"
+    },
+    {
+      "case_id": "tourist-T0-F0.2-B2-eta0.6",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "baseline",
+      "baseline_case_id": "tourist-T0-F0.2"
+    },
+    {
+      "case_id": "tourist-T0-F0.2-B3-eta0.6",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 3,
+          "mass_distribution_kg": {
+            "waist": 5,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 540,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "tourist-T0-F0.2"
+    },
+    {
+      "case_id": "tourist-T0-F0.2-B4-eta0.6",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 4,
+          "mass_distribution_kg": {
+            "waist": 6,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 720,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "tourist-T0-F0.2"
+    },
+    {
+      "case_id": "tourist-T0-F0.2-B2-eta0.55",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.55
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "tourist-T0-F0.2"
+    },
+    {
+      "case_id": "tourist-T0-F0.2-B2-eta0.7",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.7
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "tourist-T0-F0.2"
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B1-eta0.6",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 1,
+          "mass_distribution_kg": {
+            "waist": 3,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 180,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "tourist-T1-F0.2"
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B2-eta0.6",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "baseline",
+      "baseline_case_id": "tourist-T1-F0.2"
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B3-eta0.6",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 3,
+          "mass_distribution_kg": {
+            "waist": 5,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 540,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "tourist-T1-F0.2"
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B4-eta0.6",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 4,
+          "mass_distribution_kg": {
+            "waist": 6,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 720,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "tourist-T1-F0.2"
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B2-eta0.55",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.55
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "tourist-T1-F0.2"
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B2-eta0.7",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.7
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "tourist-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "tourist-T1-F0.2"
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B1-eta0.6",
+      "person": "tourist",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 1,
+          "mass_distribution_kg": {
+            "waist": 3,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 180,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "tourist-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "tourist-T4-F0.2"
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B2-eta0.6",
+      "person": "tourist",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "tourist-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "baseline",
+      "baseline_case_id": "tourist-T4-F0.2"
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B3-eta0.6",
+      "person": "tourist",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 3,
+          "mass_distribution_kg": {
+            "waist": 5,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 540,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "tourist-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "tourist-T4-F0.2"
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B4-eta0.6",
+      "person": "tourist",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 4,
+          "mass_distribution_kg": {
+            "waist": 6,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 720,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "tourist-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "tourist-T4-F0.2"
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B2-eta0.55",
+      "person": "tourist",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.55
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "tourist-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "tourist-T4-F0.2"
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B2-eta0.7",
+      "person": "tourist",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 65,
+          "carried_load_kg": 2
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.7
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 78.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "tourist-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "tourist-T4-F0.2"
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B1-eta0.6",
+      "person": "rescue",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 1,
+          "mass_distribution_kg": {
+            "waist": 3,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 180,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "rescue-T0-F0.2"
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B2-eta0.6",
+      "person": "rescue",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "baseline",
+      "baseline_case_id": "rescue-T0-F0.2"
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B3-eta0.6",
+      "person": "rescue",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 3,
+          "mass_distribution_kg": {
+            "waist": 5,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 540,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "rescue-T0-F0.2"
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B4-eta0.6",
+      "person": "rescue",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 4,
+          "mass_distribution_kg": {
+            "waist": 6,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 720,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "rescue-T0-F0.2"
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B2-eta0.55",
+      "person": "rescue",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.55
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "rescue-T0-F0.2"
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B2-eta0.7",
+      "person": "rescue",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.7
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G0-F0.2",
+      "changed_factor": "reference",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "rescue-T0-F0.2"
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B1-eta0.6",
+      "person": "rescue",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 1,
+          "mass_distribution_kg": {
+            "waist": 3,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 180,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "rescue-T1-F0.2"
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B2-eta0.6",
+      "person": "rescue",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "baseline",
+      "baseline_case_id": "rescue-T1-F0.2"
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B3-eta0.6",
+      "person": "rescue",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 3,
+          "mass_distribution_kg": {
+            "waist": 5,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 540,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "rescue-T1-F0.2"
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B4-eta0.6",
+      "person": "rescue",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 4,
+          "mass_distribution_kg": {
+            "waist": 6,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 720,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "rescue-T1-F0.2"
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B2-eta0.55",
+      "person": "rescue",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.55
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "rescue-T1-F0.2"
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B2-eta0.7",
+      "person": "rescue",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 6,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.15,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.7
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "source_design_id": "rescue-G1-F0.2",
+      "changed_factor": "ramp_slope",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "rescue-T1-F0.2"
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B1-eta0.6",
+      "person": "rescue",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 1,
+          "mass_distribution_kg": {
+            "waist": 3,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 180,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "rescue-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "rescue-T4-F0.2"
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B2-eta0.6",
+      "person": "rescue",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "rescue-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "baseline",
+      "baseline_case_id": "rescue-T4-F0.2"
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B3-eta0.6",
+      "person": "rescue",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 3,
+          "mass_distribution_kg": {
+            "waist": 5,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 540,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "rescue-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "rescue-T4-F0.2"
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B4-eta0.6",
+      "person": "rescue",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 4,
+          "mass_distribution_kg": {
+            "waist": 6,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.6
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 720,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "rescue-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "battery_mass",
+      "baseline_case_id": "rescue-T4-F0.2"
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B2-eta0.55",
+      "person": "rescue",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.55
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "rescue-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "rescue-T4-F0.2"
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B2-eta0.7",
+      "person": "rescue",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "config": {
+        "route": [
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          },
+          {
+            "length_m": 800,
+            "slope_deg": 9,
+            "speed_m_s": 1
+          },
+          {
+            "riser_m": 0.2,
+            "tread_m": 0.3,
+            "riser_count": 1000,
+            "cadence_footfalls_s": 1,
+            "stairs_per_footfall": 1,
+            "direction": 1
+          },
+          {
+            "length_m": 200,
+            "slope_deg": 0,
+            "speed_m_s": 1
+          }
+        ],
+        "person": {
+          "body_mass_kg": 75,
+          "carried_load_kg": 18
+        },
+        "device": {
+          "mode": "active",
+          "body_mass_kg": 4.5,
+          "battery_mass_kg": 2,
+          "mass_distribution_kg": {
+            "waist": 4,
+            "thigh": 2.5,
+            "shank": 0,
+            "foot": 0
+          },
+          "power_state": "on",
+          "auxiliary_W": 5,
+          "electromechanical_efficiency": 0.7
+        },
+        "initial_fatigue": 0.2,
+        "fatigue_limit": 1,
+        "initial_battery_Wh": 360,
+        "battery_enabled": true,
+        "resting_metabolic_W": 90.0,
+        "reference_net_metabolic_W": 525.35608151467,
+        "accumulation_per_s": 0.00013333333333333334,
+        "recovery_per_s": 0.0005776226504666211,
+        "walk_interval_s": 172800,
+        "rest_duration_s": 0,
+        "dt_s": 0.5,
+        "max_time_s": 172800,
+        "event_time_tolerance_s": 1e-08,
+        "accepted_domain_statuses": [
+          "in_domain",
+          "assumption_based",
+          "extrapolation"
+        ]
+      },
+      "platform_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "repeat_route": true,
+      "speed_policy": {
+        "beta": 0.15,
+        "minimum_ratio": 0.85
+      },
+      "assistance_mechanical_W": {
+        "level": 5,
+        "ramp": 20,
+        "stairs": 23
+      },
+      "rest": {
+        "type": "fixed_duration_platform_lookahead",
+        "trigger": 0.8,
+        "duration_s": 600
+      },
+      "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+      "riser_m": 0.2,
+      "period_path_m": 8163.330765278393,
+      "period_ascent_m": 1950.885432193108,
+      "source_design_id": "rescue-H2-F0.2",
+      "changed_factor": "stair_height",
+      "battery_energy_density_Wh_kg": 180,
+      "recovery_half_time_s": 1200,
+      "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained",
+      "sensitivity_group": "efficiency",
+      "baseline_case_id": "rescue-T4-F0.2"
+    }
+  ],
+  "source_commit": "3acadb70d4f02b619971cf09003b5e6751a46b5e",
+  "source_hashes": {
+    "code\\exo\\q1\\energy_model.py": "e8ad3b9ab2768e272e38c44b7a437ebb952bd0bc05fe1699286b8b89394ad9fc",
+    "code\\exo\\q2\\assistance_policy.py": "26078e8bd284f1ff610c063032b65a72065eea30649137ab8c2908f3bf995711",
+    "code\\exo\\q2\\draw_periodic_route.py": "bf383f92898d9594f41261dfd2254e56202c6fdca3a36b24e893c936cb699f92",
+    "code\\exo\\q2\\draw_terrain_profiles.py": "f3b13e99beb8569795cce89c218f8e97b7011de1328d5a7abf0eb33f15515297",
+    "code\\exo\\q2\\example_api.py": "52b7df177d6b73cbd2d2022be68cf68b560e6e85ecee239efb7d573abcecd043",
+    "code\\exo\\q2\\example_validation.py": "052eb0b9578808ffaf3d20340b68bb42d04749e66b4f41e654f2f973ef465dd5",
+    "code\\exo\\q2\\fatigue_feedback.py": "1f57d2c574ac607544a0ac0e6e581aa5a12d367ed6a09fcb539f7d7cdd6d227b",
+    "code\\exo\\q2\\fatigue_speed.py": "83d47665f0524098b7b3e0093edce6d3008dbf7458c0d4deb5dc6013935e93d9",
+    "code\\exo\\q2\\fixed_duration_rest.py": "3295286a49896435c4a10b7cedd503d924f7e02936acca89bfc45b8af208adcc",
+    "code\\exo\\q2\\individual_profile.py": "909e352209b3232f7cd0a5ec2cc36787afa3f1f32488f5dc041d24e78a3d49fd",
+    "code\\exo\\q2\\lookahead_rest.py": "2291b8ea2b2d377b5dd604822b49561436cc41b59df0f4c263328efc2630743e",
+    "code\\exo\\q2\\plot_continuous_response.py": "ffe142409ea58888690a5f669eb15f02a2e1b7d3aec4e221bf5a8e516ee657e1",
+    "code\\exo\\q2\\plot_factorial_3d.py": "3c8fa51499fa0ff4c34c05115c3498051fa85ea50f11a2f5d98737192b380631",
+    "code\\exo\\q2\\plot_factorial_heatmap.py": "00018589b457173efc8476d567e3ad4f16a2d03e5df2c1699056564ecb43f12c",
+    "code\\exo\\q2\\plot_factorial_lighting.py": "8b0b99f00e4a543cf6fbd8d3c480c9b4a6728f105e09eb922ccab43ba4667f5b",
+    "code\\exo\\q2\\q1_adapter.py": "370f920df1fabc1a21ddbb835246325bda92ed64684852b57d177c3218254ce3",
+    "code\\exo\\q2\\recovery.py": "b862100e3c2f9926a488bc091ad1c78bb97c525fac3d9ecfe89ff5f047103c66",
+    "code\\exo\\q2\\rest_mode.py": "a853bc24deb70e2007ea8796dbbad69fa50ba2a05132fddc85877cc733420269",
+    "code\\exo\\q2\\route_api.py": "6c45cbddbe5cb05ed7141ebd7cd7b83d869c4fb6e90b7ac5695022227b392eab",
+    "code\\exo\\q2\\run_constructed_route.py": "3e4899e7243dabd18ee53e8999dfd15ab909afc48ce2ecc082f7fb3b41e0fe63",
+    "code\\exo\\q2\\run_continuous_response.py": "2af56c827811758b84fcc370bd1f5fb52319587e622b55845f13e1ab9a09f261",
+    "code\\exo\\q2\\run_current.py": "c25b22b19c1c7fdce5d89270f08f7e0b8f260718301409d6e5d500c177e1fc5a",
+    "code\\exo\\q2\\run_factorial90.py": "905b7eaea396cc8a63d9032829cb2fee9bf79fcdd06761675c786397271e998b",
+    "code\\exo\\q2\\run_fixed15min_cases.py": "dcd688c0965d7cf20f95f531f9001023b62c104bce2f54093827c322d905911d",
+    "code\\exo\\q2\\run_stress_tests.py": "c3ca44b23a3e9ee65162307901fa38ece18e294fc6014bb50da3b4d8274a6c96",
+    "code\\exo\\q2\\simulator.py": "7e965f159ea1ebee131f258a65d80404d0ec915cd1329edc97e51eda5083483c",
+    "code\\exo\\q2\\test_assistance_policy.py": "4b360401677bf1df925089bfa194002cfb6cd4cae728915a12b4ffd8434d4f4c",
+    "code\\exo\\q2\\test_domain_policy.py": "5c393fea3bd914c0eb7f54a7405f63c598d69b236015d608b9092cb470dfb309",
+    "code\\exo\\q2\\test_fatigue_speed.py": "6f5b6427d0ca38c111d809c956d1d16d4b3addd2820f0571b68acae8f9ce671e",
+    "code\\exo\\q2\\test_feedback.py": "de7a81296261c7b8cbafdf0aff4b82d7a75d78851bf9f9f67708362fb0b54cfd",
+    "code\\exo\\q2\\test_fixed_duration_rest.py": "3794e68de9d212fbc237e7aa7f9c7771f3fbeabd4db0381b6008898afd8a0e1d",
+    "code\\exo\\q2\\test_individual_profile.py": "5ad5e98688cda6db09d7cd7cdb48bf7d9666e264fd44abfa3a0a3b6ed231db6a",
+    "code\\exo\\q2\\test_lookahead_rest.py": "c87d6b95059e84d5a872c2e8897404e6396cf1c47327eb0f28d2151deee562d6",
+    "code\\exo\\q2\\test_node_rest.py": "4cfded81342d623edf5e16c66ba0a6348fc5fc7026382cef3afc817e430e034f",
+    "code\\exo\\q2\\test_periodic_threshold.py": "6fa07750b06eb082452515068d98ab8ea12a917b34d74981020e8eb013b54431",
+    "code\\exo\\q2\\test_q1_adapter.py": "5b69906cf3889630388493fd6450ef0c07eff73f249729631ddf798683cf1d54",
+    "code\\exo\\q2\\test_recovery.py": "30d36c906b08954b857263106c0f16f73c6c2049b2b700d6231d699f4e2ffbe1",
+    "code\\exo\\q2\\test_rest_mode.py": "6c6683544460985e200a7b156f3d6d1c90b9673bdf9db69ec19d49854fa5b09b",
+    "code\\exo\\q2\\test_route_api.py": "e02887aa84ff95c1e64cb7f941e4b438b4cecc3092050e6c29ff24a007cdfa1f",
+    "code\\exo\\q2\\test_simulator.py": "cbe5bc1cae6c67debece330de0330b6274db2e5e592b44b44f23f8e60907110f",
+    "code\\exo\\q2\\test_stairs.py": "3d3ed7723248468c0ec3f808c46033c81f5e85c7c9e01b9606fb6a852220f0bc",
+    "code\\exo\\q2\\test_validation_api.py": "1d5d49b63aa130477e45f66503c328c89ae8dc0f5841a8c1f4b02f81acfd5665",
+    "code\\exo\\q2\\threshold_rest.py": "eeb0d611156b9dd09dfd769c7725baec0a5add2cf7843d06adc5584b36b77fe1",
+    "code\\exo\\q2\\validation_api.py": "945cfd368f7dc15a34a680f7fd34468982e65c796893cbfc88b9541b5eba31af",
+    "code\\exo\\q2\\verify_fixed15_exports.py": "007fd890e74dcdd7e21e719e298c1672afee63697ba568764fcec39bcefa0c7e",
+    "code\\exo\\q3\\depletion\\depletion_api.py": "41492c914eea65a40f23734dced9e36b4b52b804d6d35a7ba10b894076b53ba8",
+    "code\\exo\\q3\\depletion\\run_sensitivity.py": "a355b4ee2eaf34ff755c5bb5fdda610ca8f77692d47a481ff3e7cd8c6b83d20d",
+    "code\\exo\\q3\\depletion\\sensitivity_design.py": "629cfcbff87afef863fa1f021c3f720f0d8efa13e46b40fa0a86f7c525770043",
+    "code\\exo\\q3\\depletion\\mission_api.py": "2fb5691922bb176b02cb6e43624e2d257e04a093e440f41c0eba75b71bbecd74",
+    "code\\exo\\q3\\depletion\\explain_batch.py": "28dff7d5cb2117ce7ba62163365d56386439f26551d280adc659a8fb79dc56c2",
+    "code\\exo\\q2\\configs\\factorial90.json": "7b7c5c475805ecd9d855777afc64c1600323fab856740ec90f77aa5611b3b1b0"
+  },
+  "random_seed": "not applicable",
+  "protocol": "OAT: body/backpack, F0=.2,C=1, terrain/rest/assist unchanged; battery180Wh/kg, battery waist allocation; efficiency varied separately",
+  "targets_ascent_m": [
+    1000,
+    2000,
+    3000,
+    4000,
+    5000
+  ]
+}

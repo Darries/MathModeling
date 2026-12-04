@@ -1,0 +1,16 @@
+{
+  "source_hashes": {
+    "sensitivity_design.py": "629cfcbff87afef863fa1f021c3f720f0d8efa13e46b40fa0a86f7c525770043",
+    "run_sensitivity.py": "a355b4ee2eaf34ff755c5bb5fdda610ca8f77692d47a481ff3e7cd8c6b83d20d",
+    "audit_sensitivity.py": "df50f7a7a43dc822f9d69f115e78ca97957e1f4b7fa591b520811fd5457f4cc7",
+    "plot_sensitivity.py": "83763c2a965b27ec77b73e9d656acb7aff9c7884b50d858bd49100e0a1db90ce",
+    "summarize_sensitivity.py": "e7dc710b908eb850faa67c74e848a222715c6b70f93194f2312b2aaeb251a479",
+    "test_sensitivity_design.py": "35e423adafed3e512f996c8982b33815138a8d78bfb7a50d95c36092bbc481a2"
+  },
+  "tests_q3": 36,
+  "smoke_checks_passed": 27,
+  "q2_baselines_reproduced": 6,
+  "physiology_changed": false,
+  "random_seed": "not applicable",
+  "reviewed_figure": "figures/battery-efficiency-oat.png"
+}

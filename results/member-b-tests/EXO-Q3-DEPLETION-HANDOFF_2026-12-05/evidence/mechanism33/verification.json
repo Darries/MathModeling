@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "cases": 33,
+  "checks_passed": 198,
+  "checks_total": 198,
+  "source_summary_sha256": "51411dca54696ad726b81fbc6c4f93423974a958b4aecbb560780bc34d476b44",
+  "script_sha256": "28dff7d5cb2117ce7ba62163365d56386439f26551d280adc659a8fb79dc56c2",
+  "random_seed": "not applicable",
+  "method": "Saved geometry intersection and interval summation, not new simulation; no counterfactual beyond fatigue limit"
+}

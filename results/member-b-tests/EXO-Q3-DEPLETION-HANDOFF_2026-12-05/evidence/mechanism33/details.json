@@ -1,0 +1,2741 @@
+[
+  {
+    "summary": {
+      "case_id": "tourist-T1-F0-C0.8",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0,
+      "capacity_scale": 0.8,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.8689502686752434,
+      "fatigue_budget": 0.1310497313247566,
+      "fatigue_used": 0.11887024005058022,
+      "fatigue_remaining": 0.01217949127417639,
+      "required_distance_m": 377.3023870134457,
+      "actual_distance_m": 377.3023870134457,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 177.30238701344933,
+      "required_stairs_ascent_m": 79.29203798700972,
+      "actual_stairs_distance_m": 177.3023870134457,
+      "actual_stairs_time_s": 613.6652747348999,
+      "actual_stairs_fatigue_increment": 0.11005080555952651,
+      "actual_stairs_metabolic_J": 394761.0512870364,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 234.6069607851532,
+      "actual_level_fatigue_increment": 0.008819434491053713,
+      "actual_level_metabolic_J": 46099.404213613474,
+      "distance_to_first_level_m": 177.30238701344933
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 177.30238701344933,
+        "length_m": 177.30238701344933,
+        "ascent_m": 79.29203798700972
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 177.30238701344933,
+        "end_m": 377.3023870134457,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 177.3023870134457,
+        "time_s": 613.6652747348999,
+        "fatigue_increment": 0.11005080555952651,
+        "metabolic_J": 394761.0512870364
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 234.6069607851532,
+        "fatigue_increment": 0.008819434491053713,
+        "metabolic_J": 46099.404213613474
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T0-F0",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0,
+      "capacity_scale": 1.0,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.8310820467440493,
+      "fatigue_budget": 0.16891795325595071,
+      "fatigue_used": 0.0504410830598363,
+      "fatigue_remaining": 0.11847687019611441,
+      "required_distance_m": 288.1960588949405,
+      "actual_distance_m": 288.1960588949405,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 88.19605889494414,
+      "required_stairs_ascent_m": 39.442476607334015,
+      "actual_stairs_distance_m": 88.1960588949405,
+      "actual_stairs_time_s": 301.5176001481959,
+      "actual_stairs_fatigue_increment": 0.04338974169588494,
+      "actual_stairs_metabolic_J": 194481.35787618894,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 230.33475968040148,
+      "actual_level_fatigue_increment": 0.007051341363951358,
+      "actual_level_metabolic_J": 45749.599267978214,
+      "distance_to_first_level_m": 88.19605889494414
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 88.19605889494414,
+        "length_m": 88.19605889494414,
+        "ascent_m": 39.442476607334015
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 88.19605889494414,
+        "end_m": 288.1960588949405,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 88.1960588949405,
+        "time_s": 301.5176001481959,
+        "fatigue_increment": 0.04338974169588494,
+        "metabolic_J": 194481.35787618894
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 230.33475968040148,
+        "fatigue_increment": 0.007051341363951358,
+        "metabolic_J": 45749.599267978214
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T1-F0",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0,
+      "capacity_scale": 1.0,
+      "stop_reason": "fatigue_limit",
+      "fatigue_at_depletion": 0.9947257312699941,
+      "fatigue_budget": 0.0052742687300059155,
+      "fatigue_used": 0.0052742687300059155,
+      "fatigue_remaining": 0.0,
+      "required_distance_m": 208.88956429691098,
+      "actual_distance_m": 32.06784677253745,
+      "uncompleted_distance_m": 176.82171752437353,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 8.889564296914614,
+      "required_stairs_ascent_m": 3.97553401165124,
+      "actual_stairs_distance_m": 8.889564296910976,
+      "actual_stairs_time_s": 31.163711943365342,
+      "actual_stairs_fatigue_increment": 0.004456516512143738,
+      "actual_stairs_metabolic_J": 19990.20492177379,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 23.178282475626474,
+      "actual_level_time_s": 27.2665643432847,
+      "actual_level_fatigue_increment": 0.0008177522178621777,
+      "actual_level_metabolic_J": 5348.8752749714695,
+      "distance_to_first_level_m": 8.889564296914614
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 8.889564296914614,
+        "length_m": 8.889564296914614,
+        "ascent_m": 3.97553401165124
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 8.889564296914614,
+        "end_m": 208.88956429691098,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 8.889564296910976,
+        "time_s": 31.163711943365342,
+        "fatigue_increment": 0.004456516512143738,
+        "metabolic_J": 19990.20492177379
+      },
+      "level": {
+        "distance_m": 23.178282475626474,
+        "time_s": 27.2665643432847,
+        "fatigue_increment": 0.0008177522178621777,
+        "metabolic_J": 5348.8752749714695
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T2-F0",
+      "person": "tourist",
+      "terrain": "T2",
+      "initial_fatigue": 0,
+      "capacity_scale": 1.0,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.8296002832968098,
+      "fatigue_budget": 0.1703997167031902,
+      "fatigue_used": 0.04799506275979215,
+      "fatigue_remaining": 0.12240465394339806,
+      "required_distance_m": 477.6821032440712,
+      "actual_distance_m": 477.6821032440712,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 277.6821032440748,
+      "required_ramp_ascent_m": 43.439051272233,
+      "actual_ramp_distance_m": 277.6821032440712,
+      "actual_ramp_time_s": 318.26325051464664,
+      "actual_ramp_fatigue_increment": 0.04094387888528739,
+      "actual_ramp_metabolic_J": 186150.40183903466,
+      "required_stairs_m": 0,
+      "required_stairs_ascent_m": 0,
+      "actual_stairs_distance_m": 0.0,
+      "actual_stairs_time_s": 0.0,
+      "actual_stairs_fatigue_increment": 0.0,
+      "actual_stairs_metabolic_J": 0.0,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 230.17857979076507,
+      "actual_level_fatigue_increment": 0.007051183874504763,
+      "actual_level_metabolic_J": 45736.796701301326,
+      "distance_to_first_level_m": 277.6821032440748
+    },
+    "profile": [
+      {
+        "kind": "ramp",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 277.6821032440748,
+        "length_m": 277.6821032440748,
+        "ascent_m": 43.439051272233
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 277.6821032440748,
+        "end_m": 477.6821032440712,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 277.6821032440712,
+        "time_s": 318.26325051464664,
+        "fatigue_increment": 0.04094387888528739,
+        "metabolic_J": 186150.40183903466
+      },
+      "stairs": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 230.17857979076507,
+        "fatigue_increment": 0.007051183874504763,
+        "metabolic_J": 45736.796701301326
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T3-F0",
+      "person": "tourist",
+      "terrain": "T3",
+      "initial_fatigue": 0,
+      "capacity_scale": 1.0,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.8697221719581968,
+      "fatigue_budget": 0.1302778280418032,
+      "fatigue_used": 0.10965655826816478,
+      "fatigue_remaining": 0.02062126977363843,
+      "required_distance_m": 386.6887593689171,
+      "actual_distance_m": 386.6887593689171,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 186.68875936892437,
+      "required_stairs_ascent_m": 96.05057428134245,
+      "actual_stairs_distance_m": 186.6887593689171,
+      "actual_stairs_time_s": 619.1520137267289,
+      "actual_stairs_fatigue_increment": 0.10260131203028033,
+      "actual_stairs_metabolic_J": 452560.5314193719,
+      "required_level_m": 199.99999999999272,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 234.29536975207157,
+      "actual_level_fatigue_increment": 0.007055246237884449,
+      "actual_level_metabolic_J": 46073.91272307836,
+      "distance_to_first_level_m": 186.68875936892437
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 186.68875936892437,
+        "length_m": 186.68875936892437,
+        "ascent_m": 96.05057428134245
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 186.68875936892437,
+        "end_m": 386.6887593689171,
+        "length_m": 199.99999999999272,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 186.6887593689171,
+        "time_s": 619.1520137267289,
+        "fatigue_increment": 0.10260131203028033,
+        "metabolic_J": 452560.5314193719
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 234.29536975207157,
+        "fatigue_increment": 0.007055246237884449,
+        "metabolic_J": 46073.91272307836
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T0-F0-C1.2",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.8395181263973807,
+      "fatigue_budget": 0.16048187360261934,
+      "fatigue_used": 0.02726705283559583,
+      "fatigue_remaining": 0.1332148207670235,
+      "required_distance_m": 252.19478487979723,
+      "actual_distance_m": 252.19478487979723,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 52.194784879800864,
+      "required_stairs_ascent_m": 23.342217412442583,
+      "actual_stairs_distance_m": 52.194784879797226,
+      "actual_stairs_time_s": 178.3607384652787,
+      "actual_stairs_fatigue_increment": 0.02139140821799901,
+      "actual_stairs_metabolic_J": 115055.09519568809,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 229.7731334018099,
+      "actual_level_fatigue_increment": 0.00587564461759682,
+      "actual_level_metabolic_J": 45703.55509940322,
+      "distance_to_first_level_m": 52.194784879800864
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 52.194784879800864,
+        "length_m": 52.194784879800864,
+        "ascent_m": 23.342217412442583
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 52.194784879800864,
+        "end_m": 252.19478487979723,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 52.194784879797226,
+        "time_s": 178.3607384652787,
+        "fatigue_increment": 0.02139140821799901,
+        "metabolic_J": 115055.09519568809
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 229.7731334018099,
+        "fatigue_increment": 0.00587564461759682,
+        "metabolic_J": 45703.55509940322
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T1-F0-C1.2",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.9858774375560352,
+      "fatigue_budget": 0.014122562443964815,
+      "fatigue_used": 0.006109010149529137,
+      "fatigue_remaining": 0.008013552294435677,
+      "required_distance_m": 200.54941786291238,
+      "actual_distance_m": 200.54941786291238,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 0.549417862916016,
+      "required_stairs_ascent_m": 0.24570713790657453,
+      "actual_stairs_distance_m": 0.549417862912378,
+      "actual_stairs_time_s": 1.9223529964874615,
+      "actual_stairs_fatigue_increment": 0.0002291997107457533,
+      "actual_stairs_metabolic_J": 1233.6466910212807,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 234.83994177811837,
+      "actual_level_fatigue_increment": 0.005879810438783384,
+      "actual_level_metabolic_J": 46118.46300820978,
+      "distance_to_first_level_m": 0.549417862916016
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 0.549417862916016,
+        "length_m": 0.549417862916016,
+        "ascent_m": 0.24570713790657453
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 0.549417862916016,
+        "end_m": 200.54941786291238,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 0.549417862912378,
+        "time_s": 1.9223529964874615,
+        "fatigue_increment": 0.0002291997107457533,
+        "metabolic_J": 1233.6466910212807
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 234.83994177811837,
+        "fatigue_increment": 0.005879810438783384,
+        "metabolic_J": 46118.46300820978
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T2-F0-C1.2",
+      "person": "tourist",
+      "terrain": "T2",
+      "initial_fatigue": 0,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.8381380682737396,
+      "fatigue_budget": 0.1618619317262604,
+      "fatigue_used": 0.025472527137683443,
+      "fatigue_remaining": 0.13638940458857696,
+      "required_distance_m": 359.5127511154169,
+      "actual_distance_m": 359.5127511154169,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 159.51275111542054,
+      "required_ramp_ascent_m": 24.9532918878363,
+      "actual_ramp_distance_m": 159.5127511154169,
+      "actual_ramp_time_s": 182.7570643068466,
+      "actual_ramp_fatigue_increment": 0.01959698885566552,
+      "actual_ramp_metabolic_J": 106913.62648822668,
+      "required_stairs_m": 0,
+      "required_stairs_ascent_m": 0,
+      "actual_stairs_distance_m": 0.0,
+      "actual_stairs_time_s": 0.0,
+      "actual_stairs_fatigue_increment": 0.0,
+      "actual_stairs_metabolic_J": 0.0,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 229.64750080471276,
+      "actual_level_fatigue_increment": 0.0058755382820179225,
+      "actual_level_metabolic_J": 45693.25298043637,
+      "distance_to_first_level_m": 159.51275111542054
+    },
+    "profile": [
+      {
+        "kind": "ramp",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 159.51275111542054,
+        "length_m": 159.51275111542054,
+        "ascent_m": 24.9532918878363
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 159.51275111542054,
+        "end_m": 359.5127511154169,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 159.5127511154169,
+        "time_s": 182.7570643068466,
+        "fatigue_increment": 0.01959698885566552,
+        "metabolic_J": 106913.62648822668
+      },
+      "stairs": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 229.64750080471276,
+        "fatigue_increment": 0.0058755382820179225,
+        "metabolic_J": 45693.25298043637
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T3-F0-C1.2",
+      "person": "tourist",
+      "terrain": "T3",
+      "initial_fatigue": 0,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7772185726485292,
+      "fatigue_budget": 0.22278142735147077,
+      "fatigue_used": 0.02802559858317999,
+      "fatigue_remaining": 0.19475582876829078,
+      "required_distance_m": 249.20834005155848,
+      "actual_distance_m": 249.20834005155848,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 49.208340051565756,
+      "required_stairs_ascent_m": 25.31748208816493,
+      "actual_stairs_distance_m": 49.20834005155848,
+      "actual_stairs_time_s": 159.51342240031954,
+      "actual_stairs_fatigue_increment": 0.02215202937645533,
+      "actual_stairs_metabolic_J": 117181.37710453484,
+      "required_level_m": 199.99999999999272,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 227.36191791668534,
+      "actual_level_fatigue_increment": 0.00587356920672466,
+      "actual_level_metabolic_J": 45505.66732405179,
+      "distance_to_first_level_m": 49.208340051565756
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 49.208340051565756,
+        "length_m": 49.208340051565756,
+        "ascent_m": 25.31748208816493
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 49.208340051565756,
+        "end_m": 249.20834005155848,
+        "length_m": 199.99999999999272,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 49.20834005155848,
+        "time_s": 159.51342240031954,
+        "fatigue_increment": 0.02215202937645533,
+        "metabolic_J": 117181.37710453484
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 227.36191791668534,
+        "fatigue_increment": 0.00587356920672466,
+        "metabolic_J": 45505.66732405179
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T4-F0-C1.2",
+      "person": "tourist",
+      "terrain": "T4",
+      "initial_fatigue": 0,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7998669156887139,
+      "fatigue_budget": 0.20013308431128607,
+      "fatigue_used": 0.057573255527940015,
+      "fatigue_remaining": 0.14255982878334605,
+      "required_distance_m": 308.36495253475005,
+      "actual_distance_m": 308.36495253475005,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 108.36495253475005,
+      "required_stairs_ascent_m": 60.11006043496349,
+      "actual_stairs_distance_m": 108.36495253475005,
+      "actual_stairs_time_s": 343.0364728965942,
+      "actual_stairs_fatigue_increment": 0.05169792412107366,
+      "actual_stairs_metabolic_J": 271195.2144341437,
+      "required_level_m": 200.0,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 229.403701925723,
+      "actual_level_fatigue_increment": 0.005875331406866358,
+      "actual_level_metabolic_J": 45673.25851980811,
+      "distance_to_first_level_m": 108.36495253475005
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 108.36495253475005,
+        "length_m": 108.36495253475005,
+        "ascent_m": 60.11006043496349
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 108.36495253475005,
+        "end_m": 308.36495253475005,
+        "length_m": 200.0,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 108.36495253475005,
+        "time_s": 343.0364728965942,
+        "fatigue_increment": 0.05169792412107366,
+        "metabolic_J": 271195.2144341437
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 229.403701925723,
+        "fatigue_increment": 0.005875331406866358,
+        "metabolic_J": 45673.25851980811
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T1-F0.2-C0.8",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 0.8,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.8402908177885204,
+      "fatigue_budget": 0.15970918221147956,
+      "fatigue_used": 0.1507570609804355,
+      "fatigue_remaining": 0.008952121231044052,
+      "required_distance_m": 429.0558354622517,
+      "actual_distance_m": 429.0558354622517,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 229.05583546225535,
+      "required_stairs_ascent_m": 102.43688374732199,
+      "actual_stairs_distance_m": 229.0558354622517,
+      "actual_stairs_time_s": 791.0426167125697,
+      "actual_stairs_fatigue_increment": 0.141937465580395,
+      "actual_stairs_metabolic_J": 509107.5885282152,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 234.7402603345472,
+      "actual_level_fatigue_increment": 0.008819595400040514,
+      "actual_level_metabolic_J": 46110.30878555695,
+      "distance_to_first_level_m": 229.05583546225535
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 229.05583546225535,
+        "length_m": 229.05583546225535,
+        "ascent_m": 102.43688374732199
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 229.05583546225535,
+        "end_m": 429.0558354622517,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 229.0558354622517,
+        "time_s": 791.0426167125697,
+        "fatigue_increment": 0.141937465580395,
+        "metabolic_J": 509107.5885282152
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 234.7402603345472,
+        "fatigue_increment": 0.008819595400040514,
+        "metabolic_J": 46110.30878555695
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T0-F0.2",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7874530787018161,
+      "fatigue_budget": 0.21254692129818387,
+      "fatigue_used": 0.10420408276361004,
+      "fatigue_remaining": 0.10834283853457383,
+      "required_distance_m": 397.9087652040507,
+      "actual_distance_m": 397.9087652040507,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 197.90876520405436,
+      "required_stairs_ascent_m": 88.50749046786211,
+      "actual_stairs_distance_m": 197.90876520405072,
+      "actual_stairs_time_s": 674.654167843597,
+      "actual_stairs_fatigue_increment": 0.09715233550888658,
+      "actual_stairs_metabolic_J": 435419.8022889115,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 230.73869829987234,
+      "actual_level_fatigue_increment": 0.007051747254723462,
+      "actual_level_metabolic_J": 45782.705759185475,
+      "distance_to_first_level_m": 197.90876520405436
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 197.90876520405436,
+        "length_m": 197.90876520405436,
+        "ascent_m": 88.50749046786211
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 197.90876520405436,
+        "end_m": 397.9087652040507,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 197.90876520405072,
+        "time_s": 674.654167843597,
+        "fatigue_increment": 0.09715233550888658,
+        "metabolic_J": 435419.8022889115
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 230.73869829987234,
+        "fatigue_increment": 0.007051747254723462,
+        "metabolic_J": 45782.705759185475
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T1-F0.2",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "stop_reason": "fatigue_limit",
+      "fatigue_at_depletion": 0.9668108612184376,
+      "fatigue_budget": 0.03318913878156238,
+      "fatigue_used": 0.03318913878156238,
+      "fatigue_remaining": 0.0,
+      "required_distance_m": 267.745917626602,
+      "actual_distance_m": 66.32099784983802,
+      "uncompleted_distance_m": 201.424919776764,
+      "end_terrain_kind": "stairs",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 67.74591762660566,
+      "required_stairs_ascent_m": 30.296895402238295,
+      "actual_stairs_distance_m": 66.32099784983802,
+      "actual_stairs_time_s": 231.94418878343276,
+      "actual_stairs_fatigue_increment": 0.03318913878156238,
+      "actual_stairs_metabolic_J": 148862.5159685655,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 0.0,
+      "actual_level_time_s": 0.0,
+      "actual_level_fatigue_increment": 0.0,
+      "actual_level_metabolic_J": 0.0,
+      "distance_to_first_level_m": 67.74591762660566
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 67.74591762660566,
+        "length_m": 67.74591762660566,
+        "ascent_m": 30.296895402238295
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 67.74591762660566,
+        "end_m": 267.745917626602,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 66.32099784983802,
+        "time_s": 231.94418878343276,
+        "fatigue_increment": 0.03318913878156238,
+        "metabolic_J": 148862.5159685655
+      },
+      "level": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T2-F0.2",
+      "person": "tourist",
+      "terrain": "T2",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7851104583129255,
+      "fatigue_budget": 0.21488954168707453,
+      "fatigue_used": 0.10247998285991755,
+      "fatigue_remaining": 0.11240955882715697,
+      "required_distance_m": 847.9983141785269,
+      "actual_distance_m": 847.9983141785269,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 647.9983141785306,
+      "required_ramp_ascent_m": 101.36926962548988,
+      "actual_ramp_distance_m": 647.9983141785269,
+      "actual_ramp_time_s": 740.510455139105,
+      "actual_ramp_fatigue_increment": 0.09542839841278039,
+      "actual_ramp_metabolic_J": 433763.98641604907,
+      "required_stairs_m": 0,
+      "required_stairs_ascent_m": 0,
+      "actual_stairs_distance_m": 0.0,
+      "actual_stairs_time_s": 0.0,
+      "actual_stairs_fatigue_increment": 0.0,
+      "actual_stairs_metabolic_J": 0.0,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 230.57643023820856,
+      "actual_level_fatigue_increment": 0.00705158444713716,
+      "actual_level_metabolic_J": 45769.40736071562,
+      "distance_to_first_level_m": 647.9983141785306
+    },
+    "profile": [
+      {
+        "kind": "ramp",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 647.9983141785306,
+        "length_m": 647.9983141785306,
+        "ascent_m": 101.36926962548988
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 647.9983141785306,
+        "end_m": 847.9983141785269,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 647.9983141785269,
+        "time_s": 740.510455139105,
+        "fatigue_increment": 0.09542839841278039,
+        "metabolic_J": 433763.98641604907
+      },
+      "stairs": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 230.57643023820856,
+        "fatigue_increment": 0.00705158444713716,
+        "metabolic_J": 45769.40736071562
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T3-F0.2",
+      "person": "tourist",
+      "terrain": "T3",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.0,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.8424861325294337,
+      "fatigue_budget": 0.15751386747056628,
+      "fatigue_used": 0.13949033960728185,
+      "fatigue_remaining": 0.018023527863284428,
+      "required_distance_m": 441.3599504768208,
+      "actual_distance_m": 441.3599504768208,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 241.3599504768281,
+      "required_stairs_ascent_m": 124.17867005052604,
+      "actual_stairs_distance_m": 241.3599504768208,
+      "actual_stairs_time_s": 798.7595454651091,
+      "actual_stairs_fatigue_increment": 0.13243498980684798,
+      "actual_stairs_metabolic_J": 584119.6992989887,
+      "required_level_m": 199.99999999999272,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 234.40236751416523,
+      "actual_level_fatigue_increment": 0.007055349800433874,
+      "actual_level_metabolic_J": 46082.66660264115,
+      "distance_to_first_level_m": 241.3599504768281
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 241.3599504768281,
+        "length_m": 241.3599504768281,
+        "ascent_m": 124.17867005052604
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 241.3599504768281,
+        "end_m": 441.3599504768208,
+        "length_m": 199.99999999999272,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 241.3599504768208,
+        "time_s": 798.7595454651091,
+        "fatigue_increment": 0.13243498980684798,
+        "metabolic_J": 584119.6992989887
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 234.40236751416523,
+        "fatigue_increment": 0.007055349800433874,
+        "metabolic_J": 46082.66660264115
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T0-F0.2-C1.2",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7732862229301565,
+      "fatigue_budget": 0.22671377706984353,
+      "fatigue_used": 0.05742226529444583,
+      "fatigue_remaining": 0.1692915117753977,
+      "required_distance_m": 326.6170589873145,
+      "actual_distance_m": 326.6170589873145,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 126.61705898731816,
+      "required_stairs_ascent_m": 56.62487020134881,
+      "actual_stairs_distance_m": 126.61705898731452,
+      "actual_stairs_time_s": 428.9060326148465,
+      "actual_stairs_fatigue_increment": 0.0515478333958308,
+      "actual_stairs_metabolic_J": 277183.3804146032,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 228.35346140395995,
+      "actual_level_fatigue_increment": 0.005874431898615029,
+      "actual_level_metabolic_J": 45587.08669994117,
+      "distance_to_first_level_m": 126.61705898731816
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 126.61705898731816,
+        "length_m": 126.61705898731816,
+        "ascent_m": 56.62487020134881
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 126.61705898731816,
+        "end_m": 326.6170589873145,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 126.61705898731452,
+        "time_s": 428.9060326148465,
+        "fatigue_increment": 0.0515478333958308,
+        "metabolic_J": 277183.3804146032
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 228.35346140395995,
+        "fatigue_increment": 0.005874431898615029,
+        "metabolic_J": 45587.08669994117
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T1-F0.2-C1.2",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.9114046156780596,
+      "fatigue_budget": 0.08859538432194036,
+      "fatigue_used": 0.03892814137745826,
+      "fatigue_remaining": 0.049667242944482104,
+      "required_distance_m": 279.82751098861627,
+      "actual_distance_m": 279.82751098861627,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 79.8275109886199,
+      "required_stairs_ascent_m": 35.69994820903311,
+      "actual_stairs_distance_m": 79.82751098861627,
+      "actual_stairs_time_s": 276.4819416172177,
+      "actual_stairs_fatigue_increment": 0.033049714438421085,
+      "actual_stairs_metabolic_J": 177831.4076990677,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 233.12962140936725,
+      "actual_level_fatigue_increment": 0.0058784269390371735,
+      "actual_level_metabolic_J": 45978.51654939299,
+      "distance_to_first_level_m": 79.8275109886199
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 79.8275109886199,
+        "length_m": 79.8275109886199,
+        "ascent_m": 35.69994820903311
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 79.8275109886199,
+        "end_m": 279.82751098861627,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 79.82751098861627,
+        "time_s": 276.4819416172177,
+        "fatigue_increment": 0.033049714438421085,
+        "metabolic_J": 177831.4076990677
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 233.12962140936725,
+        "fatigue_increment": 0.0058784269390371735,
+        "metabolic_J": 45978.51654939299
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T2-F0.2-C1.2",
+      "person": "tourist",
+      "terrain": "T2",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7714530196393481,
+      "fatigue_budget": 0.2285469803606519,
+      "fatigue_used": 0.05619240944665693,
+      "fatigue_remaining": 0.17235457091399498,
+      "required_distance_m": 611.08120733119,
+      "actual_distance_m": 611.08120733119,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 411.0812073311936,
+      "required_ramp_ascent_m": 64.3072687569475,
+      "actual_ramp_distance_m": 411.08120733118994,
+      "actual_ramp_time_s": 466.867635505565,
+      "actual_ramp_fatigue_increment": 0.050318080995843895,
+      "actual_ramp_metabolic_J": 274329.86432125897,
+      "required_stairs_m": 0,
+      "required_stairs_ascent_m": 0,
+      "actual_stairs_distance_m": 0.0,
+      "actual_stairs_time_s": 0.0,
+      "actual_stairs_fatigue_increment": 0.0,
+      "actual_stairs_metabolic_J": 0.0,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 228.2337330081573,
+      "actual_level_fatigue_increment": 0.005874328450813038,
+      "actual_level_metabolic_J": 45577.25876267874,
+      "distance_to_first_level_m": 411.0812073311936
+    },
+    "profile": [
+      {
+        "kind": "ramp",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 411.0812073311936,
+        "length_m": 411.0812073311936,
+        "ascent_m": 64.3072687569475
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 411.0812073311936,
+        "end_m": 611.08120733119,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 411.08120733118994,
+        "time_s": 466.867635505565,
+        "fatigue_increment": 0.050318080995843895,
+        "metabolic_J": 274329.86432125897
+      },
+      "stairs": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 228.2337330081573,
+        "fatigue_increment": 0.005874328450813038,
+        "metabolic_J": 45577.25876267874
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T3-F0.2-C1.2",
+      "person": "tourist",
+      "terrain": "T3",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7506185984855561,
+      "fatigue_budget": 0.24938140151444388,
+      "fatigue_used": 0.055798115571557116,
+      "fatigue_remaining": 0.19358328594288676,
+      "required_distance_m": 311.08488683808173,
+      "actual_distance_m": 311.08488683808173,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 111.084886838089,
+      "required_stairs_ascent_m": 57.15270277034389,
+      "actual_stairs_distance_m": 111.08488683808173,
+      "actual_stairs_time_s": 359.3153040999023,
+      "actual_stairs_fatigue_increment": 0.04992450649972502,
+      "actual_stairs_metabolic_J": 264079.88167603244,
+      "required_level_m": 199.99999999999272,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 227.40738584107748,
+      "actual_level_fatigue_increment": 0.005873609071832098,
+      "actual_level_metabolic_J": 45509.40231254365,
+      "distance_to_first_level_m": 111.084886838089
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 111.084886838089,
+        "length_m": 111.084886838089,
+        "ascent_m": 57.15270277034389
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 111.084886838089,
+        "end_m": 311.08488683808173,
+        "length_m": 199.99999999999272,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 111.08488683808173,
+        "time_s": 359.3153040999023,
+        "fatigue_increment": 0.04992450649972502,
+        "metabolic_J": 264079.88167603244
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 227.40738584107748,
+        "fatigue_increment": 0.005873609071832098,
+        "metabolic_J": 45509.40231254365
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T4-F0.2-C1.2",
+      "person": "tourist",
+      "terrain": "T4",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7723641411640939,
+      "fatigue_budget": 0.2276358588359061,
+      "fatigue_used": 0.08574186515686133,
+      "fatigue_remaining": 0.14189399367904476,
+      "required_distance_m": 367.6948670294769,
+      "actual_distance_m": 367.6948670294769,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 167.69486702947688,
+      "required_stairs_ascent_m": 93.02037564721454,
+      "actual_stairs_distance_m": 167.69486702947688,
+      "actual_stairs_time_s": 529.6337666027684,
+      "actual_stairs_fatigue_increment": 0.0798665114141145,
+      "actual_stairs_metabolic_J": 418936.6511219044,
+      "required_level_m": 200.0,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 229.42998471485043,
+      "actual_level_fatigue_increment": 0.005875353742746836,
+      "actual_level_metabolic_J": 45675.414185979746,
+      "distance_to_first_level_m": 167.69486702947688
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 167.69486702947688,
+        "length_m": 167.69486702947688,
+        "ascent_m": 93.02037564721454
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 167.69486702947688,
+        "end_m": 367.6948670294769,
+        "length_m": 200.0,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 167.69486702947688,
+        "time_s": 529.6337666027684,
+        "fatigue_increment": 0.0798665114141145,
+        "metabolic_J": 418936.6511219044
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 229.42998471485043,
+        "fatigue_increment": 0.005875353742746836,
+        "metabolic_J": 45675.414185979746
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T1-F0.4-C0.8",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.4,
+      "capacity_scale": 0.8,
+      "stop_reason": "fatigue_limit",
+      "fatigue_at_depletion": 0.7932877760582447,
+      "fatigue_budget": 0.20671222394175526,
+      "fatigue_used": 0.20671222394175526,
+      "fatigue_remaining": 0.0,
+      "required_distance_m": 520.7303067524917,
+      "actual_distance_m": 512.5154198972741,
+      "uncompleted_distance_m": 8.214886855217628,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 320.7303067524954,
+      "required_stairs_ascent_m": 143.4349536685879,
+      "actual_stairs_distance_m": 320.73030675249174,
+      "actual_stairs_time_s": 1104.037740289612,
+      "actual_stairs_fatigue_increment": 0.19825445156032773,
+      "actual_stairs_metabolic_J": 711040.0346300268,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 191.78511314478237,
+      "actual_level_time_s": 225.46095662281732,
+      "actual_level_fatigue_increment": 0.00845777238142753,
+      "actual_level_metabolic_J": 44246.00755648021,
+      "distance_to_first_level_m": 320.7303067524954
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 320.7303067524954,
+        "length_m": 320.7303067524954,
+        "ascent_m": 143.4349536685879
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 320.7303067524954,
+        "end_m": 520.7303067524917,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 320.73030675249174,
+        "time_s": 1104.037740289612,
+        "fatigue_increment": 0.19825445156032773,
+        "metabolic_J": 711040.0346300268
+      },
+      "level": {
+        "distance_m": 191.78511314478237,
+        "time_s": 225.46095662281732,
+        "fatigue_increment": 0.00845777238142753,
+        "metabolic_J": 44246.00755648021
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T0-F0.4",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0.4,
+      "capacity_scale": 1.0,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7697585309668615,
+      "fatigue_budget": 0.23024146903313847,
+      "fatigue_used": 0.122685497753803,
+      "fatigue_remaining": 0.10755597127933547,
+      "required_distance_m": 435.81723747363867,
+      "actual_distance_m": 435.81723747363867,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 235.8172374736423,
+      "required_stairs_ascent_m": 105.460674651455,
+      "actual_stairs_distance_m": 235.81723747363867,
+      "actual_stairs_time_s": 802.7188903015704,
+      "actual_stairs_fatigue_increment": 0.11563371900839525,
+      "actual_stairs_metabolic_J": 518228.6547626655,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 230.77012180782185,
+      "actual_level_fatigue_increment": 0.007051778745407744,
+      "actual_level_metabolic_J": 45785.28087147932,
+      "distance_to_first_level_m": 235.8172374736423
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 235.8172374736423,
+        "length_m": 235.8172374736423,
+        "ascent_m": 105.460674651455
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 235.8172374736423,
+        "end_m": 435.81723747363867,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 235.81723747363867,
+        "time_s": 802.7188903015704,
+        "fatigue_increment": 0.11563371900839525,
+        "metabolic_J": 518228.6547626655
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 230.77012180782185,
+        "fatigue_increment": 0.007051778745407744,
+        "metabolic_J": 45785.28087147932
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T1-F0.4",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.4,
+      "capacity_scale": 1.0,
+      "stop_reason": "fatigue_limit",
+      "fatigue_at_depletion": 0.9467882969549293,
+      "fatigue_budget": 0.053211703045070724,
+      "fatigue_used": 0.053211703045070724,
+      "fatigue_remaining": 0.0,
+      "required_distance_m": 310.18637242119075,
+      "actual_distance_m": 106.47098789802476,
+      "uncompleted_distance_m": 203.715384523166,
+      "end_terrain_kind": "stairs",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 110.18637242119439,
+      "required_stairs_ascent_m": 49.27684378557975,
+      "actual_stairs_distance_m": 106.47098789802476,
+      "actual_stairs_time_s": 371.7062551005656,
+      "actual_stairs_fatigue_increment": 0.053211703045070724,
+      "actual_stairs_metabolic_J": 238656.27641644827,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 0.0,
+      "actual_level_time_s": 0.0,
+      "actual_level_fatigue_increment": 0.0,
+      "actual_level_metabolic_J": 0.0,
+      "distance_to_first_level_m": 110.18637242119439
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 110.18637242119439,
+        "length_m": 110.18637242119439,
+        "ascent_m": 49.27684378557975
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 110.18637242119439,
+        "end_m": 310.18637242119075,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 106.47098789802476,
+        "time_s": 371.7062551005656,
+        "fatigue_increment": 0.053211703045070724,
+        "metabolic_J": 238656.27641644827
+      },
+      "level": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T2-F0.4",
+      "person": "tourist",
+      "terrain": "T2",
+      "initial_fatigue": 0.4,
+      "capacity_scale": 1.0,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7670192685097018,
+      "fatigue_budget": 0.2329807314902982,
+      "fatigue_used": 0.12133666731305648,
+      "fatigue_remaining": 0.11164406417724171,
+      "required_distance_m": 976.5257704129217,
+      "actual_distance_m": 976.5257704129217,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 776.5257704129253,
+      "required_ramp_ascent_m": 121.47539348449911,
+      "actual_ramp_distance_m": 776.5257704129217,
+      "actual_ramp_time_s": 886.0764340551905,
+      "actual_ramp_fatigue_increment": 0.1142850522126867,
+      "actual_ramp_metabolic_J": 519416.56590248726,
+      "required_stairs_m": 0,
+      "required_stairs_ascent_m": 0,
+      "actual_stairs_distance_m": 0.0,
+      "actual_stairs_time_s": 0.0,
+      "actual_stairs_fatigue_increment": 0.0,
+      "actual_stairs_metabolic_J": 0.0,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 230.60695716047485,
+      "actual_level_fatigue_increment": 0.007051615100369779,
+      "actual_level_metabolic_J": 45771.909239615336,
+      "distance_to_first_level_m": 776.5257704129253
+    },
+    "profile": [
+      {
+        "kind": "ramp",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 776.5257704129253,
+        "length_m": 776.5257704129253,
+        "ascent_m": 121.47539348449911
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 776.5257704129253,
+        "end_m": 976.5257704129217,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 776.5257704129217,
+        "time_s": 886.0764340551905,
+        "fatigue_increment": 0.1142850522126867,
+        "metabolic_J": 519416.56590248726
+      },
+      "stairs": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 230.60695716047485,
+        "fatigue_increment": 0.007051615100369779,
+        "metabolic_J": 45771.909239615336
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T3-F0.4",
+      "person": "tourist",
+      "terrain": "T3",
+      "initial_fatigue": 0.4,
+      "capacity_scale": 1.0,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7983573611591658,
+      "fatigue_budget": 0.20164263884083422,
+      "fatigue_used": 0.19178255640729003,
+      "fatigue_remaining": 0.009860082433544193,
+      "required_distance_m": 537.4520077175839,
+      "actual_distance_m": 537.4520077175839,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 337.4520077175912,
+      "required_stairs_ascent_m": 173.61762563119757,
+      "actual_stairs_distance_m": 337.4520077175839,
+      "actual_stairs_time_s": 1113.3022086077108,
+      "actual_stairs_fatigue_increment": 0.1847268810525693,
+      "actual_stairs_metabolic_J": 814693.0001229438,
+      "required_level_m": 199.99999999999272,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 234.7392469424667,
+      "actual_level_fatigue_increment": 0.007055675354720736,
+      "actual_level_metabolic_J": 46110.22593747567,
+      "distance_to_first_level_m": 337.4520077175912
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 337.4520077175912,
+        "length_m": 337.4520077175912,
+        "ascent_m": 173.61762563119757
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 337.4520077175912,
+        "end_m": 537.4520077175839,
+        "length_m": 199.99999999999272,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 337.4520077175839,
+        "time_s": 1113.3022086077108,
+        "fatigue_increment": 0.1847268810525693,
+        "metabolic_J": 814693.0001229438
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 234.7392469424667,
+        "fatigue_increment": 0.007055675354720736,
+        "metabolic_J": 46110.22593747567
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T0-F0.4-C1.2",
+      "person": "tourist",
+      "terrain": "T0",
+      "initial_fatigue": 0.4,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7256253098364019,
+      "fatigue_budget": 0.27437469016359806,
+      "fatigue_used": 0.07899232616153784,
+      "fatigue_remaining": 0.19538236400206022,
+      "required_distance_m": 380.46595587722913,
+      "actual_distance_m": 380.46595587722913,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 180.46595587723277,
+      "required_stairs_ascent_m": 80.70682899319404,
+      "actual_stairs_distance_m": 180.46595587722913,
+      "actual_stairs_time_s": 607.49826184423,
+      "actual_stairs_fatigue_increment": 0.07311877826220725,
+      "actual_stairs_metabolic_J": 393105.41792060836,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 227.3376300851669,
+      "actual_level_fatigue_increment": 0.005873547899330589,
+      "actual_level_metabolic_J": 45503.672127473874,
+      "distance_to_first_level_m": 180.46595587723277
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 180.46595587723277,
+        "length_m": 180.46595587723277,
+        "ascent_m": 80.70682899319404
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 180.46595587723277,
+        "end_m": 380.46595587722913,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 180.46595587722913,
+        "time_s": 607.49826184423,
+        "fatigue_increment": 0.07311877826220725,
+        "metabolic_J": 393105.41792060836
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 227.3376300851669,
+        "fatigue_increment": 0.005873547899330589,
+        "metabolic_J": 45503.672127473874
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T1-F0.4-C1.2",
+      "person": "tourist",
+      "terrain": "T1",
+      "initial_fatigue": 0.4,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.8060220900869616,
+      "fatigue_budget": 0.19397790991303843,
+      "fatigue_used": 0.06860707874972871,
+      "fatigue_remaining": 0.12537083116330971,
+      "required_distance_m": 353.31965874206435,
+      "actual_distance_m": 353.31965874206435,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 153.319658742068,
+      "required_stairs_ascent_m": 68.56663584686677,
+      "actual_stairs_distance_m": 153.31965874206435,
+      "actual_stairs_time_s": 522.7743323838367,
+      "actual_stairs_fatigue_increment": 0.06273117166011277,
+      "actual_stairs_metabolic_J": 337382.22071557073,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 230.08414556019125,
+      "actual_level_fatigue_increment": 0.005875907089615939,
+      "actual_level_metabolic_J": 45729.055069198825,
+      "distance_to_first_level_m": 153.319658742068
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 153.319658742068,
+        "length_m": 153.319658742068,
+        "ascent_m": 68.56663584686677
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 153.319658742068,
+        "end_m": 353.31965874206435,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 153.31965874206435,
+        "time_s": 522.7743323838367,
+        "fatigue_increment": 0.06273117166011277,
+        "metabolic_J": 337382.22071557073
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 230.08414556019125,
+        "fatigue_increment": 0.005875907089615939,
+        "metabolic_J": 45729.055069198825
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T2-F0.4-C1.2",
+      "person": "tourist",
+      "terrain": "T2",
+      "initial_fatigue": 0.4,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7233479584163728,
+      "fatigue_budget": 0.2766520415836272,
+      "fatigue_used": 0.07828596012641431,
+      "fatigue_remaining": 0.1983660814572129,
+      "required_distance_m": 793.1640556263301,
+      "actual_distance_m": 793.1640556263301,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 593.1640556263337,
+      "required_ramp_ascent_m": 92.79130172299926,
+      "actual_ramp_distance_m": 593.1640556263301,
+      "actual_ramp_time_s": 669.4366201162629,
+      "actual_ramp_fatigue_increment": 0.07241251375532864,
+      "actual_ramp_metabolic_J": 394597.2466812091,
+      "required_stairs_m": 0,
+      "required_stairs_ascent_m": 0,
+      "actual_stairs_distance_m": 0.0,
+      "actual_stairs_time_s": 0.0,
+      "actual_stairs_fatigue_increment": 0.0,
+      "actual_stairs_metabolic_J": 0.0,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 227.2220364847235,
+      "actual_level_fatigue_increment": 0.005873446371085667,
+      "actual_level_metabolic_J": 45494.175780311045,
+      "distance_to_first_level_m": 593.1640556263337
+    },
+    "profile": [
+      {
+        "kind": "ramp",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 593.1640556263337,
+        "length_m": 593.1640556263337,
+        "ascent_m": 92.79130172299926
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 593.1640556263337,
+        "end_m": 793.1640556263301,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 593.1640556263301,
+        "time_s": 669.4366201162629,
+        "fatigue_increment": 0.07241251375532864,
+        "metabolic_J": 394597.2466812091
+      },
+      "stairs": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 227.2220364847235,
+        "fatigue_increment": 0.005873446371085667,
+        "metabolic_J": 45494.175780311045
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T3-F0.4-C1.2",
+      "person": "tourist",
+      "terrain": "T3",
+      "initial_fatigue": 0.4,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7315925708253034,
+      "fatigue_budget": 0.2684074291746966,
+      "fatigue_used": 0.07573589826267468,
+      "fatigue_remaining": 0.19267153091202194,
+      "required_distance_m": 355.6302564347243,
+      "actual_distance_m": 355.6302564347243,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 155.63025643473156,
+      "required_stairs_ascent_m": 80.07110635176687,
+      "actual_stairs_distance_m": 155.6302564347243,
+      "actual_stairs_time_s": 502.6297247517723,
+      "actual_stairs_fatigue_increment": 0.0698622582021381,
+      "actual_stairs_metabolic_J": 369528.1784642098,
+      "required_level_m": 199.99999999999272,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 227.44275370977994,
+      "actual_level_fatigue_increment": 0.005873640060536589,
+      "actual_level_metabolic_J": 45512.307527241624,
+      "distance_to_first_level_m": 155.63025643473156
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 155.63025643473156,
+        "length_m": 155.63025643473156,
+        "ascent_m": 80.07110635176687
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 155.63025643473156,
+        "end_m": 355.6302564347243,
+        "length_m": 199.99999999999272,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 155.6302564347243,
+        "time_s": 502.6297247517723,
+        "fatigue_increment": 0.0698622582021381,
+        "metabolic_J": 369528.1784642098
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 227.44275370977994,
+        "fatigue_increment": 0.005873640060536589,
+        "metabolic_J": 45512.307527241624
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "tourist-T4-F0.4-C1.2",
+      "person": "tourist",
+      "terrain": "T4",
+      "initial_fatigue": 0.4,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7527403494519976,
+      "fatigue_budget": 0.24725965054800236,
+      "fatigue_used": 0.10599331990303607,
+      "fatigue_remaining": 0.1412663306449663,
+      "required_distance_m": 410.4701303191505,
+      "actual_distance_m": 410.4701303191505,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 210.47013031915048,
+      "required_stairs_ascent_m": 116.74782258758232,
+      "actual_stairs_distance_m": 210.47013031915048,
+      "actual_stairs_time_s": 663.6564487633732,
+      "actual_stairs_fatigue_increment": 0.1001179451077383,
+      "actual_stairs_metabolic_J": 525143.3449834728,
+      "required_level_m": 200.0,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 229.45476623400464,
+      "actual_level_fatigue_increment": 0.005875374795297761,
+      "actual_level_metabolic_J": 45677.44668524556,
+      "distance_to_first_level_m": 210.47013031915048
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 210.47013031915048,
+        "length_m": 210.47013031915048,
+        "ascent_m": 116.74782258758232
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 210.47013031915048,
+        "end_m": 410.4701303191505,
+        "length_m": 200.0,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 210.47013031915048,
+        "time_s": 663.6564487633732,
+        "fatigue_increment": 0.1001179451077383,
+        "metabolic_J": 525143.3449834728
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 229.45476623400464,
+        "fatigue_increment": 0.005875374795297761,
+        "metabolic_J": 45677.44668524556
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "rescue-T1-F0-C1.2",
+      "person": "rescue",
+      "terrain": "T1",
+      "initial_fatigue": 0,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.8481219861078457,
+      "fatigue_budget": 0.15187801389215427,
+      "fatigue_used": 0.07239046987430575,
+      "fatigue_remaining": 0.07948754401784852,
+      "required_distance_m": 314.87382178388725,
+      "actual_distance_m": 314.87382178388725,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 114.87382178389089,
+      "required_stairs_ascent_m": 51.37313486879523,
+      "actual_stairs_distance_m": 114.87382178388725,
+      "actual_stairs_time_s": 394.57055689715344,
+      "actual_stairs_fatigue_increment": 0.06379694557028037,
+      "actual_stairs_metabolic_J": 337156.37015740643,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 231.86553624063527,
+      "actual_level_fatigue_increment": 0.00859352430402538,
+      "actual_level_metabolic_J": 61499.84055453266,
+      "distance_to_first_level_m": 114.87382178389089
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 114.87382178389089,
+        "length_m": 114.87382178389089,
+        "ascent_m": 51.37313486879523
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 114.87382178389089,
+        "end_m": 314.87382178388725,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 114.87382178388725,
+        "time_s": 394.57055689715344,
+        "fatigue_increment": 0.06379694557028037,
+        "metabolic_J": 337156.37015740643
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 231.86553624063527,
+        "fatigue_increment": 0.00859352430402538,
+        "metabolic_J": 61499.84055453266
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "rescue-T1-F0.2-C1.2",
+      "person": "rescue",
+      "terrain": "T1",
+      "initial_fatigue": 0.2,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7963363727184481,
+      "fatigue_budget": 0.20366362728155185,
+      "fatigue_used": 0.13360293381853505,
+      "fatigue_remaining": 0.0700606934630168,
+      "required_distance_m": 425.71246679649994,
+      "actual_distance_m": 425.71246679649994,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 225.71246679650358,
+      "required_stairs_ascent_m": 100.94168382522923,
+      "actual_stairs_distance_m": 225.71246679649994,
+      "actual_stairs_time_s": 772.4590600960073,
+      "actual_stairs_fatigue_increment": 0.1250073884572208,
+      "actual_stairs_metabolic_J": 660581.8412510518,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 232.24622225400526,
+      "actual_level_fatigue_increment": 0.008595545361314239,
+      "actual_level_metabolic_J": 61543.6582683773,
+      "distance_to_first_level_m": 225.71246679650358
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 225.71246679650358,
+        "length_m": 225.71246679650358,
+        "ascent_m": 100.94168382522923
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 225.71246679650358,
+        "end_m": 425.71246679649994,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 225.71246679649994,
+        "time_s": 772.4590600960073,
+        "fatigue_increment": 0.1250073884572208,
+        "metabolic_J": 660581.8412510518
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 232.24622225400526,
+        "fatigue_increment": 0.008595545361314239,
+        "metabolic_J": 61543.6582683773
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  },
+  {
+    "summary": {
+      "case_id": "rescue-T1-F0.4-C1.2",
+      "person": "rescue",
+      "terrain": "T1",
+      "initial_fatigue": 0.4,
+      "capacity_scale": 1.2,
+      "stop_reason": "target_reached",
+      "fatigue_at_depletion": 0.7769227748777975,
+      "fatigue_budget": 0.22307722512220252,
+      "fatigue_used": 0.15323260939585737,
+      "fatigue_remaining": 0.06984461572634515,
+      "required_distance_m": 461.48235328673036,
+      "actual_distance_m": 461.48235328673036,
+      "uncompleted_distance_m": 0.0,
+      "end_terrain_kind": "level",
+      "required_ramp_m": 0,
+      "required_ramp_ascent_m": 0,
+      "actual_ramp_distance_m": 0.0,
+      "actual_ramp_time_s": 0.0,
+      "actual_ramp_fatigue_increment": 0.0,
+      "actual_ramp_metabolic_J": 0.0,
+      "required_stairs_m": 261.482353286734,
+      "required_stairs_ascent_m": 116.93846337315055,
+      "actual_stairs_distance_m": 261.48235328673036,
+      "actual_stairs_time_s": 893.401100803283,
+      "actual_stairs_fatigue_increment": 0.14463701765048187,
+      "actual_stairs_metabolic_J": 764279.5305857239,
+      "required_level_m": 199.99999999999636,
+      "required_level_ascent_m": 0,
+      "actual_level_distance_m": 200.0,
+      "actual_level_time_s": 232.25496280907828,
+      "actual_level_fatigue_increment": 0.008595591745375497,
+      "actual_level_metabolic_J": 61544.66423167009,
+      "distance_to_first_level_m": 261.482353286734
+    },
+    "profile": [
+      {
+        "kind": "stairs",
+        "segment_index": 7,
+        "cycle_index": 2,
+        "start_m": 0.0,
+        "end_m": 261.482353286734,
+        "length_m": 261.482353286734,
+        "ascent_m": 116.93846337315055
+      },
+      {
+        "kind": "level",
+        "segment_index": 8,
+        "cycle_index": 2,
+        "start_m": 261.482353286734,
+        "end_m": 461.48235328673036,
+        "length_m": 199.99999999999636,
+        "ascent_m": 0
+      }
+    ],
+    "costs": {
+      "ramp": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      },
+      "stairs": {
+        "distance_m": 261.48235328673036,
+        "time_s": 893.401100803283,
+        "fatigue_increment": 0.14463701765048187,
+        "metabolic_J": 764279.5305857239
+      },
+      "level": {
+        "distance_m": 200.0,
+        "time_s": 232.25496280907828,
+        "fatigue_increment": 0.008595591745375497,
+        "metabolic_J": 61544.66423167009
+      },
+      "rest": {
+        "distance_m": 0.0,
+        "time_s": 0.0,
+        "fatigue_increment": 0.0,
+        "metabolic_J": 0.0
+      }
+    }
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "rows_verified": 450,
+  "all_classifications_unchanged": true,
+  "plateau_event_order_test": "passed",
+  "mission_api_sha256": "2fb5691922bb176b02cb6e43624e2d257e04a093e440f41c0eba75b71bbecd74"
+}

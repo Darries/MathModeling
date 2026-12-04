@@ -1,0 +1,321 @@
+[
+  {
+    "factor": "battery_mass_kg",
+    "level": 1,
+    "target_ascent_m": 1000,
+    "counts": {
+      "target_before_limit": 5,
+      "fatigue_before_target": 1
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 1,
+    "target_ascent_m": 2000,
+    "counts": {
+      "target_before_limit": 2,
+      "battery_before_target": 1,
+      "fatigue_before_target": 3
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 1,
+    "target_ascent_m": 3000,
+    "counts": {
+      "battery_before_target": 3,
+      "fatigue_before_target": 3
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 1,
+    "target_ascent_m": 4000,
+    "counts": {
+      "battery_before_target": 3,
+      "fatigue_before_target": 3
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 1,
+    "target_ascent_m": 5000,
+    "counts": {
+      "battery_before_target": 3,
+      "fatigue_before_target": 3
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 2,
+    "target_ascent_m": 1000,
+    "counts": {
+      "target_before_limit": 4,
+      "fatigue_before_target": 2
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 2,
+    "target_ascent_m": 2000,
+    "counts": {
+      "target_before_limit": 3,
+      "fatigue_before_target": 3
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 2,
+    "target_ascent_m": 3000,
+    "counts": {
+      "target_before_limit": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 2,
+    "target_ascent_m": 4000,
+    "counts": {
+      "target_before_limit": 1,
+      "battery_before_target": 1,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 2,
+    "target_ascent_m": 5000,
+    "counts": {
+      "battery_before_target": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 3,
+    "target_ascent_m": 1000,
+    "counts": {
+      "target_before_limit": 4,
+      "fatigue_before_target": 2
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 3,
+    "target_ascent_m": 2000,
+    "counts": {
+      "target_before_limit": 3,
+      "fatigue_before_target": 3
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 3,
+    "target_ascent_m": 3000,
+    "counts": {
+      "target_before_limit": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 3,
+    "target_ascent_m": 4000,
+    "counts": {
+      "target_before_limit": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 3,
+    "target_ascent_m": 5000,
+    "counts": {
+      "target_before_limit": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 4,
+    "target_ascent_m": 1000,
+    "counts": {
+      "target_before_limit": 4,
+      "fatigue_before_target": 2
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 4,
+    "target_ascent_m": 2000,
+    "counts": {
+      "target_before_limit": 3,
+      "fatigue_before_target": 3
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 4,
+    "target_ascent_m": 3000,
+    "counts": {
+      "target_before_limit": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 4,
+    "target_ascent_m": 4000,
+    "counts": {
+      "target_before_limit": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "battery_mass_kg",
+    "level": 4,
+    "target_ascent_m": 5000,
+    "counts": {
+      "target_before_limit": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.55,
+    "target_ascent_m": 1000,
+    "counts": {
+      "target_before_limit": 4,
+      "fatigue_before_target": 2
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.55,
+    "target_ascent_m": 2000,
+    "counts": {
+      "target_before_limit": 3,
+      "fatigue_before_target": 3
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.55,
+    "target_ascent_m": 3000,
+    "counts": {
+      "target_before_limit": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.55,
+    "target_ascent_m": 4000,
+    "counts": {
+      "battery_before_target": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.55,
+    "target_ascent_m": 5000,
+    "counts": {
+      "battery_before_target": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.6,
+    "target_ascent_m": 1000,
+    "counts": {
+      "target_before_limit": 4,
+      "fatigue_before_target": 2
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.6,
+    "target_ascent_m": 2000,
+    "counts": {
+      "target_before_limit": 3,
+      "fatigue_before_target": 3
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.6,
+    "target_ascent_m": 3000,
+    "counts": {
+      "target_before_limit": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.6,
+    "target_ascent_m": 4000,
+    "counts": {
+      "target_before_limit": 1,
+      "battery_before_target": 1,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.6,
+    "target_ascent_m": 5000,
+    "counts": {
+      "battery_before_target": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.7,
+    "target_ascent_m": 1000,
+    "counts": {
+      "target_before_limit": 4,
+      "fatigue_before_target": 2
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.7,
+    "target_ascent_m": 2000,
+    "counts": {
+      "target_before_limit": 3,
+      "fatigue_before_target": 3
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.7,
+    "target_ascent_m": 3000,
+    "counts": {
+      "target_before_limit": 2,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.7,
+    "target_ascent_m": 4000,
+    "counts": {
+      "target_before_limit": 1,
+      "battery_before_target": 1,
+      "fatigue_before_target": 4
+    }
+  },
+  {
+    "factor": "efficiency",
+    "level": 0.7,
+    "target_ascent_m": 5000,
+    "counts": {
+      "battery_before_target": 2,
+      "fatigue_before_target": 4
+    }
+  }
+]

@@ -1,2 +1,42 @@
 \subsection{Battery depletion and passive load}
-\pending{Use the shared dynamic simulation. Extend post-depletion behavior in a separate scenario, preserving the Task 2 stopping rule.}
+\label{sec:q3-depletion}
+\subsubsection*{State-continuous failure scenario}
+Task 2 ends at the first battery or fatigue limit. For cases that actually exhaust the battery, we open a separate continuation scenario: the user keeps wearing the device and depleted battery, while mechanical assistance and all electrical consumption become zero. Time, fatigue, distance, elevation, cumulative ascent, and accumulated metabolic energy remain continuous. The unpowered energy function from Task 1 is evaluated at the actual terrain and fatigue-dependent walking speed, with the same fatigue feedback and recovery rules as Task 2. No additional motor friction or locked-joint resistance is assumed.
+
+\subsubsection*{Load and loss of assistance}
+At the same terrain, speed, fatigue, and personnel state, we compare powered wear, unpowered wear, and no device:
+\begin{equation}
+ \Delta P_{\mathrm{carry}}=P_{\mathrm{off}}-P_{\mathrm{none}},\qquad
+ \Delta P_{\mathrm{loss}}=P_{\mathrm{off}}-P_{\mathrm{on}}.
+\end{equation}
+\indent The first measures the metabolic burden of retained device mass; the second measures the instantaneous loss of assistance. They use different reference conditions and must not be added. Neither quantity substitutes for joint-torque or gait-mismatch assessment.
+
+\begin{q2figure}
+\includegraphics[width=\linewidth]{figures/q3-depletion/risk-quantification-framework.pdf}
+\caption{Battery-depletion quantification at matched states. Dashed elements denote supplementary continuation.}
+\label{fig:q3-risk-framework}
+\end{q2figure}
+
+\subsubsection*{Constructed-case results}
+Of the 90 Task 2 cases, 33 reached battery depletion first. At their depletion states, the metabolic power comparisons are summarized below. The retained device and battery contribute an additional load even when no electrical energy remains.
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Scenario & Cases & $\Delta P_{\mathrm{carry}}$ (W) & $\Delta P_{\mathrm{loss}}$ (W)\\\midrule
+Tourist &30&51.04--68.85&52.31--61.68\\
+Rescue &3&55.84--55.95&60.46--60.86\\\bottomrule
+\end{tabular}
+\end{center}
+\hspace*{2em}The ranges describe constructed depletion states, not population estimates. All three rescue cases belong to terrain T1 with capacity scale $C=1.2$; the conditionally selected samples cannot establish a ranking of personnel risk.
+
+As a supplementary consequence check, we continue each depleted case until the next designated rest node or the fatigue limit, whichever comes first. In 29 of the 33 cases the node is reached first. This conditional result depends on the inherited fatigue, remaining terrain, and node placement; it is neither a safety probability nor a measure of the independent effect of depletion. Detailed continuation and common-task evaluations are retained in the reproducibility records.
+
+\subsubsection*{Parameter sensitivity and uncertainty}
+A further 36 one-factor runs cover two personnel scenarios, T0/T1/T4, $F_0=0.2$, and $C=1$. Battery mass varies from 1 to 4\,kg with capacity fixed at 180\,Wh/kg; drive efficiency varies from 0.55 to 0.70 at 2\,kg. The six shared baselines are counted once. Figure~\ref{fig:q3-oat} shows that capacity and retained mass create competing effects. For tourists on T4, increasing the battery from 2 to 4\,kg reduces first-limit ascent from 2925.8 to 2268.6\,m, with fatigue limiting both runs. On T0, increasing efficiency from 0.55 to 0.70 increases tourist ascent from 3754.1 to 4586.0\,m, with depletion limiting both runs. These comparisons retain the existing discrete rest decisions and do not isolate a universal mass penalty or solve joint optimization.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/q3-depletion/battery-efficiency-oat.pdf}
+\caption{First-limit ascent under battery and efficiency variations. Stars indicate depletion; triangles indicate fatigue exhaustion.}
+\label{fig:q3-oat}
+\end{figure}
+
+\hspace*{2em}Fatigue remains an endurance-oriented surrogate without human calibration. The long ascents produced by the idealized periodic route are conditional model outputs, not validated human capabilities. Rest-node placement, recovery parameters, and omitted passive-device resistance limit interpretation. The handoff therefore preserves full configurations and first-limit causes for later gait, joint-load, and deployment analyses, without assigning unsupported overall risk weights.

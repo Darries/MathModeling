@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "cases": 90,
+  "evaluations": 450,
+  "goal_states": 159,
+  "checks_passed": 1563,
+  "checks_total": 1563,
+  "method": "Re-read source intervals; verify hashes and reconstruct E/F/J/distance from interval endpoint and rates; verify goal time partition. No simulator calls."
+}

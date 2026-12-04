@@ -1,0 +1,386 @@
+{
+  "passed": true,
+  "case_count": 36,
+  "interval_count": 2245175,
+  "source_report_sha256": "f4cbab3632c0581a7c8fcffc68768de5f1b3fab2fbf17b196c8f25413e8a93f7",
+  "script_sha256": "df50f7a7a43dc822f9d69f115e78ca97957e1f4b7fa591b520811fd5457f4cc7",
+  "method": "Re-read all Q2/Q3 saved intervals; mass, electrical conversion, fatigue, time, route geometry and energy arithmetic; no simulator calls",
+  "cases": [
+    {
+      "case_id": "tourist-T0-F0.2-B1-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 39064,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 2760,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T0-F0.2-B2-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 80094,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 1812,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T0-F0.2-B3-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 121134,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 964,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T0-F0.2-B4-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 652526,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T0-F0.2-B2-eta0.55",
+      "traces": {
+        "q2": {
+          "intervals": 74235,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 1955,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T0-F0.2-B2-eta0.7",
+      "traces": {
+        "q2": {
+          "intervals": 91479,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 1857,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B1-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 37963,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 1604,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B2-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 78928,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 464,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B3-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 121374,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 2823,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B4-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 162480,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 1382,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B2-eta0.55",
+      "traces": {
+        "q2": {
+          "intervals": 73067,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 647,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T1-F0.2-B2-eta0.7",
+      "traces": {
+        "q2": {
+          "intervals": 90319,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 463,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B1-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 40116,
+          "passed": true
+        },
+        "q3": {
+          "intervals": 2857,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B2-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 48404,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B3-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 42599,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B4-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 36843,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B2-eta0.55",
+      "traces": {
+        "q2": {
+          "intervals": 48404,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "tourist-T4-F0.2-B2-eta0.7",
+      "traces": {
+        "q2": {
+          "intervals": 48404,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B1-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 19188,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B2-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 14067,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B3-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 13949,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B4-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 13844,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B2-eta0.55",
+      "traces": {
+        "q2": {
+          "intervals": 14067,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T0-F0.2-B2-eta0.7",
+      "traces": {
+        "q2": {
+          "intervals": 14067,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B1-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 31032,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B2-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 25559,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B3-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 25359,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B4-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 25250,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B2-eta0.55",
+      "traces": {
+        "q2": {
+          "intervals": 25559,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T1-F0.2-B2-eta0.7",
+      "traces": {
+        "q2": {
+          "intervals": 25559,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B1-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 15368,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B2-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 15108,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B3-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 15023,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B4-eta0.6",
+      "traces": {
+        "q2": {
+          "intervals": 14939,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B2-eta0.55",
+      "traces": {
+        "q2": {
+          "intervals": 15108,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "rescue-T4-F0.2-B2-eta0.7",
+      "traces": {
+        "q2": {
+          "intervals": 15108,
+          "passed": true
+        }
+      }
+    }
+  ]
+}

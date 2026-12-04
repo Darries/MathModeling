@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-05",
+  "source_commit": "732cc39a0c9383ee13cec8925ee35be115d656e8",
+  "manuscript_status": "local preliminary draft; not pushed",
+  "required_q1_path": "code/exo/q1/energy_model.py",
+  "required_q1_sha256": "e8ad3b9ab2768e272e38c44b7a437ebb952bd0bc05fe1699286b8b89394ad9fc",
+  "results_status": "constructed simulations; no human or device calibration",
+  "raw_trajectories_included": false
+}
