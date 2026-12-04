@@ -29,7 +29,7 @@ class FixedDurationRestPolicy(LookaheadRestPolicy):
             rested=replace(state,time_s=state.time_s+duration,battery_Wh=max(0,remaining),
                            fatigue=fatigue_after_rest(state.fatigue,duration,RecoveryParameters(config.recovery_per_s)),
                            metabolic_J=state.metabolic_J+config.resting_metabolic_W*duration)
-            post=(self.forecast(rested,index,config) if remaining>0 else dict(stop='battery_depleted_during_rest'))
+            post=(self.forecast(rested,index,config) if not config.battery_enabled or remaining>0 else dict(stop='battery_depleted_during_rest'))
         self.decisions.append(dict(state=asdict(state),platform_index=index,reason=reason,rest_seconds=duration,
                                    skip_rest_forecast=pre,after_rest_forecast=post))
         return duration

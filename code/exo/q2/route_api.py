@@ -96,7 +96,7 @@ def simulate_route(case,*,dt_s=.5,assistance_policy=None):
         else:walk+=duration
         previous_mode=step['mode']
     end=result['final_state']
-    result.update(config=asdict(p.config),decision_log=copy.deepcopy(p.rest_callback.decisions),
+    result.update(config=asdict(p.config),q3_restart_policy=('shared_default' if assistance_policy is None else 'custom'),decision_log=copy.deepcopy(p.rest_callback.decisions),
                   initial_state=asdict(result['trajectory'][0]['start']) if result['trajectory'] else asdict(end),
                   summary=dict(case_id=case.get('case_id'),stop_reason=result['stop_reason'],time_s=end.time_s,
                                walking_time_s=walk,rest_time_s=rest,rest_count=rest_count,distance_m=end.distance_m,

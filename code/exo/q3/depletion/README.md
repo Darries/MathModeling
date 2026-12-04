@@ -1,10 +1,36 @@
-# Q3断电负担：协议与接口设计
+# Q3断电负担：首版接口（2026-12-04）
 
-日期：2026-12-04。状态：用户已确认基准断电协议；仅完成设计，尚无可调用重启函数或Q3续行实验。
+## 已完成
 
-- PROTOCOL-2026-12-04.md：继承什么、断电后改变什么、任务终点和证据边界。
-- INTERFACE-DESIGN.md：计划函数、检查点、输出、边界处理及验收清单。
+用户已确认全关机、继续穿戴、继承Q2状态、前方下一平台为目标。已实现checkpoint_from_q2、next_platform_target、simulate_depletion、compare_transition_power。共用code/exo/q2/simulator.py的唯一积分器，Q2默认首次停止行为不变。
 
-唯一动态积分器继续为code/exo/q2/simulator.py中的simulate。现有Q2接口仍在首次电空/疲劳触限停止；不能把E0=0输入现有Q2期待继续。Q1能耗函数不改。此目录不能被当成已实现的Q3程序。
+原Q2的76项回归测试通过；新增20项Q3测试通过。一个tourist-T0-F0.2重放案例与原Q2终点一致，续行13项检查及6项导出复核通过。结果仍为构造情景，非人体或设备标定。
 
-下一步：增加保持Q2默认行为的检查点/恢复能力；实现全关机回调及目标事件；先以一个电空案例检验，再做批量。禁止直接执行未经审查的外部技能脚本。设计文档不构成真实登山或医疗安全指引。
+## 文件
+
+- PROTOCOL-2026-12-04.md：已确认数学与操作协议。
+- INTERFACE-DESIGN.md：原设计及边界，阅读顶部首版实现范围。
+- depletion_api.py：可调用API，不自动写文件。
+- run_one.py：小样本重放与导出，输出目录必须不存在。
+- test_restart.py、test_depletion_api.py：人工解析边界与接口测试。
+- IMPLEMENTATION-RECORD.md：实际运行、结果位置与限制。
+
+## 从仓库根目录运行
+
+```powershell
+python -m unittest discover -s code/exo/q2 -p 'test_*.py'
+python -m unittest discover -s code/exo/q3/depletion -p 'test_*.py'
+python code/exo/q3/depletion/run_one.py --output <新的本地输出目录>
+```
+
+仅Python标准库，不需要新安装依赖。确定性计算，无随机种子。run_one内默认重放游客T0、初始疲劳0.2；可选--baseline-summary指向此前Q2 summary.csv以核对旧终点。所用Q2案例为configs/current-small4.json。
+
+调用顺序：load_case/ simulate_route生成新版Q2结果 → checkpoint_from_q2保存存档 → next_platform_target确定目标 → simulate_depletion续行。Q3脚本旁可直接导入depletion_api；其余位置应将本目录加入模块搜索路径。
+
+注意：旧Q2结果未保存resume_context不能直接读档，需用当前程序重放；自定义助力策略尚未接入检查点协议。检查点绑定case与源码哈希，源码改变须重放，不可静默复用。
+
+## 首版范围
+
+仅支持下一指定平台，不自动进行更远任务、下山、拆卸、换电或提前断电情景。目标到达和疲劳同刻单独记录；时间保护为截尾，不能当作成功。E=0不表示设备质量为0。Q1不增加无依据故障摩擦。不能把人工构造的13/34计数当概率，也不能将疲劳余量称为临床安全余量。
+
+首次验证数据留本地，尚未推送。结果与假设须由团队审核。

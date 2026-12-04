@@ -103,9 +103,23 @@ class Config:
     accepted_domain_statuses: tuple = ('in_domain',)
 
 
+def route_cursor(route, distance_m):
+    """Canonical periodic cursor, including cycle/segment boundary normalization."""
+    if not isfinite(distance_m) or distance_m < 0:
+        raise ValueError('Invalid route distance')
+    length=sum(seg.length_m for seg in route)
+    cycle=int(distance_m/length);local=distance_m-cycle*length
+    for index,seg in enumerate(route):
+        if local < seg.length_m-1e-7:
+            return dict(cycle_index=cycle,segment_index=index,segment_offset_m=max(0.,local))
+        local-=seg.length_m
+    return dict(cycle_index=cycle+1,segment_index=0,segment_offset_m=0.)
+
+
 def simulate(config, energy_model, policy, *, rest_after_segments=None,
              extrapolation_approval=None, speed_ratio_model=None,
-             repeat_route=False, node_rest_model=None):
+             repeat_route=False, node_rest_model=None, initial_state=None,
+             initial_context=None, target_distance_m=None):
     """energy_model(person, segment, device, state, mode, assist) -> Power.
 
     Policy(state, segment, mode) returns caller-defined assist settings.
@@ -154,19 +168,54 @@ def simulate(config, energy_model, policy, *, rest_after_segments=None,
     state = State(0, 0, 0, 0, c.initial_fatigue, c.initial_battery_Wh, 0)
     trajectory = []
     cycle = 0
+    index, boundary, mode, mode_left = 0, c.route[0].length_m, 'walk', c.walk_interval_s
+    rest_context = None
+    if initial_state is not None:
+        if not repeat_route or not isinstance(initial_state,State):
+            raise ValueError('Restart requires State and periodic route')
+        vals=tuple(vars(initial_state).values())
+        if not all(isfinite(v) and v>=0 for v in vals) or initial_state.fatigue>c.fatigue_limit:
+            raise ValueError('Invalid restart state')
+        state=initial_state
+        cursor=route_cursor(c.route,state.distance_m)
+        index,cycle=cursor['segment_index'],cursor['cycle_index']
+        boundary=cycle*sum(x.length_m for x in c.route)+sum(x.length_m for x in c.route[:index+1])
+        context=initial_context or {}
+        mode=context.get('mode','walk');mode_left=context.get('mode_remaining_s',c.walk_interval_s)
+        rest_context=context.get('rest_context')
+        if mode not in ('walk','rest') or not isfinite(mode_left) or mode_left<0:
+            raise ValueError('Invalid restart mode context')
+        if mode_left<=1e-9:mode,mode_left,rest_context='walk',c.walk_interval_s,None
+    elif initial_context is not None:
+        raise ValueError('Mode context requires initial_state')
+    if target_distance_m is not None:
+        if not isfinite(target_distance_m) or target_distance_m < state.distance_m-1e-7:
+            raise ValueError('Target must be finite and not behind state')
     def finish(reason):
         return dict(final_state=state, stop_reason=reason, trajectory=trajectory,
                     numerical_method='piecewise-frozen rates; exact rest decay',
                     rest_after_segments=rest_plan,
                     extrapolation_approval=extrapolation_approval,
                     repeat_route=repeat_route, completed_cycles=cycle,
-                    scientific_validation='not performed')
+                    scientific_validation='not performed',
+                    resume_context=dict(mode=mode,mode_remaining_s=max(0.,mode_left),
+                                        rest_context=rest_context,
+                                        pending_boundary_index=(index if mode=='walk' and abs(state.distance_m-boundary)<1e-7 else None)))
     battery_hit = c.battery_enabled and state.battery_Wh <= 0
     fatigue_hit = state.fatigue >= c.fatigue_limit
+    if target_distance_m is not None and abs(state.distance_m-target_distance_m)<=1e-7:
+        return finish('simultaneous_target_fatigue' if fatigue_hit else 'target_already_reached')
     if battery_hit or fatigue_hit:
         return finish('simultaneous' if battery_hit and fatigue_hit else
                       'battery_depleted' if battery_hit else 'fatigue_limit')
-    index, boundary, mode, mode_left = 0, c.route[0].length_m, 'walk', c.walk_interval_s
+    pending=(initial_context or {}).get('pending_boundary_index')
+    if pending is not None and node_rest_model is not None:
+        if type(pending) is not int or not 0<=pending<len(c.route):raise ValueError('Invalid pending boundary')
+        seconds=node_rest_model(state,pending,c)
+        if not isfinite(seconds) or seconds<0:raise ValueError('Invalid rest duration')
+        if seconds:
+            mode,mode_left='rest',seconds
+            rest_context=dict(start_time_s=state.time_s,planned_duration_s=seconds)
     while state.time_s < c.max_time_s:
         seg = c.route[index]
         ratio = 1.0
@@ -199,7 +248,9 @@ def simulate(config, energy_model, policy, *, rest_after_segments=None,
         tb = (state.battery_Wh*3600/p.P_electric_W
               if c.battery_enabled and p.P_electric_W > 0 else float('inf'))
         tf = ((c.fatigue_limit-state.fatigue)/rate if rate > 0 else float('inf'))
-        h = min(horizon, tb, tf)
+        tt=((target_distance_m-state.distance_m)/speed
+            if target_distance_m is not None and speed else float('inf'))
+        h = min(horizon, tb, tf, tt)
         # A tie is a time-based numerical classification, not an extra integration step.
         bh = tb <= h + c.event_time_tolerance_s
         fh = tf <= h + c.event_time_tolerance_s
@@ -218,7 +269,12 @@ def simulate(config, energy_model, policy, *, rest_after_segments=None,
                                speed_ratio=ratio if mode=='walk' else 0,
                                cadence_risers_min=(seg.cadence_footfalls_s*seg.stairs_per_footfall*60
                                                    if mode=='walk' and isinstance(seg,StairSegment) else None)))
+        th=target_distance_m is not None and tt<=h+c.event_time_tolerance_s
+        if th:
+            mode_left-=h
+            return finish('simultaneous_target_fatigue' if fh else 'target_reached')
         if bh or fh:
+            mode_left-=h
             return finish('simultaneous' if bh and fh else
                           'battery_depleted' if bh else 'fatigue_limit')
         if speed and state.distance_m >= boundary-1e-9:
@@ -238,11 +294,14 @@ def simulate(config, energy_model, policy, *, rest_after_segments=None,
                     raise ValueError('Node rest callback must return finite nonnegative seconds')
             if rest_seconds > 0:
                 mode, mode_left = 'rest', rest_seconds
+                rest_context=dict(start_time_s=state.time_s,planned_duration_s=rest_seconds)
                 continue
         mode_left -= h
         if mode_left <= 1e-9:
             if mode == 'walk' and c.rest_duration_s > 0:
                 mode, mode_left = 'rest', c.rest_duration_s
+                rest_context=dict(start_time_s=state.time_s,planned_duration_s=c.rest_duration_s)
             else:
                 mode, mode_left = 'walk', c.walk_interval_s
+                rest_context=None
     return finish('time_limit')

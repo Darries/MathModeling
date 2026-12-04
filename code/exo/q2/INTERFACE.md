@@ -49,7 +49,7 @@ State：time_s、distance_m、elevation_m、ascent_m、fatigue、battery_Wh、me
 
 第二问到首限立即停。若电空，Q3从保存的断电状态另开分支，必须保留F、位置、净高程、累计爬升、已用时、人员与设备质量；关闭助力并明确断电后电源/附加功耗、速度、休息及新停止条件。不能直接把E0=0传给Q2期待继续，它会正确立即终止。
 
-当前尚未提供Q3专用restart接口或断电后程序；这是后续工作，不虚称已实现。当前原始State初始化从起点开始，Q3需要另行设计明确的重启状态入口。第三问的步态失配/关节力矩风险也不由本批第二问程序自动给出。
+2026-12-04已新增独立的Q3断电接口，见`../q3/depletion/README.md`。Q2的simulate_route仍从起点运行并在首限停止；Q3通过检查点调用同一simulate续行，不使用另一个积分器。旧结果缺少重启上下文时必须重放。第三问的步态失配/关节力矩风险也不由本批第二问程序自动给出。
 
 ## 给丙的使用协议
 
@@ -62,4 +62,4 @@ State：time_s、distance_m、elevation_m、ascent_m、fatigue、battery_Wh、me
 
 ## Q3断电协议设计更新（2026-12-04）
 
-已确认的全关机、继续穿戴、继承状态与下一平台目标见[断电协议](../q3/depletion/PROTOCOL-2026-12-04.md)；计划字段与函数见[接口设计](../q3/depletion/INTERFACE-DESIGN.md)。目前仅完成设计，重启函数尚未实现，以上Q2首限行为不变。
+已确认的全关机、继续穿戴、继承状态与下一平台目标见[断电协议](../q3/depletion/PROTOCOL-2026-12-04.md)；计划字段与函数见[接口设计](../q3/depletion/INTERFACE-DESIGN.md)。首版已实现并通过小样本衔接验证，详见该目录README和IMPLEMENTATION-RECORD；以上Q2首限行为不变。
