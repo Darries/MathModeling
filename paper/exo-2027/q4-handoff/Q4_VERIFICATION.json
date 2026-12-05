@@ -1,0 +1,25 @@
+{
+  "tourist": {
+    "tested": 28,
+    "eligible": 10,
+    "pareto": 5,
+    "best_J": 0.6624390100259225,
+    "mixed_difference": 0.13611290915869045
+  },
+  "rescue": {
+    "tested": 28,
+    "eligible": 15,
+    "pareto": 15,
+    "best_J": 0.6666666666666666
+  },
+  "annual_cost_CNY": 4316.303963698232,
+  "break_even_at_180_services_CNY": 23.97946646499018,
+  "annual_swap_minus_whole_CNY": 16869.53291186382,
+  "conditional_fleet": {
+    "rescue-1-reference": 1,
+    "tourist-1.6875-early": 7
+  },
+  "checked_figure_sources": 7,
+  "unchanged_team_template_files": 100,
+  "formal_joint_status": "pending"
+}

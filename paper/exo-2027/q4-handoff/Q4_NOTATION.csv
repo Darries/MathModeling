@@ -1,0 +1,22 @@
+symbol,meaning,unit,domain,upstream_or_collision_note
+F,inherited fatigue state,dimensionless,0–1 in evaluated trajectories,Same Q2 interpretation
+E,remaining battery energy,Wh,0 to nominal energy,Electrical power is W; 3600 J per Wh
+E_nom,nominal battery capacity,Wh,180–720 on the tested interval,Distinct from evaluated arrival reserve
+m_b,battery mass,kg,1–4 with seven tested settings,Waist mounted in this grid
+P_0,terrain base mechanical assistance,W,20 on ramp and 23 on level/stairs in this experiment,Name differs from policy identifier P0
+P_a,delivered mechanical power command,W,0–23,Aggregate power does not identify joint moment
+r,battery derating trigger,fraction,.15/.20/.30,Distinct from arrival reserve 0.10
+k,retained assistance in derating,fraction,.75 or .90,Control setting
+f,normalized fatigue boost trigger,dimensionless,0 or .40,Distinct from state F
+H_j,positive ascent to first powered limit,m,nonnegative,Route-dependent and distinct from fixed mission distance
+M_a;j and M_0;j,assisted and unequipped matched-task metabolic integrals,J,paired completed routes with positive baseline,Use M notation to avoid collision with battery E
+H; B; D_b,worst-route ascent savings and battery fraction used,m; percent; fraction,computed on common conditional routes,D_b is the largest battery depletion fraction at arrival
+J,normalized score,dimensionless,0–1 when normalized coordinates are bounded,The manuscript symbol J is distinct from the joule unit
+F_cal,conditional search set,set,subset of tested grid,Written as calligraphic F to distinguish from fatigue
+n; p,annual modeled services and rental price,services/year; CNY/service,nonnegative n and p,Separate from integer procurement n_d
+A; Y; d,annuity factor service lifetime and discount rate,dimensionless; years; fraction,positive lifetime and discount factor,Index d elsewhere denotes a device type
+c_d; n_d; K,purchase cost by device integer fleet and procurement budget,CNY/device; devices; CNY,nonnegative,Body and infrastructure and initial pack counted in purchase price
+x_dsπ,device pattern assignment,devices,nonnegative integer,Season-specific assignment rather than purchase
+N_sj; D_sj,provided and demanded daily services,services/day,nonnegative integers,Route index j shared with fixed tasks by context
+ρ; ε,seasonal demand floor and metabolic benefit minimum,fraction; MJ/year,nonnegative,ε constraint sets physical benefit independently of profit
+E_hat_rem,forecast remaining electrical use,Wh,nonnegative,Reference-trajectory estimate
