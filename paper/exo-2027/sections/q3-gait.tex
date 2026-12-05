@@ -1,2 +1,48 @@
-\subsection{Gait timing mismatch}
-\pending{Define phase mismatch and its additional impact cost with evidence; report assumptions and validity limits.}
+\subsection{Gait timing mismatch}\label{sec:q3-gait}
+
+\paragraph{Event matching and phase error.}
+Each stride runs from foot contact $t_i$ to the next contact $t_{i+1}$ on the same side. An assistance request is paired with a recorded onset $t_{\mathrm{on}}$ by request ID. For an unlabelled onset, pairing requires a unique match within the request window for the same side and joint.
+
+All event times are in seconds. Let $\phi_\star\in[0,1)$ be the prescribed reference onset phase, expressed as a fraction of the stride. For an onset within the stride, the actual phase $\phi$ and signed phase error $e_\phi$ are
+\begin{equation}\label{eq:q3-gait-phase}
+T=t_{i+1}-t_i,\qquad
+\phi=\frac{t_{\mathrm{on}}-t_i}{T},\qquad
+e_\phi=100\bigl[(\phi-\phi_\star+0.5)\bmod 1-0.5\bigr].
+\end{equation}
+The error $e_\phi$ gives the shortest signed difference in stride percentage points. The linear delay $t_{\mathrm{on}}-t_i-T\phi_\star$ preserves chronological order in seconds.
+
+For observed data, the interface records the execution-feedback source and flags phase wrapping, cross-stride onsets and ambiguous matches. An explicitly linked onset outside the window is flagged separately. An absent onset counts as a missed trigger only with full window coverage.
+
+\paragraph{Collision and compensation model.}
+Task~\ref{sec:q2} supplies the simulated speed $v$ (m/s) and stride-averaged bilateral mechanical assist power $P_a$ (W). The comparison holds these inputs and total supported mass $m$ (kg) fixed. With two step-to-step transitions per same-side stride, the mechanical energy available per transition is $P_aT/2$ (J).
+
+The reference rectangular pulse spans a fraction $w\in(0,0.5]$ of the stride immediately before opposite-foot contact, assumed to occur at phase 0.5. The dimensionless coefficient $\beta\in[0,1]$ is the assumed share of assist energy available for collision unloading. A signed offset $\delta=e_\phi/100$ leaves a fraction $\max(0,1-|\delta|/w)$ of the pulse inside the original window.
+
+We adapt the inelastic velocity projection in Kuo's step-to-step model~\cite{q3-gait-kuo}. The angle $2a$ is the included angle between the two legs, with $a$ their half-angle. The positive-part operator $[x]_+=\max(0,x)$ restricts the projection to the unloading branch. Effective push-off work $U(\delta)$ and collision loss $L(\delta)$ are measured in joules per transition. Relative to the aligned loss $L(0)$, the compensatory metabolic energy proxy uses the assumed positive-work efficiency $\eta_+\in(0,1]$:
+\begin{equation}\label{eq:q3-gait-collision}
+\begin{aligned}
+U(\delta)&=\beta\,\frac{P_aT}{2}\max(0,1-|\delta|/w),\\
+L(\delta)&=\frac{m}{2}
+\left[v\sin(2a)-\sqrt{2U(\delta)/m}\cos(2a)\right]_+^2,\\
+\Delta L&=L(\delta)-L(0),\qquad
+\Delta E_{\mathrm{comp}}=\Delta L/\eta_+.
+\end{aligned}
+\end{equation}
+The term $\sqrt{2U/m}$ is the speed associated with kinetic energy $U$. The scenario value $\eta_+=0.25$ draws on the regression without swing-leg correction in Donelan et al., Fig.~6~\cite{q3-gait-donelan}. At fixed $\Delta L$, a lower assumed efficiency increases the compensation estimate.
+
+\paragraph{Constructed verification.}
+The T0 and T4 ramp and stair windows cover tourist and rescue configurations, with a constructed stride period of $T=1\,\mathrm{s}$. Across 112 constructed records, the maximum offset recovery error was below $5\times10^{-12}$ stride percentage points. Independent checks reproduced the pulse overlap and collision energy and verified the aligned, zero-coupling and zero-assistance controls.
+
+At $a=15^\circ$, $\beta=0.10$ and $w=0.10$, a delay of five stride percentage points gave $1.117$ and $1.360$ J per transition for tourists and rescue users, respectively. Figure~\ref{fig:q3-gait-collision} shows the T0 results.
+
+At the same offset, widening $w$ from 0.08 to 0.12 reduced the tourist loss from $1.505$ to $0.891$ J per transition. A wider pulse retains more of its work within the original window. This increases $U(\delta)$ and reduces the residual velocity directed along the leading leg. At $|\delta|\geq w$, the pulse has zero overlap and the modeled loss reaches a plateau.
+\begin{q2figure}
+\includegraphics[width=0.84\linewidth]{figures/q3/gait/gait-collision-sensitivity.pdf}
+\caption{Additional collision loss relative to aligned assistance on the constructed T0 ramp. Parameters are $T=1\,\mathrm{s}$, a rectangular pulse of width $w=0.10$ of a stride, coupling $\beta=0.10$ and leg half-angle $a=15^\circ$. Loss increases with the magnitude of the offset until overlap vanishes at 10 stride percentage points. Symbols indicate the tested offsets.}
+\label{fig:q3-gait-collision}
+\end{q2figure}
+
+\paragraph{Applicability and Task 4 handoff.}
+The rectangular pulse makes early and late shifts of equal magnitude symmetric in the model. Stair windows retain phase results only. Field use requires synchronized contacts and verified execution feedback. Peak force and timing tolerance require measurement. In a unilateral ankle--foot prosthesis emulator experiment, timing altered metabolism without a detected change in intact-side collision work~\cite{q3-gait-malcolm}. The compensation term represents one mechanism.
+
+Task~\ref{sec:q4} evaluates prescribed offsets as sensitivity inputs during powered uphill walking. It adds $2\Delta E_{\mathrm{comp}}/T$ once to metabolic power. Multiplying by two counts both transitions per stride, and dividing by $T$ converts the stride energy to watts. The Q3 reproduction index records the input version, test cases and corresponding figure data.
