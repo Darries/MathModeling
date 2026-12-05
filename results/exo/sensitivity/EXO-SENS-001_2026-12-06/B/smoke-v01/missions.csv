@@ -1,0 +1,16 @@
+﻿case_id,baseline_case_id,person,terrain,battery_mass_kg,efficiency,target_ascent_m,status,target_time_s,target_battery_Wh,target_fatigue,target_metabolic_J
+SENS001-B-tourist-T0-BASE-100-v01,tourist-T0-F0.2,tourist,T0,2,0.6,1000,target_before_limit,8457.553192038496,275.0356300562908,0.8326627424285648,4261265.478982486
+SENS001-B-tourist-T0-BASE-100-v01,tourist-T0-F0.2,tourist,T0,2,0.6,2000,target_before_limit,19194.35912305465,183.53598486605594,0.6990730756687616,8808317.031552488
+SENS001-B-tourist-T0-BASE-100-v01,tourist-T0-F0.2,tourist,T0,2,0.6,3000,target_before_limit,29076.166479116444,93.74593709962939,0.852407924963643,13267566.720786616
+SENS001-B-tourist-T0-BASE-100-v01,tourist-T0-F0.2,tourist,T0,2,0.6,4000,target_before_limit,39744.66946456983,3.5108081299678835,0.749809078923816,17770449.044108994
+SENS001-B-tourist-T0-BASE-100-v01,tourist-T0-F0.2,tourist,T0,2,0.6,5000,battery_before_target,,,,
+SENS001-B-tourist-T0-P02-080-v01,tourist-T0-F0.2,tourist,T0,2,0.6,1000,target_before_limit,8344.250353839785,276.24048403922785,0.6903164962473688,4226177.053779549
+SENS001-B-tourist-T0-P02-080-v01,tourist-T0-F0.2,tourist,T0,2,0.6,2000,target_before_limit,18475.908253831447,185.59921935805906,0.6450905836734745,8723808.349139458
+SENS001-B-tourist-T0-P02-080-v01,tourist-T0-F0.2,tourist,T0,2,0.6,3000,target_before_limit,27757.67036201669,96.62272016010205,0.8725976416249337,13134967.43862377
+SENS001-B-tourist-T0-P02-080-v01,tourist-T0-F0.2,tourist,T0,2,0.6,4000,target_before_limit,37790.66728883483,7.583059918977732,0.8720957201596791,17578124.815337516
+SENS001-B-tourist-T0-P02-080-v01,tourist-T0-F0.2,tourist,T0,2,0.6,5000,battery_before_target,,,,
+SENS001-B-rescue-T4-P03-120-v01,rescue-T4-F0.2,rescue,T4,2,0.6,1000,fatigue_before_target,,,,
+SENS001-B-rescue-T4-P03-120-v01,rescue-T4-F0.2,rescue,T4,2,0.6,2000,fatigue_before_target,,,,
+SENS001-B-rescue-T4-P03-120-v01,rescue-T4-F0.2,rescue,T4,2,0.6,3000,fatigue_before_target,,,,
+SENS001-B-rescue-T4-P03-120-v01,rescue-T4-F0.2,rescue,T4,2,0.6,4000,fatigue_before_target,,,,
+SENS001-B-rescue-T4-P03-120-v01,rescue-T4-F0.2,rescue,T4,2,0.6,5000,fatigue_before_target,,,,
