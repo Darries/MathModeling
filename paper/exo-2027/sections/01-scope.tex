@@ -1,7 +1,11 @@
 \section{Problem and Research Scope}\label{sec:scope}
-The supplied problem asks for a comparison of unassisted hiking and active exoskeleton assistance, followed by dynamic endurance prediction, risk analysis, and deployment decisions. Tourist and rescue scenarios must be considered separately.
+Assistive exoskeletons can reduce hiking effort through mechanical assistance, but device and battery mass, electromechanical losses, and human fatigue may offset their benefits. We examine energy use, sustainable climbing capacity, operational risks, and deployment options for sightseeing tourists and load-bearing mountain rescue personnel.
 
-The English problem statement explicitly includes traveled trail distance as a state variable. The planned state record therefore contains fatigue, remaining battery energy, climbed elevation, and traveled distance. Definitions of net elevation gain and cumulative ascent require confirmation before implementation.
+First, we develop a metabolic energy model incorporating slope, stair geometry, speed, and carried load. Comparisons among unequipped, worn-but-unassisted, and actively assisted conditions distinguish wearing costs from assistance benefits. We then embed the energy function in a shared dynamic simulator that accounts for fatigue accumulation, intermittent recovery, and fatigue feedback on metabolism and speed. Fatigue, remaining battery energy, distance, and ascent are tracked until battery depletion or the fatigue limit occurs first, defining sustainable climbing height.
+
+Building on the dynamic model, we separately quantify the passive-load burden after depletion, additional energy consumption from assistance--gait timing mismatch, and lower-limb joint-moment exceedance. We compare the two personnel scenarios and their sensitive parameters. Post-depletion continuation is treated as a separate consequence scenario and does not alter the stopping rule in Task 2.
+
+Finally, we design assistance policies that respond to terrain, fatigue, and remaining energy, jointly select battery specifications and control parameters, and compare joint and hierarchical solution methods. Procurement, charging and battery swapping, maintenance, and service demand are incorporated into a cost--benefit assessment of device selection, fleet size, and operating plans.
 
 \section{Assumptions and Notation}\label{sec:assumptions}
 \pending{Approve assumptions using the T01 decision checklist. Candidate assumptions in the planning document are not yet adopted mathematical assumptions.}
