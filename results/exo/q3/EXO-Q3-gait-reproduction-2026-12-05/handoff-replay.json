@@ -1,0 +1,1748 @@
+{
+  "simulation_commit": "b0b1aac57f219523f1cf5497f8ac868fae7cf90d",
+  "data_kind": "q2_simulation_with_constructed_gait",
+  "cases": [
+    {
+      "case": {
+        "case_id": "tourist-T0-F0.2",
+        "person": "tourist",
+        "terrain": "T0",
+        "initial_fatigue": 0.2,
+        "capacity_scale": 1,
+        "config": {
+          "route": [
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            }
+          ],
+          "person": {
+            "body_mass_kg": 65,
+            "carried_load_kg": 2
+          },
+          "device": {
+            "mode": "active",
+            "body_mass_kg": 4.5,
+            "battery_mass_kg": 2,
+            "mass_distribution_kg": {
+              "waist": 4,
+              "thigh": 2.5,
+              "shank": 0,
+              "foot": 0
+            },
+            "power_state": "on",
+            "auxiliary_W": 5,
+            "electromechanical_efficiency": 0.6
+          },
+          "initial_fatigue": 0.2,
+          "fatigue_limit": 1,
+          "initial_battery_Wh": 360,
+          "battery_enabled": true,
+          "resting_metabolic_W": 78.0,
+          "reference_net_metabolic_W": 525.35608151467,
+          "accumulation_per_s": 0.00013333333333333334,
+          "recovery_per_s": 0.0005776226504666211,
+          "walk_interval_s": 172800,
+          "rest_duration_s": 0,
+          "dt_s": 0.5,
+          "max_time_s": 172800,
+          "event_time_tolerance_s": 1e-08,
+          "accepted_domain_statuses": [
+            "in_domain",
+            "assumption_based",
+            "extrapolation"
+          ]
+        },
+        "platform_indices": [
+          2,
+          5,
+          8,
+          11,
+          14,
+          17
+        ],
+        "repeat_route": true,
+        "speed_policy": {
+          "beta": 0.15,
+          "minimum_ratio": 0.85
+        },
+        "assistance_mechanical_W": {
+          "level": 5,
+          "ramp": 20,
+          "stairs": 23
+        },
+        "rest": {
+          "type": "fixed_duration_platform_lookahead",
+          "trigger": 0.8,
+          "duration_s": 600
+        },
+        "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+        "source_design_id": "tourist-G0-F0.2",
+        "changed_factor": "reference",
+        "battery_energy_density_Wh_kg": 180,
+        "recovery_half_time_s": 1200,
+        "recovery_rate_multiplier": 0.75,
+        "sensitivity_group": "half20min_fixed10min",
+        "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained"
+      },
+      "dt_s": 0.5,
+      "risks": {
+        "gait": {
+          "windows": [
+            {
+              "terrain": "ramp",
+              "inputs": {
+                "events": [
+                  {
+                    "run_id": "tourist-T0-F0.2/ramp",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-0",
+                    "event_type": "foot_contact",
+                    "time_s": 0.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/ramp",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-1",
+                    "event_type": "foot_contact",
+                    "time_s": 1.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 2
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/ramp",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-2",
+                    "event_type": "foot_contact",
+                    "time_s": 2.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 4
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/ramp",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "request-0",
+                    "event_type": "assist_request",
+                    "time_s": 0.25,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-0",
+                    "reference_id": "fixture",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/ramp",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "onset-0",
+                    "event_type": "assist_onset",
+                    "time_s": 0.35,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-0",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/ramp",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "request-1",
+                    "event_type": "assist_request",
+                    "time_s": 1.25,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-1",
+                    "reference_id": "fixture",
+                    "interval_index": 2
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/ramp",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "onset-1",
+                    "event_type": "assist_onset",
+                    "time_s": 1.45,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-1",
+                    "interval_index": 2
+                  }
+                ],
+                "window_s": [
+                  0,
+                  0.5
+                ],
+                "observation_intervals": [],
+                "references": {
+                  "fixture": {
+                    "phase": 0.4,
+                    "source_id": "constructed-fixture"
+                  }
+                }
+              }
+            },
+            {
+              "terrain": "stairs",
+              "inputs": {
+                "events": [
+                  {
+                    "run_id": "tourist-T0-F0.2/stairs",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-0",
+                    "event_type": "foot_contact",
+                    "time_s": 831.3276069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1663
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/stairs",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-1",
+                    "event_type": "foot_contact",
+                    "time_s": 832.3276069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1665
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/stairs",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-2",
+                    "event_type": "foot_contact",
+                    "time_s": 833.3276069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1667
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/stairs",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "request-0",
+                    "event_type": "assist_request",
+                    "time_s": 831.5776069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-0",
+                    "reference_id": "fixture",
+                    "interval_index": 1663
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/stairs",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "onset-0",
+                    "event_type": "assist_onset",
+                    "time_s": 831.6776069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-0",
+                    "interval_index": 1663
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/stairs",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "request-1",
+                    "event_type": "assist_request",
+                    "time_s": 832.5776069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-1",
+                    "reference_id": "fixture",
+                    "interval_index": 1665
+                  },
+                  {
+                    "run_id": "tourist-T0-F0.2/stairs",
+                    "case_id": "tourist-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "onset-1",
+                    "event_type": "assist_onset",
+                    "time_s": 832.7776069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-1",
+                    "interval_index": 1665
+                  }
+                ],
+                "window_s": [
+                  0,
+                  0.5
+                ],
+                "observation_intervals": [],
+                "references": {
+                  "fixture": {
+                    "phase": 0.4,
+                    "source_id": "constructed-fixture"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "case_id": "tourist-T0-F0.2"
+    },
+    {
+      "case": {
+        "case_id": "tourist-T4-F0.2",
+        "person": "tourist",
+        "terrain": "T4",
+        "initial_fatigue": 0.2,
+        "capacity_scale": 1,
+        "config": {
+          "route": [
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            }
+          ],
+          "person": {
+            "body_mass_kg": 65,
+            "carried_load_kg": 2
+          },
+          "device": {
+            "mode": "active",
+            "body_mass_kg": 4.5,
+            "battery_mass_kg": 2,
+            "mass_distribution_kg": {
+              "waist": 4,
+              "thigh": 2.5,
+              "shank": 0,
+              "foot": 0
+            },
+            "power_state": "on",
+            "auxiliary_W": 5,
+            "electromechanical_efficiency": 0.6
+          },
+          "initial_fatigue": 0.2,
+          "fatigue_limit": 1,
+          "initial_battery_Wh": 360,
+          "battery_enabled": true,
+          "resting_metabolic_W": 78.0,
+          "reference_net_metabolic_W": 525.35608151467,
+          "accumulation_per_s": 0.00013333333333333334,
+          "recovery_per_s": 0.0005776226504666211,
+          "walk_interval_s": 172800,
+          "rest_duration_s": 0,
+          "dt_s": 0.5,
+          "max_time_s": 172800,
+          "event_time_tolerance_s": 1e-08,
+          "accepted_domain_statuses": [
+            "in_domain",
+            "assumption_based",
+            "extrapolation"
+          ]
+        },
+        "platform_indices": [
+          2,
+          5,
+          8,
+          11,
+          14,
+          17
+        ],
+        "repeat_route": true,
+        "speed_policy": {
+          "beta": 0.15,
+          "minimum_ratio": 0.85
+        },
+        "assistance_mechanical_W": {
+          "level": 5,
+          "ramp": 20,
+          "stairs": 23
+        },
+        "rest": {
+          "type": "fixed_duration_platform_lookahead",
+          "trigger": 0.8,
+          "duration_s": 600
+        },
+        "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+        "riser_m": 0.2,
+        "period_path_m": 8163.330765278393,
+        "period_ascent_m": 1950.885432193108,
+        "source_design_id": "tourist-H2-F0.2",
+        "changed_factor": "stair_height",
+        "battery_energy_density_Wh_kg": 180,
+        "recovery_half_time_s": 1200,
+        "recovery_rate_multiplier": 0.75,
+        "sensitivity_group": "half20min_fixed10min",
+        "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained"
+      },
+      "dt_s": 0.5,
+      "risks": {
+        "gait": {
+          "windows": [
+            {
+              "terrain": "ramp",
+              "inputs": {
+                "events": [
+                  {
+                    "run_id": "tourist-T4-F0.2/ramp",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-0",
+                    "event_type": "foot_contact",
+                    "time_s": 0.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/ramp",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-1",
+                    "event_type": "foot_contact",
+                    "time_s": 1.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 2
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/ramp",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-2",
+                    "event_type": "foot_contact",
+                    "time_s": 2.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 4
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/ramp",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "request-0",
+                    "event_type": "assist_request",
+                    "time_s": 0.25,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-0",
+                    "reference_id": "fixture",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/ramp",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "onset-0",
+                    "event_type": "assist_onset",
+                    "time_s": 0.35,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-0",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/ramp",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "request-1",
+                    "event_type": "assist_request",
+                    "time_s": 1.25,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-1",
+                    "reference_id": "fixture",
+                    "interval_index": 2
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/ramp",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "onset-1",
+                    "event_type": "assist_onset",
+                    "time_s": 1.45,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-1",
+                    "interval_index": 2
+                  }
+                ],
+                "window_s": [
+                  0,
+                  0.5
+                ],
+                "observation_intervals": [],
+                "references": {
+                  "fixture": {
+                    "phase": 0.4,
+                    "source_id": "constructed-fixture"
+                  }
+                }
+              }
+            },
+            {
+              "terrain": "stairs",
+              "inputs": {
+                "events": [
+                  {
+                    "run_id": "tourist-T4-F0.2/stairs",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-0",
+                    "event_type": "foot_contact",
+                    "time_s": 831.3276069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1663
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/stairs",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-1",
+                    "event_type": "foot_contact",
+                    "time_s": 832.3276069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1665
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/stairs",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-2",
+                    "event_type": "foot_contact",
+                    "time_s": 833.3276069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1667
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/stairs",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "request-0",
+                    "event_type": "assist_request",
+                    "time_s": 831.5776069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-0",
+                    "reference_id": "fixture",
+                    "interval_index": 1663
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/stairs",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "onset-0",
+                    "event_type": "assist_onset",
+                    "time_s": 831.6776069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-0",
+                    "interval_index": 1663
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/stairs",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "request-1",
+                    "event_type": "assist_request",
+                    "time_s": 832.5776069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-1",
+                    "reference_id": "fixture",
+                    "interval_index": 1665
+                  },
+                  {
+                    "run_id": "tourist-T4-F0.2/stairs",
+                    "case_id": "tourist-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "onset-1",
+                    "event_type": "assist_onset",
+                    "time_s": 832.7776069627334,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-1",
+                    "interval_index": 1665
+                  }
+                ],
+                "window_s": [
+                  0,
+                  0.5
+                ],
+                "observation_intervals": [],
+                "references": {
+                  "fixture": {
+                    "phase": 0.4,
+                    "source_id": "constructed-fixture"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "case_id": "tourist-T4-F0.2"
+    },
+    {
+      "case": {
+        "case_id": "rescue-T0-F0.2",
+        "person": "rescue",
+        "terrain": "T0",
+        "initial_fatigue": 0.2,
+        "capacity_scale": 1,
+        "config": {
+          "route": [
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.15,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            }
+          ],
+          "person": {
+            "body_mass_kg": 75,
+            "carried_load_kg": 18
+          },
+          "device": {
+            "mode": "active",
+            "body_mass_kg": 4.5,
+            "battery_mass_kg": 2,
+            "mass_distribution_kg": {
+              "waist": 4,
+              "thigh": 2.5,
+              "shank": 0,
+              "foot": 0
+            },
+            "power_state": "on",
+            "auxiliary_W": 5,
+            "electromechanical_efficiency": 0.6
+          },
+          "initial_fatigue": 0.2,
+          "fatigue_limit": 1,
+          "initial_battery_Wh": 360,
+          "battery_enabled": true,
+          "resting_metabolic_W": 90.0,
+          "reference_net_metabolic_W": 525.35608151467,
+          "accumulation_per_s": 0.00013333333333333334,
+          "recovery_per_s": 0.0005776226504666211,
+          "walk_interval_s": 172800,
+          "rest_duration_s": 0,
+          "dt_s": 0.5,
+          "max_time_s": 172800,
+          "event_time_tolerance_s": 1e-08,
+          "accepted_domain_statuses": [
+            "in_domain",
+            "assumption_based",
+            "extrapolation"
+          ]
+        },
+        "platform_indices": [
+          2,
+          5,
+          8,
+          11,
+          14,
+          17
+        ],
+        "repeat_route": true,
+        "speed_policy": {
+          "beta": 0.15,
+          "minimum_ratio": 0.85
+        },
+        "assistance_mechanical_W": {
+          "level": 5,
+          "ramp": 20,
+          "stairs": 23
+        },
+        "rest": {
+          "type": "fixed_duration_platform_lookahead",
+          "trigger": 0.8,
+          "duration_s": 600
+        },
+        "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+        "source_design_id": "rescue-G0-F0.2",
+        "changed_factor": "reference",
+        "battery_energy_density_Wh_kg": 180,
+        "recovery_half_time_s": 1200,
+        "recovery_rate_multiplier": 0.75,
+        "sensitivity_group": "half20min_fixed10min",
+        "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained"
+      },
+      "dt_s": 0.5,
+      "risks": {
+        "gait": {
+          "windows": [
+            {
+              "terrain": "ramp",
+              "inputs": {
+                "events": [
+                  {
+                    "run_id": "rescue-T0-F0.2/ramp",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-0",
+                    "event_type": "foot_contact",
+                    "time_s": 0.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/ramp",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-1",
+                    "event_type": "foot_contact",
+                    "time_s": 1.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 2
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/ramp",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-2",
+                    "event_type": "foot_contact",
+                    "time_s": 2.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 4
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/ramp",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "request-0",
+                    "event_type": "assist_request",
+                    "time_s": 0.25,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-0",
+                    "reference_id": "fixture",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/ramp",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "onset-0",
+                    "event_type": "assist_onset",
+                    "time_s": 0.35,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-0",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/ramp",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "request-1",
+                    "event_type": "assist_request",
+                    "time_s": 1.25,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-1",
+                    "reference_id": "fixture",
+                    "interval_index": 2
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/ramp",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "onset-1",
+                    "event_type": "assist_onset",
+                    "time_s": 1.45,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-1",
+                    "interval_index": 2
+                  }
+                ],
+                "window_s": [
+                  0,
+                  0.5
+                ],
+                "observation_intervals": [],
+                "references": {
+                  "fixture": {
+                    "phase": 0.4,
+                    "source_id": "constructed-fixture"
+                  }
+                }
+              }
+            },
+            {
+              "terrain": "stairs",
+              "inputs": {
+                "events": [
+                  {
+                    "run_id": "rescue-T0-F0.2/stairs",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-0",
+                    "event_type": "foot_contact",
+                    "time_s": 834.1119593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1669
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/stairs",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-1",
+                    "event_type": "foot_contact",
+                    "time_s": 835.1119593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1671
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/stairs",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-2",
+                    "event_type": "foot_contact",
+                    "time_s": 836.1119593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1673
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/stairs",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "request-0",
+                    "event_type": "assist_request",
+                    "time_s": 834.3619593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-0",
+                    "reference_id": "fixture",
+                    "interval_index": 1669
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/stairs",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "onset-0",
+                    "event_type": "assist_onset",
+                    "time_s": 834.4619593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-0",
+                    "interval_index": 1669
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/stairs",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "request-1",
+                    "event_type": "assist_request",
+                    "time_s": 835.3619593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-1",
+                    "reference_id": "fixture",
+                    "interval_index": 1671
+                  },
+                  {
+                    "run_id": "rescue-T0-F0.2/stairs",
+                    "case_id": "rescue-T0-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "onset-1",
+                    "event_type": "assist_onset",
+                    "time_s": 835.5619593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-1",
+                    "interval_index": 1671
+                  }
+                ],
+                "window_s": [
+                  0,
+                  0.5
+                ],
+                "observation_intervals": [],
+                "references": {
+                  "fixture": {
+                    "phase": 0.4,
+                    "source_id": "constructed-fixture"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "case_id": "rescue-T0-F0.2"
+    },
+    {
+      "case": {
+        "case_id": "rescue-T4-F0.2",
+        "person": "rescue",
+        "terrain": "T4",
+        "initial_fatigue": 0.2,
+        "capacity_scale": 1,
+        "config": {
+          "route": [
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            },
+            {
+              "length_m": 800,
+              "slope_deg": 9,
+              "speed_m_s": 1
+            },
+            {
+              "riser_m": 0.2,
+              "tread_m": 0.3,
+              "riser_count": 1000,
+              "cadence_footfalls_s": 1,
+              "stairs_per_footfall": 1,
+              "direction": 1
+            },
+            {
+              "length_m": 200,
+              "slope_deg": 0,
+              "speed_m_s": 1
+            }
+          ],
+          "person": {
+            "body_mass_kg": 75,
+            "carried_load_kg": 18
+          },
+          "device": {
+            "mode": "active",
+            "body_mass_kg": 4.5,
+            "battery_mass_kg": 2,
+            "mass_distribution_kg": {
+              "waist": 4,
+              "thigh": 2.5,
+              "shank": 0,
+              "foot": 0
+            },
+            "power_state": "on",
+            "auxiliary_W": 5,
+            "electromechanical_efficiency": 0.6
+          },
+          "initial_fatigue": 0.2,
+          "fatigue_limit": 1,
+          "initial_battery_Wh": 360,
+          "battery_enabled": true,
+          "resting_metabolic_W": 90.0,
+          "reference_net_metabolic_W": 525.35608151467,
+          "accumulation_per_s": 0.00013333333333333334,
+          "recovery_per_s": 0.0005776226504666211,
+          "walk_interval_s": 172800,
+          "rest_duration_s": 0,
+          "dt_s": 0.5,
+          "max_time_s": 172800,
+          "event_time_tolerance_s": 1e-08,
+          "accepted_domain_statuses": [
+            "in_domain",
+            "assumption_based",
+            "extrapolation"
+          ]
+        },
+        "platform_indices": [
+          2,
+          5,
+          8,
+          11,
+          14,
+          17
+        ],
+        "repeat_route": true,
+        "speed_policy": {
+          "beta": 0.15,
+          "minimum_ratio": 0.85
+        },
+        "assistance_mechanical_W": {
+          "level": 5,
+          "ramp": 20,
+          "stairs": 23
+        },
+        "rest": {
+          "type": "fixed_duration_platform_lookahead",
+          "trigger": 0.8,
+          "duration_s": 600
+        },
+        "extrapolation_policy": "retain source labels, prior explicit exploratory authorization",
+        "riser_m": 0.2,
+        "period_path_m": 8163.330765278393,
+        "period_ascent_m": 1950.885432193108,
+        "source_design_id": "rescue-H2-F0.2",
+        "changed_factor": "stair_height",
+        "battery_energy_density_Wh_kg": 180,
+        "recovery_half_time_s": 1200,
+        "recovery_rate_multiplier": 0.75,
+        "sensitivity_group": "half20min_fixed10min",
+        "approval": "Team confirmed shared candidate: half-time20min, fixed10min rest, trigger.80 with platform lookahead,2kg360Wh; exploratory Q1 domain retained"
+      },
+      "dt_s": 0.5,
+      "risks": {
+        "gait": {
+          "windows": [
+            {
+              "terrain": "ramp",
+              "inputs": {
+                "events": [
+                  {
+                    "run_id": "rescue-T4-F0.2/ramp",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-0",
+                    "event_type": "foot_contact",
+                    "time_s": 0.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/ramp",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-1",
+                    "event_type": "foot_contact",
+                    "time_s": 1.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 2
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/ramp",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "contact-2",
+                    "event_type": "foot_contact",
+                    "time_s": 2.0,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 4
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/ramp",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "request-0",
+                    "event_type": "assist_request",
+                    "time_s": 0.25,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-0",
+                    "reference_id": "fixture",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/ramp",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "onset-0",
+                    "event_type": "assist_onset",
+                    "time_s": 0.35,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-0",
+                    "interval_index": 0
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/ramp",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "request-1",
+                    "event_type": "assist_request",
+                    "time_s": 1.25,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-1",
+                    "reference_id": "fixture",
+                    "interval_index": 2
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/ramp",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 0,
+                    "side": "left",
+                    "event_id": "onset-1",
+                    "event_type": "assist_onset",
+                    "time_s": 1.45,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-1",
+                    "interval_index": 2
+                  }
+                ],
+                "window_s": [
+                  0,
+                  0.5
+                ],
+                "observation_intervals": [],
+                "references": {
+                  "fixture": {
+                    "phase": 0.4,
+                    "source_id": "constructed-fixture"
+                  }
+                }
+              }
+            },
+            {
+              "terrain": "stairs",
+              "inputs": {
+                "events": [
+                  {
+                    "run_id": "rescue-T4-F0.2/stairs",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-0",
+                    "event_type": "foot_contact",
+                    "time_s": 834.1119593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1669
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/stairs",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-1",
+                    "event_type": "foot_contact",
+                    "time_s": 835.1119593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1671
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/stairs",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "contact-2",
+                    "event_type": "foot_contact",
+                    "time_s": 836.1119593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "interval_index": 1673
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/stairs",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "request-0",
+                    "event_type": "assist_request",
+                    "time_s": 834.3619593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-0",
+                    "reference_id": "fixture",
+                    "interval_index": 1669
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/stairs",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "onset-0",
+                    "event_type": "assist_onset",
+                    "time_s": 834.4619593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-0",
+                    "interval_index": 1669
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/stairs",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "request-1",
+                    "event_type": "assist_request",
+                    "time_s": 835.3619593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "target_contact_id": "contact-1",
+                    "reference_id": "fixture",
+                    "interval_index": 1671
+                  },
+                  {
+                    "run_id": "rescue-T4-F0.2/stairs",
+                    "case_id": "rescue-T4-F0.2",
+                    "cycle_index": 0,
+                    "segment_index": 1,
+                    "side": "left",
+                    "event_id": "onset-1",
+                    "event_type": "assist_onset",
+                    "time_s": 835.5619593284142,
+                    "source_type": "constructed",
+                    "source_id": "q3-interface-fixture",
+                    "joint": "ankle",
+                    "request_id": "request-1",
+                    "interval_index": 1671
+                  }
+                ],
+                "window_s": [
+                  0,
+                  0.5
+                ],
+                "observation_intervals": [],
+                "references": {
+                  "fixture": {
+                    "phase": 0.4,
+                    "source_id": "constructed-fixture"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "case_id": "rescue-T4-F0.2"
+    }
+  ]
+}
