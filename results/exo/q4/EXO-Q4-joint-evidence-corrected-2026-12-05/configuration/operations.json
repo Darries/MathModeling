@@ -1,0 +1,23 @@
+{
+  "status": "constructed_stress_scenarios",
+  "budget_CNY": 65000,
+  "charger_CNY": 900,
+  "charger_maintenance_CNY_year": 60,
+  "swap_h": 0.1,
+  "dispatch_window_h": 2,
+  "reset_h": 24,
+  "available_fraction": 1,
+  "fleet_units": [1,2,3,4,5,6,7,8,9],
+  "chargers": [1,2,3,4,5,6],
+  "spares": [0,1,2,3,4,5,6],
+  "economic_factors": {
+    "body_CNY": [0.8,1.2], "demand_multiplier": [0.75,1.25], "rental_CNY": [0.8,1.2],
+    "years": [3,5], "battery_EFC": [400,1000], "charge_time_multiplier": [0.8,1.25],
+    "available_fraction": [0.75,0.9]
+  },
+  "physical": {
+    "energy_density_Wh_kg": [165,195], "efficiency": [0.55,0.65], "fatigue_rate_multiplier": [0.9,1.1],
+    "initial_fatigue": [0.1,0.3], "ramp_offset_deg": [-1,1], "additional_load_kg": [0,3],
+    "reserve_fraction": [0.08,0.15]
+  }
+}

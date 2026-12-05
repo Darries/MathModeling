@@ -1,0 +1,12 @@
+{
+  "grid_source": "./results/exo/q4/EXO-Q4-integrated-2026-12-05/q42",
+  "candidate_count": 56,
+  "route_count": 112,
+  "literature_stress_flags": 56,
+  "retained_for_conditional_comparison": 25,
+  "literature_based_rejections": 0,
+  "formally_cleared_candidates": 0,
+  "downstream_status": "conditional_results_retained_formal_joint_status_pending",
+  "rule": "Only usable, synchronized evidence for the candidate and full checkpoint prefix can affect the formal joint gate. Literature stress results are advisory.",
+  "field_safety_verified": false
+}

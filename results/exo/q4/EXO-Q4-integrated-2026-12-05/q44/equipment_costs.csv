@@ -1,0 +1,16 @@
+design,scenario,nominal_Wh,body_without_battery_CNY,initial_battery_CNY,infrastructure_CNY,initial_total_CNY
+tourist-1.6875-early,low_cost,303.75,3500,546.75,250,4296.75
+tourist-1.6875-early,reference,303.75,6000,759.375,500,7259.375
+tourist-1.6875-early,high_cost,303.75,9500,1063.125,900,11463.125
+tourist-1.875-early,low_cost,337.5,3500,607.5,250,4357.5
+tourist-1.875-early,reference,337.5,6000,843.75,500,7343.75
+tourist-1.875-early,high_cost,337.5,9500,1181.25,900,11581.25
+tourist-2-late,low_cost,360.0,3500,648.0,250,4398.0
+tourist-2-late,reference,360.0,6000,900.0,500,7400.0
+tourist-2-late,high_cost,360.0,9500,1260.0,900,11660.0
+rescue-1-early,low_cost,180.0,3500,324.0,250,4074.0
+rescue-1-early,reference,180.0,6000,450.0,500,6950.0
+rescue-1-early,high_cost,180.0,9500,630.0,900,11030.0
+rescue-1-reference,low_cost,180.0,3500,324.0,250,4074.0
+rescue-1-reference,reference,180.0,6000,450.0,500,6950.0
+rescue-1-reference,high_cost,180.0,9500,630.0,900,11030.0
