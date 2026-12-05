@@ -1,0 +1,12 @@
+{
+  "schema": "Q4.4-scenario-v1",
+  "status": "constructed_not_market_data",
+  "route_weights": {"T0": 0.5, "T4": 0.5},
+  "utilizations": [0.25, 0.5, 0.75, 1.0],
+  "reference_utilization": 0.75,
+  "scenarios": {
+    "low_cost": {"body_CNY": 3500, "battery_CNY_per_Wh": 1.8, "infra_CNY_per_device": 250, "years": 5, "discount": 0.03, "battery_EFC": 1000, "tariff_CNY_kWh": 0.6, "charge_efficiency": 0.90, "charger_kW": 0.22, "handling_h": 0.35, "open_h": 12, "days": 260, "clean_CNY_per_service": 2, "maintenance_CNY_per_year": 150, "staff_CNY_per_device_year": 600, "rental_CNY": 40},
+    "reference": {"body_CNY": 6000, "battery_CNY_per_Wh": 2.5, "infra_CNY_per_device": 500, "years": 4, "discount": 0.05, "battery_EFC": 700, "tariff_CNY_kWh": 0.9, "charge_efficiency": 0.85, "charger_kW": 0.18, "handling_h": 0.5, "open_h": 12, "days": 240, "clean_CNY_per_service": 4, "maintenance_CNY_per_year": 300, "staff_CNY_per_device_year": 1200, "rental_CNY": 40},
+    "high_cost": {"body_CNY": 9500, "battery_CNY_per_Wh": 3.5, "infra_CNY_per_device": 900, "years": 3, "discount": 0.08, "battery_EFC": 400, "tariff_CNY_kWh": 1.2, "charge_efficiency": 0.8, "charger_kW": 0.15, "handling_h": 0.6, "open_h": 12, "days": 200, "clean_CNY_per_service": 7, "maintenance_CNY_per_year": 500, "staff_CNY_per_device_year": 2200, "rental_CNY": 40}
+  }
+}

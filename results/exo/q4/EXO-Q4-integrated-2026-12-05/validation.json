@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "benchmark_cases": 4,
+  "tourist_grid": 28,
+  "rescue_grid": 28,
+  "weight_comparisons": 40,
+  "economic_scenarios": 60,
+  "milp_scenarios": 32,
+  "inventory_cases": 18,
+  "figure_sets": 39
+}
