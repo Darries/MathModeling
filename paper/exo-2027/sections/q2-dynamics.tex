@@ -1,26 +1,18 @@
 \section{Models and Solutions of Problem 2}\label{sec:q2}
-To determine how high a user can climb, we couple the Task 1 energy model with fatigue accumulation, intermittent recovery, and battery depletion. Terrain determines motion and assistance, while fatigue modifies both metabolic demand and movement speed. The first battery or fatigue limit defines the predicted endpoint under the specified rest protocol.
+We couple the Task 1 energy function with fatigue, recovery, and battery dynamics to predict cumulative ascent at the first battery or fatigue limit.
 
 \subsection{Scenario Preparation}
 
-We predict the first-limit ascent under a specified walking and rest protocol, rather than optimize over all possible protocols. The states are elapsed time $t$ (s), route distance $s$ (m), net elevation $z$ (m), cumulative positive ascent $H$ (m), dimensionless fatigue $F$, remaining battery energy $E$ (Wh), and cumulative metabolic energy $J$ (J). Fatigue is an endurance-oriented surrogate, not a measured percentage loss of muscle strength.
+The state is $(t,s,z,H,F,E,J)$, following the shared notation. Body, carried, and device masses remain separate. The baseline battery is 2 kg/360 Wh and total device mass is 6.5 kg; tourist and rescue body/carried masses are 65/2 and 75/18 kg.
 
-The Task 1 function supplies baseline metabolic power $P_{\mathrm{met},0}$, mechanical assistance $P_a$, and electrical input. Body mass, carried load, and device mass remain separate inputs. The battery weighs 2 kg and initially stores 360 Wh; the total device mass is 6.5 kg. Tourist and rescue scenarios use body/carried masses of 65/2 kg and 75/18 kg, respectively. These scenarios change both masses and therefore do not isolate a load effect or establish an occupational performance ranking.
+A configured cycle contains six modules and repeats without a prescribed endpoint. T0 uses $9^\circ$ ramps and 0.15 m stairs; T1 changes the ramp to $6^\circ$, T2 places stairs first, and T3/T4 increase riser height to 0.18/0.20 m. Changing riser height also changes cycle ascent and equivalent stair slope.
 
-
-The configured route repeats without a prescribed endpoint. T0 combines 9-degree ramps, stairs of height 0.15 m, and level sections; T1 changes ramp angle to 6 degrees, T2 places stairs before ramps, and T3/T4 use stair heights 0.18/0.20 m. Exact lengths, counts, and order are preserved in the configuration. Changing stair height also changes cycle ascent and equivalent stair slope; T3/T4 are terrain-profile comparisons, not fixed-elevation height-only experiments.
-
-Each configured cycle contains six repeated modules. Figure~\ref{fig:q2-terrain} compares one cycle of each profile and enlarges its first module to show the segment order and local elevation changes.
-
-\begin{figure}[!t]\centering
-\includegraphics[width=\linewidth,height=0.64\textheight,keepaspectratio]{figures/q2/terrain-single-cycle-2d.pdf}
-\caption{Constructed profiles: one cycle (left) and the first module (right). Colors distinguish segment types; open circles mark eligible rest sites. Stair segments show their mean profiles.}\label{fig:q2-terrain}
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.83\linewidth]{figures/q2/terrain-module.pdf}
+\caption{First module of each constructed profile. Open circles mark rest nodes; stair segments show mean profiles.}\label{fig:q2-terrain}
 \end{figure}
 
-
-
-The full factorial design crosses two personnel scenarios, five terrain profiles, three initial fatigue values $F_0\in\{0,0.2,0.4\}$, and three capacity scales $C\in\{0.8,1.0,1.2\}$, giving 90 cases. Battery mass, capacity, efficiency, and recovery parameters are held fixed. Capacity changes fatigue accumulation only. All 90 cases were recomputed; the original 34 configurations and their key outputs were reproduced.
-
+The 90-case design crosses two personnel scenarios, five terrains, $F_0\in\{0,0.2,0.4\}$, and $C\in\{0.8,1.0,1.2\}$. Battery and recovery settings are fixed; $C$ changes fatigue accumulation only.
 
 \subsection{Coupled Fatigue--Battery Model}
 \subsubsection{Energy demand and fatigue feedback}
@@ -35,10 +27,7 @@ P_e=P_a/\eta+5.
 The human-assistance mapping coefficient 0.41 is distinct from drive efficiency.
 
 
-Two distinct fatigue-dependent pathways are retained. At fixed motion and assistance, higher $F$ raises net metabolic power through $(1+\gamma F)$, which raises the accumulation rate: this is a positive fatigue--energy feedback. In contrast, $r(F)$ decreases with fatigue and reduces speed and stair cadence, providing a motion-level negative feedback. The adjusted motion is passed back to Task 1 rather than applying an additional power multiplier. The total effect on metabolic power depends on the Task 1 response to speed and assistance; slowing down does not mathematically guarantee a lower energy cost per metre or a greater reachable height. The floor $r=0.85$ limits further slowing. During rest, $\dot F=-k_rF$ is a separate recovery process.
-
-
-Figure~\ref{fig:q2-feedback} summarizes the coupling and the switch between walking and recovery.
+Figure~\ref{fig:q2-feedback} distinguishes metabolic positive feedback from fatigue-dependent slowing. Adjusted speed and cadence re-enter Task 1; no second power multiplier is applied. Slowing does not necessarily reduce energy per metre or increase reachable height.
 
 \begin{figure}[!htbp]\centering
 \includegraphics[width=0.96\linewidth]{figures/q2/fatigue-feedback.pdf}
@@ -52,12 +41,12 @@ For capacity scale $C$, walking fatigue follows
 \dot F=\frac{0.008}{60C}\max\left(\frac{P_{\mathrm{met}}-P_r}{P_{\mathrm{ref}}},0\right),\qquad
 P_{\mathrm{ref}}=525.35608151467\ \mathrm{W}.
 \end{equation}
-The factor 60 converts the reference accumulation coefficient from minutes to seconds. Capacity changes this coefficient only; it does not also alter recovery. During supported rest,
+The factor 60 converts minutes to seconds. During rest,
 \begin{equation}
 \dot F=-k_rF,\qquad k_r=\frac{\ln 2}{1200}\ \mathrm{s}^{-1},\qquad
 F(t+\tau)=F(t)e^{-k_r\tau}.
 \end{equation}
-A 600 s rest retains approximately 70.71\% of the starting fatigue. The 20 min half-time is a constructed parameter, not a fitted human recovery constant.
+The constructed 20 min half-time retains 70.71\% of fatigue after a 600 s rest.
 
 In both modes, $\dot E=-P_e/3600$ and $\dot J=P_{\mathrm{met}}$. Rest uses $P_a=0$, $P_e=5$ W, and $P_{\mathrm{met}}=P_r$. While walking,
 \begin{equation}
@@ -67,7 +56,7 @@ All three geometric rates vanish during rest. The speed factor is $r(F)=\max(0.8
 
 
 \subsubsection{Rest decisions and stopping conditions}
-Dedicated rest facilities motivate the baseline protocol. Huishan National Forest Park provides platforms, seating, and a service station, while Maluanshan Country Park has used reservations because its hiking trail is narrow.~\cite{q2-dynamics-source-01} We therefore use designated platforms as planned rest sites to separate prolonged stops from through-traffic. This is a modeling inference, not a universal park rule. Huolushan guidance identifies wet-trail hazards and advises timely rest when fatigued or unwell.~\cite{q2-dynamics-source-02} The ten-minute duration remains a constructed protocol; emergency stops are outside this planned-rest abstraction.
+Designated-platform rests are motivated by scenic-area facilities and narrow-trail conditions~\cite{q2-dynamics-source-01}. Wet-trail guidance also supports timely rest~\cite{q2-dynamics-source-02}; the ten-minute duration is our constructed protocol, not a park requirement. Emergency stops are outside this abstraction.
 
 Let $\mathcal P$ be the eligible platform endpoints, and $t_i$ an arrival time before a physical stopping event. From the current state, the shared model forecasts travel to the next platform without rest. Define $A_i=1$ if this forecast ends at the fatigue limit (including a simultaneous fatigue--battery event), and $A_i=0$ otherwise. The scheduled rest duration is
 \begin{equation}
@@ -76,7 +65,7 @@ Let $\mathcal P$ be the eligible platform endpoints, and $t_i$ an arrival time b
 0, & \text{otherwise}.
 \end{cases}\label{eq:q2-rest-policy}
 \end{equation}
-Thus the threshold is checked at platforms, rather than continuously enforcing $F\leq0.8$. The forecast uses an independent state copy and does not consume actual energy. A battery-only forecast does not trigger extra rest. For a scheduled rest, the actual duration respects the remaining energy and numerical time horizon:
+The threshold applies at platforms, not continuously. Forecasting uses a state copy; battery-only termination does not trigger rest. Actual rest is truncated by battery depletion or the numerical horizon:
 \begin{equation}
 \widehat\tau_i=\min\left(\tau_i,\frac{3600E(t_i)}{P_{e,r}},T_{\max}-t_i\right),\qquad P_{e,r}=5\ \mathrm{W}.
 \end{equation}
@@ -89,33 +78,30 @@ E^+&=E(t_i)-P_{e,r}\widehat\tau_i/3600,\\
 J^+&=J(t_i)+P_r\widehat\tau_i.
 \end{aligned}
 \end{equation}
-After one rest the user resumes walking unless a stopping event occurs. Insufficient predicted recovery is recorded but does not automatically extend the rest. Physical limits take priority over rest decisions.
+One scheduled rest is followed by walking; insufficient recovery does not extend it. Physical limits take priority.
 
 The run stops at the first $E=0$ or $F=1$ event; a tie within numerical tolerance is recorded separately. Battery depletion during rest truncates that rest. A 48 h protection limit is numerical censoring, not a physiological endurance estimate. The reported height is $H(t_*)$ at the first event.
 
-The shared \texttt{simulate} integrator uses piecewise-frozen walking rates, exact exponential rest updates, and interval truncation at route boundaries, mode changes, and stopping events. A 1 s versus 0.5 s comparison checks stopping classifications and endpoint differences. The 90-case run passed all 1440 numerical checks; exported intervals also passed independent bookkeeping checks. These checks address numerical consistency rather than physiological calibration.
-
+The shared \texttt{simulate} integrator truncates intervals at route boundaries and events and uses exact exponential rest updates. The 90-case run passed 1440 numerical checks, including 1 s versus 0.5 s endpoint comparisons, with independent exported-interval bookkeeping checks. These establish numerical consistency, not physiological calibration.
 
 \subsection{Results and Analysis}
 Across 90 constructed cases, 33 stopped by battery depletion and 57 by fatigue. The tourist scenarios contain 30 battery and 15 fatigue stops; rescue scenarios contain 3 battery and 42 fatigue stops. In the rescue grid, battery depletion occurs only on T1 at $C=1.2$. These counts describe the selected deterministic cases, not population probabilities.
 
-Figure~\ref{fig:q2-comparison} provides the numerical overview of the factorial experiment.
+
 
 \begin{q2figure}
 \includegraphics[width=\linewidth]{figures/q2/factorial90-ascent.pdf}
 \caption{Cumulative ascent across 90 constructed cases. Rows separate personnel scenarios; columns separate initial fatigue. Cell labels are rounded metres. Stars mark battery depletion; triangles mark fatigue-limit stops. All panels share one color scale.}\label{fig:q2-comparison}
 \end{q2figure}
 
-Figure~\ref{fig:q2-3d} highlights the contrast between the personnel scenarios at $F_0=0.2$; quantitative comparisons use the heatmap values.
+
 
 \begin{q2figure}
 \includegraphics[width=\linewidth]{figures/q2/factorial90-translucent-F0.2.pdf}
 \caption{Ascent at $F_0=0.2$: tourist (left) and rescue (right). Thin columns show simulations; the translucent surface is bilinear display interpolation, not additional predictions. Terrain categories are not continuous. Stars mark battery depletion; triangles mark fatigue-limit stops.}\label{fig:q2-3d}
 \end{q2figure}
 
-Most tourist cases with $C=1.0$ or $1.2$ exhaust the battery, whereas most tourist cases with $C=0.8$ reach the fatigue limit. Rescue cases remain predominantly fatigue-limited. The contrast reflects the configured masses and rest protocol, rather than a general ranking of occupational endurance.
-
-For the $C=1$ slice, at T0 and $F_0=0.2$, the tourist scenario reaches 4038.71 m in 11.121 h and depletes its battery; the rescue scenario reaches 825.44 m in 1.953 h and stops by fatigue. At T4 with the same initial fatigue, the tourist scenario reaches 2925.79 m before fatigue reaches its limit. These differences describe the specified mass and rest conditions, not general tourist or rescue capability.
+At T0, $C=1$ and $F_0=0.2$, the tourist reaches 4038.71 m in 11.121 h before depletion, whereas rescue reaches 825.44 m in 1.953 h before fatigue exhaustion. These contrasts reflect the configured masses and rest protocol, not an occupational endurance ranking.
 
 \begin{q2figure}
 \includegraphics[width=0.82\linewidth]{figures/q2/02-state-trajectories.pdf}
@@ -123,18 +109,4 @@ For the $C=1$ slice, at T0 and $F_0=0.2$, the tourist scenario reaches 4038.71 m
 \end{q2figure}
 
 
-The T0 tourist example approaches repeated fatigue cycles and eventually depletes its battery. For the T4 tourist example, successive pre-rest fatigue peaks rise until the fatigue limit is reached despite seven rests. Initial fatigue need not produce a monotonic ascent ranking: it can alter the discrete platform-rest decisions. Such reversals reflect the policy and must not be interpreted as a benefit of starting more fatigued.
-
-
-\subsection{Uncertainty and Factorial Sensitivity}
-The predictions depend on three main sources of uncertainty: initial endurance, physiological parameters, and the idealized terrain and rest protocol. Initial fatigue $F_0$ and capacity scale $C$ describe different aspects of the user: $F_0$ sets the departure state, whereas $C$ changes fatigue accumulation during walking. Neither is a measured population distribution here. Consequently, the scenario results do not define probabilities or confidence intervals.
-
-At T0 and $F_0=0.2$, varying $C$ from 0.8 to 1.2 changes the tourist prediction from 1375.74 to 4070.59 m, with the stopping cause switching from fatigue to battery depletion. The corresponding rescue predictions range from 777.47 to 2201.18 m and remain fatigue-limited. This slice of the factorial grid shows that endurance assumptions can affect both reachable height and the active constraint; it does not establish robustness to all physiological parameters.
-
-The fixed platform-rest policy can produce non-monotonic responses. For rescue on T2 at $F_0=0.4$, increasing $C$ from 1.0 to 1.2 reduces predicted ascent from 1052.58 to 824.02 m. Decision logs show three rests in the former case and only one in the latter: the lower-capacity case rests early at the first platform, whereas the higher-capacity case postpones rest until fatigue is close to its limit. One fixed-duration rest then fails to restore enough endurance for the next platform. This reversal exposes a policy effect and should not be interpreted as a physiological disadvantage of greater capacity.
-
-
-
-
-
-Recovery and fatigue-feedback parameters lack human calibration. Platform-only rests and periodic terrain are idealizations; long-duration predictions omit nutrition, dehydration, and declining recovery capacity. The heights are conditional predictions, with sustained loaded-walking and recovery measurements needed to reduce physiological uncertainty.
+Figure~\ref{fig:q2-trajectories} shows repeated fatigue cycles before T0 tourist depletion, while T4 reaches the fatigue limit despite seven rests. The trajectory explains the stopping mechanism beyond the endpoint comparisons.

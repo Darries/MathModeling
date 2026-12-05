@@ -14,36 +14,17 @@ We organize the study into four connected tasks, as shown in Figure~\ref{fig:our
 \end{q2figure}
 
 \section{Assumptions and Notation}\label{sec:assumptions}
-\subsection{Assumptions and Justifications}
-\subsubsection*{Assumption 1: Representative personnel scenarios}
-Tourist and rescue scenarios use the reference body and carried masses in the problem. Initial fatigue and capacity parameters describe differences in initial condition and endurance. These scenarios are not population distributions.
-
-\textit{Justification.} The problem supplies reference personnel parameters but no individual measurements for the target population. Representative scenarios provide a consistent comparison, while parameter variations examine different initial conditions.
-
-\subsubsection*{Assumption 2: Piecewise terrain representation}
-Routes consist of ramps, stairs, and level segments with fixed geometry within each segment; speed may vary with fatigue. Task 2 repeats a periodic route until the first battery or fatigue limit, whereas Task 4 compares designs at prescribed task endpoints.
-
-\textit{Justification.} Segmentation preserves terrain order, slope, stair geometry, and rest locations. Periodic extension prevents an arbitrary route endpoint from truncating endurance prediction, while fixed tasks support comparable energy and service-benefit evaluations.
-
-\subsubsection*{Assumption 3: Quasi-steady metabolic demand}
-Published empirical relationships approximate metabolic power from personnel mass, load, terrain, speed, and assistance. Energy is obtained by time integration. Device mass is counted once, with the approved correction for mass placement.
-
-\textit{Justification.} The study focuses on sustained climbing rather than brief starts or turns. A quasi-steady approximation permits the empirical energy relationships to be incorporated into the route dynamics.
-
-\subsubsection*{Assumption 4: A single fatigue state and exponential recovery}
-Walking fatigue accumulates according to exercise intensity and capacity, and affects metabolic demand, speed, and cadence. The baseline protocol schedules ten-minute rests at designated platforms, with a recovery half-time of twenty minutes.
-
-\textit{Justification.} A single state provides a parsimonious description of sustained exercise and intermittent recovery coupled to terrain and battery use. Rest duration and recovery half-time are constructed settings whose effects require sensitivity analysis; this planned-rest protocol does not describe emergency stops.
-
-\subsubsection*{Assumption 5: Battery mass--capacity coupling and retained mass}
-Nominal capacity is proportional to battery mass at 180 Wh/kg. Drive efficiency and auxiliary consumption enter electrical power separately. After depletion, the device is fully switched off but remains worn with unchanged mass; no unsupported locking or fault-friction term is introduced.
-
-\textit{Justification.} This preserves the trade-off between additional energy capacity and carried mass, and permits matched-state comparisons of powered assistance and post-depletion burden.
-
-\subsubsection*{Assumption 6: Separate risk measures and explicit operating scenarios}
-Depletion burden, gait mismatch, and joint-moment exceedance retain their respective physical measures rather than being directly added across units. Cost--benefit comparisons use specified demand, prices, lifetime, and charging arrangements, distinguishing conditional eligibility from formal safety clearance.
-
-\textit{Justification.} The risk mechanisms and supporting evidence differ, while operating benefits depend on scenario inputs. Separate evaluation preserves the meaning of each measure and avoids interpreting model optima as accident probabilities or deployment approval.
+\subsection{Assumptions}
+\begin{enumerate}
+\setlength{\itemsep}{2pt}
+\setlength{\parskip}{0pt}
+\item Personnel scenarios use the problem's reference body and carried masses; initial fatigue and capacity are scenario inputs, not population distributions.
+\item Terrain consists of fixed-geometry ramp, stair, and level segments. Task 2 uses periodic extension; Task 4 uses prescribed task endpoints.
+\item Metabolic demand is quasi-steady within each segment, with energy integrated over time. Device mass is counted once, including its placement correction.
+\item A single fatigue state affects metabolism, speed, and cadence. The baseline uses ten-minute platform rests and exponential recovery with a twenty-minute half-time.
+\item Battery capacity is 180 Wh/kg. After depletion, assistance and electrical consumption vanish while worn mass remains; no additional fault resistance is assumed.
+\item Risks retain separate physical measures. Economic comparisons use specified operating inputs; conditional feasibility does not imply formal safety clearance.
+\end{enumerate}
 
 \subsection{Notation}
 \begin{center}
