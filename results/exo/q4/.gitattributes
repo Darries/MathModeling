@@ -1,0 +1,4 @@
+# Preserve frozen artifact checksums.
+* -text whitespace=cr-at-eol
+# Matplotlib SVG path data includes significant formatting for hash verification.
+*.svg -whitespace

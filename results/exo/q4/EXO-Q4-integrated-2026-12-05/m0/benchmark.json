@@ -1,0 +1,245 @@
+{
+  "case_id": "tourist-T0-F0.2",
+  "candidate": {
+    "location": "waist",
+    "mass_kg": 1.6875,
+    "policy": "P2",
+    "reserve": 0.2,
+    "multiplier": 0.75,
+    "fatigue_trigger": 0,
+    "ramp_boost_W": 3.0
+  },
+  "target_m": 13487.675063470198,
+  "level_W": 23,
+  "stairs_W": 23,
+  "runs": [
+    {
+      "mode": "fixed_route",
+      "dt_s": 0.5,
+      "stop_reason": "target_reached",
+      "metrics": {
+        "electric_J": 970664.981043807,
+        "electricity_used_Wh": 269.6291614010575,
+        "metabolic_J": 12124367.134725757,
+        "time_s": 27350.045656175083,
+        "time_min": 455.83409426958474,
+        "distance_m": 13487.675063470198,
+        "elevation_m": 2772.371156329257,
+        "ascent_m": 2772.371156329257,
+        "fatigue": 0.638437649608896,
+        "remaining_Wh": 34.120838598837665
+      },
+      "savings_pct": 1.9484963666424187,
+      "nominal_capacity_Wh": 303.75,
+      "safety": {
+        "case_id": "tourist-T0-F0.2",
+        "candidate_id": "Candidate(location='waist', mass_kg=1.6875, policy='P2', reserve=0.2, multiplier=0.75, fatigue_trigger=0, ramp_boost_W=3.0)",
+        "status": "pending",
+        "checkpoint_and_reserve": "pass",
+        "contingency": "unavailable",
+        "joint": "pending",
+        "joint_checks": {
+          "left_ankle_sagittal": "pending",
+          "right_ankle_sagittal": "pending",
+          "left_knee_sagittal": "pending",
+          "right_knee_sagittal": "pending",
+          "left_hip_sagittal": "pending",
+          "right_hip_sagittal": "pending"
+        },
+        "gait": {
+          "mode": "report_only",
+          "source_id": null,
+          "status": "awaiting_evidence",
+          "metrics": {
+            "p95_abs_phase_error_pp": null,
+            "missed_trigger_fraction": null
+          }
+        }
+      },
+      "provenance": {
+        "q1_q2_commit": "b0b1aac57f219523f1cf5497f8ac868fae7cf90d",
+        "restart_commit": "cb9bf6634b5a47b7a18d3f2f89ff2928c784b5ee",
+        "joint_commit": "72852cae922ea465feee82ab006f471c46a8ebad"
+      },
+      "depletion_summary": null
+    },
+    {
+      "mode": "maximum_endurance",
+      "dt_s": 0.5,
+      "stop_reason": "battery_depleted",
+      "metrics": {
+        "electric_J": 1093499.9999996228,
+        "electricity_used_Wh": 303.74999999989524,
+        "metabolic_J": 14226225.136764785,
+        "time_s": 31682.157786781725,
+        "time_min": 528.0359631130287,
+        "distance_m": 15706.26280215239,
+        "elevation_m": 3248.7046971044733,
+        "ascent_m": 3248.7046971044733,
+        "fatigue": 0.8277289076701755,
+        "remaining_Wh": 0.0
+      },
+      "savings_pct": null,
+      "nominal_capacity_Wh": 303.75,
+      "safety": {
+        "case_id": "tourist-T0-F0.2",
+        "candidate_id": "Candidate(location='waist', mass_kg=1.6875, policy='P2', reserve=0.2, multiplier=0.75, fatigue_trigger=0, ramp_boost_W=3.0)",
+        "status": "fail",
+        "checkpoint_and_reserve": "fail",
+        "contingency": "unavailable",
+        "joint": "pending",
+        "joint_checks": {
+          "left_ankle_sagittal": "pending",
+          "right_ankle_sagittal": "pending",
+          "left_knee_sagittal": "pending",
+          "right_knee_sagittal": "pending",
+          "left_hip_sagittal": "pending",
+          "right_hip_sagittal": "pending"
+        },
+        "gait": {
+          "mode": "report_only",
+          "source_id": null,
+          "status": "awaiting_evidence",
+          "metrics": {
+            "p95_abs_phase_error_pp": null,
+            "missed_trigger_fraction": null
+          }
+        }
+      },
+      "provenance": {
+        "q1_q2_commit": "b0b1aac57f219523f1cf5497f8ac868fae7cf90d",
+        "restart_commit": "cb9bf6634b5a47b7a18d3f2f89ff2928c784b5ee",
+        "joint_commit": "72852cae922ea465feee82ab006f471c46a8ebad"
+      },
+      "depletion_summary": {
+        "case_id": "tourist-T0-F0.2",
+        "stop_reason": "target_reached",
+        "since_depletion_s": 636.7350754971849,
+        "distance_m": 318.6595573472314,
+        "elevation_change_m": 53.06616728169456,
+        "ascent_m": 53.06616728169456,
+        "metabolic_J": 306481.8399671558,
+        "walking_time_s": 636.7350754971849,
+        "rest_time_s": 0.0,
+        "rest_count": 0,
+        "fatigue_start": 0.8277289076701755,
+        "fatigue_end": 0.8929079390902636,
+        "battery_Wh": 0
+      }
+    },
+    {
+      "mode": "fixed_route",
+      "dt_s": 0.25,
+      "stop_reason": "target_reached",
+      "metrics": {
+        "electric_J": 970662.5510735988,
+        "electricity_used_Wh": 269.628486409333,
+        "metabolic_J": 12124393.582135392,
+        "time_s": 27350.102725377852,
+        "time_min": 455.8350454229642,
+        "distance_m": 13487.675063470198,
+        "elevation_m": 2772.371156329307,
+        "ascent_m": 2772.371156329307,
+        "fatigue": 0.6384395494180697,
+        "remaining_Wh": 34.12151359000539
+      },
+      "savings_pct": 1.9484580932962114,
+      "nominal_capacity_Wh": 303.75,
+      "safety": {
+        "case_id": "tourist-T0-F0.2",
+        "candidate_id": "Candidate(location='waist', mass_kg=1.6875, policy='P2', reserve=0.2, multiplier=0.75, fatigue_trigger=0, ramp_boost_W=3.0)",
+        "status": "pending",
+        "checkpoint_and_reserve": "pass",
+        "contingency": "unavailable",
+        "joint": "pending",
+        "joint_checks": {
+          "left_ankle_sagittal": "pending",
+          "right_ankle_sagittal": "pending",
+          "left_knee_sagittal": "pending",
+          "right_knee_sagittal": "pending",
+          "left_hip_sagittal": "pending",
+          "right_hip_sagittal": "pending"
+        },
+        "gait": {
+          "mode": "report_only",
+          "source_id": null,
+          "status": "awaiting_evidence",
+          "metrics": {
+            "p95_abs_phase_error_pp": null,
+            "missed_trigger_fraction": null
+          }
+        }
+      },
+      "provenance": {
+        "q1_q2_commit": "b0b1aac57f219523f1cf5497f8ac868fae7cf90d",
+        "restart_commit": "cb9bf6634b5a47b7a18d3f2f89ff2928c784b5ee",
+        "joint_commit": "72852cae922ea465feee82ab006f471c46a8ebad"
+      },
+      "depletion_summary": null
+    },
+    {
+      "mode": "maximum_endurance",
+      "dt_s": 0.25,
+      "stop_reason": "battery_depleted",
+      "metrics": {
+        "electric_J": 1093499.9999975883,
+        "electricity_used_Wh": 303.7499999993301,
+        "metabolic_J": 14226292.238292228,
+        "time_s": 31682.287365510176,
+        "time_min": 528.0381227585029,
+        "distance_m": 15706.280965284044,
+        "elevation_m": 3248.71281990396,
+        "ascent_m": 3248.71281990396,
+        "fatigue": 0.8277390118577146,
+        "remaining_Wh": 0.0
+      },
+      "savings_pct": null,
+      "nominal_capacity_Wh": 303.75,
+      "safety": {
+        "case_id": "tourist-T0-F0.2",
+        "candidate_id": "Candidate(location='waist', mass_kg=1.6875, policy='P2', reserve=0.2, multiplier=0.75, fatigue_trigger=0, ramp_boost_W=3.0)",
+        "status": "fail",
+        "checkpoint_and_reserve": "fail",
+        "contingency": "unavailable",
+        "joint": "pending",
+        "joint_checks": {
+          "left_ankle_sagittal": "pending",
+          "right_ankle_sagittal": "pending",
+          "left_knee_sagittal": "pending",
+          "right_knee_sagittal": "pending",
+          "left_hip_sagittal": "pending",
+          "right_hip_sagittal": "pending"
+        },
+        "gait": {
+          "mode": "report_only",
+          "source_id": null,
+          "status": "awaiting_evidence",
+          "metrics": {
+            "p95_abs_phase_error_pp": null,
+            "missed_trigger_fraction": null
+          }
+        }
+      },
+      "provenance": {
+        "q1_q2_commit": "b0b1aac57f219523f1cf5497f8ac868fae7cf90d",
+        "restart_commit": "cb9bf6634b5a47b7a18d3f2f89ff2928c784b5ee",
+        "joint_commit": "72852cae922ea465feee82ab006f471c46a8ebad"
+      },
+      "depletion_summary": {
+        "case_id": "tourist-T0-F0.2",
+        "stop_reason": "target_reached",
+        "since_depletion_s": 636.6747965344366,
+        "distance_m": 318.64139421557775,
+        "elevation_change_m": 53.058044482274,
+        "ascent_m": 53.058044482274,
+        "metabolic_J": 306442.76697046123,
+        "walking_time_s": 636.6747965344366,
+        "rest_time_s": 0.0,
+        "rest_count": 0,
+        "fatigue_start": 0.8277390118577146,
+        "fatigue_end": 0.8929093199911826,
+        "battery_Wh": 0
+      }
+    }
+  ]
+}

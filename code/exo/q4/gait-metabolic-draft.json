@@ -1,0 +1,13 @@
+{
+  "approval_status": "approved",
+  "scope": "assisted_uphill_ramp_sensitivity_only",
+  "power_convention": "bilateral_cycle_average",
+  "pulse_shape": "rectangle",
+  "stride_s": 1.0,
+  "pulse_width_stride": 0.1,
+  "half_leg_angle_deg": 15,
+  "transfer_fraction": 0.1,
+  "positive_work_efficiency": 0.25,
+  "shift_scenarios_pp": [0, 5, 10],
+  "fatigue_bookkeeping": "add_once_after_existing_fatigue_power_correction"
+}

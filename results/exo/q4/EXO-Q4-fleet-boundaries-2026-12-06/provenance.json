@@ -1,0 +1,28 @@
+{
+  "input_sha256": {
+    "q45/equipment_route_compatibility.csv": "35c644e6f9d460e1187cb4c594e5a89638ab4b2502b6e65cb7151494fd3e48ca",
+    "q45/deployment.json": "7786893697ecb668bdb2a1c7387078c9018c66bccfbe3e71924ed828ddb4a35a",
+    "q45/economics.yaml": "f8e239656ffa96aefbbd090cf2b160753f254193c1498c9db1341586299de9fd",
+    "q46/operations.json": "2b9bba579d32e5a176d3bfcb83b3d92d11940001706351b823cc18cf8ed60c47"
+  },
+  "physical_cases": {
+    "aligned_reference": {},
+    "phase_5pp": {
+      "shift_pp": 5
+    },
+    "loaded_steeper": {
+      "load_kg": 3,
+      "ramp_deg": 1,
+      "initial_fatigue": 0.3
+    },
+    "density_120": {
+      "density": 120
+    },
+    "density_90": {
+      "density": 90
+    }
+  },
+  "dt_s": 0.5,
+  "dispatch": "reference lexical rule",
+  "data_status": "constructed simulation; no field clearance"
+}

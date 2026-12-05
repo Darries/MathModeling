@@ -1,0 +1,11 @@
+test_capacities_and_unfinished_route (__main__.SimulationTests.test_capacities_and_unfinished_route) ... ok
+test_endurance_matches_direct_q2_and_restarts (__main__.SimulationTests.test_endurance_matches_direct_q2_and_restarts) ... ok
+test_fatigue_limit_and_custom_case (__main__.SimulationTests.test_fatigue_limit_and_custom_case) ... ok
+test_fixed_route_regression_and_refinement (__main__.SimulationTests.test_fixed_route_regression_and_refinement) ... ok
+test_numerical_failure_is_not_feasible (__main__.SimulationTests.test_numerical_failure_is_not_feasible) ... ok
+test_repeat_and_joint_rejection (__main__.SimulationTests.test_repeat_and_joint_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 17.652s
+
+OK
