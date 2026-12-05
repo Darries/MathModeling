@@ -4,6 +4,15 @@ Mountain trails combine changing slopes, stairs, and carried loads, making susta
 
 The deployment decision therefore requires more than a comparison of rated power or battery capacity. For sightseeing tourists and load-bearing mountain rescue personnel, energy savings and sustainable ascent must be considered alongside assistance timing, joint loading, and operating costs.
 
+\subsection{Problem Restatement}
+\begin{enumerate}
+\setlength{\itemsep}{1pt}
+\item Model hiking metabolism and compare unequipped and actively assisted conditions.
+\item Predict sustainable ascent with fatigue, recovery, battery mass, and efficiency, identifying the first stopping constraint.
+\item Quantify depletion burden, gait mismatch, and joint overload; compare dominant risks and sensitive parameters for tourists and rescue personnel.
+\item Design adaptive assistance, compare joint and hierarchical battery--policy optimization, and evaluate selection, fleet scale, and operating costs and benefits.
+\end{enumerate}
+
 \subsection{Our Work}
 We organize the study into four connected tasks, as shown in Figure~\ref{fig:our-work}. The energy model supplies a shared route simulator; its state trajectories support risk assessment and battery--policy selection. These evaluations then inform fleet and operating decisions. Post-depletion continuation remains separate from the first-limit endurance prediction.
 
@@ -13,20 +22,26 @@ We organize the study into four connected tasks, as shown in Figure~\ref{fig:our
 \label{fig:our-work}
 \end{q2figure}
 
-\section{Assumptions and Notation}\label{sec:assumptions}
-\subsection{Assumptions}
+\section{Assumptions and Justifications}\label{sec:assumptions}
 \begin{enumerate}
 \setlength{\itemsep}{2pt}
 \setlength{\parskip}{0pt}
 \item Personnel scenarios use the problem's reference body and carried masses; initial fatigue and capacity are scenario inputs, not population distributions.
+\par\textit{Justification.} The supplied reference masses provide a consistent basis without individual measurements.
 \item Terrain consists of fixed-geometry ramp, stair, and level segments. Task 2 uses periodic extension; Task 4 uses prescribed task endpoints.
+\par\textit{Justification.} Segmentation preserves terrain order; periodic extension avoids an arbitrary endurance endpoint.
 \item Metabolic demand is quasi-steady within each segment, with energy integrated over time. Device mass is counted once, including its placement correction.
+\par\textit{Justification.} Empirical steady-motion relationships support route-scale energy accounting.
 \item A single fatigue state affects metabolism, speed, and cadence. The baseline uses ten-minute platform rests and exponential recovery with a twenty-minute half-time.
-\item Battery capacity is 180 Wh/kg. After depletion, assistance and electrical consumption vanish while worn mass remains; no additional fault resistance is assumed.
+\par\textit{Justification.} This parsimonious protocol represents intermittent recovery with explicit scenario parameters.
+\item Nominal capacity scales with battery mass at 180 Wh/kg. After depletion, assistance and electrical consumption vanish while worn mass remains; no additional fault resistance is assumed.
+\par\textit{Justification.} The specification preserves the capacity--mass trade-off and isolates loss of assistance.
 \item Risks retain separate physical measures. Economic comparisons use specified operating inputs; conditional feasibility does not imply formal safety clearance.
+\par\textit{Justification.} The risk mechanisms have different units, and operating benefits depend on scenario inputs.
 \end{enumerate}
 
-\subsection{Notation}
+
+\section{Notation}\label{sec:notation}
 \begin{center}
 \small
 \begin{tabular}{lll}
