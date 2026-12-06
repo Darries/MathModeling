@@ -1,0 +1,31 @@
+{
+  "protocol": "EXO-SENS-001/P01",
+  "scope": "constructed_numeric_stress_proposal",
+  "source_commit": "44cac64967282592f44be57ff09c6e9c181afb82",
+  "case_manifest": "code/exo/q2/configs/factorial90.json",
+  "case_ids": [
+    "tourist-T0-F0.2",
+    "tourist-T4-F0.2",
+    "rescue-T0-F0.2",
+    "rescue-T4-F0.2"
+  ],
+  "baseline": {
+    "name": "terrain",
+    "ramp_W": 20,
+    "stairs_W": 23,
+    "level_W": 5,
+    "mapping_efficiency": 0.41,
+    "power_cap_W": 23,
+    "provenance": "approved constructed commands"
+  },
+  "proposed_mapping_efficiencies": [0.328, 0.369, 0.410, 0.451, 0.492],
+  "baseline_validation_steps_s": [1.0, 0.5],
+  "g0_status": "pending",
+  "batch_authorized": false,
+  "custom_q3_restart_status": "requires_explicit_protocol",
+  "source_sha256": {
+    "code/exo/q1/energy_model.py": "e8ad3b9ab2768e272e38c44b7a437ebb952bd0bc05fe1699286b8b89394ad9fc",
+    "code/exo/q2/configs/factorial90.json": "7b7c5c475805ecd9d855777afc64c1600323fab856740ec90f77aa5611b3b1b0",
+    "code/exo/q3/joint/joint_model.py": "4b922b883fe71b8a33458c1a49829e7212fd083654cfbcb85b3065f9eec795f4"
+  }
+}
