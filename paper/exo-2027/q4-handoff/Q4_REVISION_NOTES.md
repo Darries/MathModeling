@@ -15,7 +15,7 @@
 
 - 核对本地完整主稿的编辑器编译、Q4 的三个 PDF 图件，以及 Q4 引用的论文参考文献键。
 - 对冻结 CSV 和 JSON 核对候选数与非支配数、网格最高效用与混合差分、参考车队及正式准入结果、换电派发收益范围和新增边界反例。当前论文沿用冻结实验。
-- 远程基线全稿存在已知编译阻塞：共享模型入口仍引用已删除的 sections/q1-energy.tex。本次保留 Q1 源文件和共享模型入口的远程状态。整稿页数合规仍需在上游入口修复后检查。
+- 共享模型入口仍引用被删除的 sections/q1-energy.tex。本次恢复该文件删除前的仓库原版，并在补齐后通过团队全稿编译。
 - 计算与冻结证据在 [Q4 复现提交](https://github.com/Darries/MathModeling/commit/adb5b92bbb52d836d23fc55e0a995ac04f5f427e)，运行方式见 [复现指南](https://github.com/Darries/MathModeling/blob/adb5b92bbb52d836d23fc55e0a995ac04f5f427e/code/exo/q4/REPRODUCE.md)。
 
 本修订由 Codex 协助核对数据、压缩与修订 Q4 正文、绘图及整理版本差异。人工评审与正式准入仍以团队验收为准。
