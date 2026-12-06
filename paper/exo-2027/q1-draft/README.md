@@ -1,11 +1,11 @@
-# 第一问初稿
+# 第一问论文
 
-英文正文统一位于../sections/q1-energy.tex，三幅图位于../figures/q1。英文独立编译入口为../q1-main.tex，中文阅读入口为../q1-energy-zh.tex。图表为构造模型输出，保留I/E/A适用域标记。
+英文版采用独立摘要页、目录和页眉页码。打开[英文 PDF](preview/q1-en-draft.pdf)，或通过[英文编译入口](../q1-main.tex)生成。英文正文位于[问题一章节](../sections/q1-energy.tex)，英文摘要位于[摘要源码](summary-en.tex)，配图位于[图表目录](../figures/q1/)。图表保留 I/E/A 适用域标记。
 
-在paper/exo-2027运行build-q1.ps1或build-zh.ps1，以XeLaTeX编译；正文片段不能单独作为LaTeX根文件。完整main.tex仍由整合人维护，本次不修改。PDF预览位于本目录preview。
+在 `paper/exo-2027` 运行 `build-q1.ps1`，或用 XeLaTeX 编译 `q1-main.tex` 两次以解析目录和页码。中文稿使用 `q1-energy-zh.tex` 和 `build-zh.ps1`。
 
 这是一份无疲劳反馈的稳态初稿。设备质量分布、20W机械输出、0.60驱动效率和5W辅助电负载是显式构造输入；0.41为已确认的文献映射参考。疲劳反馈、休息人体能耗、休息电耗、目标设备标定与乙的完整路线接入仍待完成。
 
 台阶当前构造对照仅60/80级每分钟，均在插值范围；超范围输入只用于拒绝测试。坡道外推仍保留，补充陡坡文献均值对照不取消目标任务迁移标记。
 
-本次提交说明拟为“第一问初稿”。AI与真实验证记录见本目录BUILD-RECORD.md和code/exo/q1/AI-USE.md。不得把此稿标成最终生理验证结果。
+初稿的复算与编译记录见 [BUILD-RECORD.md](BUILD-RECORD.md)，AI 使用记录见 [AI-USE.md](../../../code/exo/q1/AI-USE.md)。英文排版稿的独立入口已经 XeLaTeX 编译核对，共 6 页。

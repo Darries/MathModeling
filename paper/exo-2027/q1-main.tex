@@ -1,14 +1,65 @@
 % !TeX program = xelatex
 % !LW recipe = XeLaTeX (2 passes)
-\documentclass[12pt,a4paper]{article}
-\usepackage[margin=2.54cm]{geometry}
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=.94in,right=.94in,top=.87in,bottom=.82in,
+  headheight=13pt,headsep=12pt]{geometry}
 \usepackage{fontspec}
 \setmainfont{Times New Roman}
 \usepackage{amsmath,amssymb,graphicx,booktabs}
+\usepackage{indentfirst,placeins,float,fancyhdr,lastpage,tocloft,titlesec}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={Task 1: Metabolic Energy Model},pdfauthor={}}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{6pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Problem 1}
+\fancyhead[R]{\small Page \thepage\ of \pageref*{LastPage}}
+\renewcommand{\headrulewidth}{.4pt}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0pt}
+\setlength{\textfloatsep}{13pt plus 2pt minus 3pt}
+\setlength{\intextsep}{11pt plus 2pt minus 3pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\setlength{\footnotesep}{7pt}
+\setlength{\emergencystretch}{1.2em}
+\renewcommand{\topfraction}{.89}
+\renewcommand{\bottomfraction}{.86}
+\renewcommand{\textfraction}{.09}
+\titleformat{\section}{\large\bfseries}{\thesection}{.7em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{.7em}{}
+\titlespacing*{\section}{0pt}{13pt plus 2pt minus 2pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt minus 2pt}{4pt}
+\setcounter{tocdepth}{2}
+\tocloftpagestyle{fancy}
+\renewcommand{\cfttoctitlefont}{\hfill\Large\bfseries}
+\renewcommand{\cftaftertoctitle}{\hfill}
+\setlength{\cftbeforetoctitleskip}{0pt}
+\setlength{\cftaftertoctitleskip}{14pt}
+\setlength{\cftbeforesubsecskip}{3pt}
+\raggedbottom
+
+
+\newcommand{\qOneSectionTitle}{Task 1: Metabolic Energy Model}
+\newcommand{\qOneSource}[2]{\footnote{#2}}
+\newcommand{\qOneFigureBarrier}{\FloatBarrier}
+\newenvironment{qOneThresholdFigure}{\begin{figure}[H]}{\end{figure}}
+
 \begin{document}
+\thispagestyle{empty}
+\noindent
+\makebox[0pt][l]{\begin{tabular}[t]{@{}c@{}}\small\bfseries Problem\\[2pt]\large\bfseries 1\end{tabular}}%
+\makebox[\linewidth][c]{\begin{tabular}[t]{@{}c@{}}\large\bfseries Summary Sheet\end{tabular}}\par
+\vspace{9pt}\hrule\vspace{17pt}
+\begin{center}
+  {\LARGE\bfseries Task 1: Metabolic Energy Model\par}
+  \vspace{12pt}
+  {\normalsize\bfseries Summary\par}
+\end{center}
+\vspace{2pt}
+\input{q1-draft/summary-en.tex}
+
+\clearpage
+\tableofcontents
+\clearpage
 \input{sections/q1-energy.tex}
 \end{document}
