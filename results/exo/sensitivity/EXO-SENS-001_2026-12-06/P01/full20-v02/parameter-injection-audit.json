@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "checks": 360,
+  "method": "Same-state actual Q1/Q2 callback comparison; default equals explicit .41; delta Pmet=Pa*(1/eta_low-1/eta_high)*(1+.1F); mechanical/electrical unchanged"
+}

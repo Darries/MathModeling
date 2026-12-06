@@ -1,0 +1,69 @@
+{
+  "source": {
+    "tourist": {
+      "source": "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\tourist\\joint_search_results.csv",
+      "bounds": {
+        "height_m": [
+          3243.9571047498275,
+          3576.6232923540065
+        ],
+        "saving_pct": [
+          0.4470955934474007,
+          0.9076630952800449
+        ],
+        "reserve_exposure": [
+          0.7529671434697343,
+          0.8876680210737855
+        ]
+      },
+      "checkpoint_fraction": 1,
+      "phase_shift_pp": 0,
+      "source_dt_s": 0.5
+    },
+    "rescue": {
+      "source": "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\rescue\\joint_search_results.csv",
+      "bounds": {
+        "height_m": [
+          975.4427160965442,
+          1065.0918472543833
+        ],
+        "saving_pct": [
+          -0.24224214079148162,
+          0.7116924730791764
+        ],
+        "reserve_exposure": [
+          0.2332714360047602,
+          0.43702979242175233
+        ]
+      },
+      "checkpoint_fraction": 0.99,
+      "phase_shift_pp": 0,
+      "source_dt_s": 0.5
+    }
+  },
+  "weights": {
+    "balanced": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "ascent": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "savings": [
+      0.2,
+      0.6,
+      0.2
+    ],
+    "battery": [
+      0.2,
+      0.2,
+      0.6
+    ]
+  },
+  "budget": 10,
+  "max_cycles": 12,
+  "rule": "person-specific frozen full-feasible-grid min-max; invert battery exposure; no external fit"
+}

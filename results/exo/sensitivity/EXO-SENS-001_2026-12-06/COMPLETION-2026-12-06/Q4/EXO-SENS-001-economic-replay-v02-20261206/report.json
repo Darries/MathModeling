@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "checks": 63,
+  "lifecycle_rows": 45,
+  "utilization_rows": 20,
+  "dispatch_economic_rows": 14,
+  "comparisons": {
+    "utility_weight_sensitivity.csv": {
+      "rows": 40,
+      "identical": true
+    },
+    "utility_surface.csv": {
+      "rows": 56,
+      "identical": true
+    },
+    "query_sensitivity.csv": {
+      "rows": 820,
+      "identical": true
+    },
+    "dispatch_sensitivity.csv": {
+      "rows": 7,
+      "identical": true
+    }
+  },
+  "source_commit": "adb5b92bbb52d836d23fc55e0a995ac04f5f427e",
+  "new_dynamic_simulations": 0,
+  "limitations": "Frozen historical Q4 policies; conditional joint evidence remains pending. Replays are not new physical experiments.",
+  "input_sha256": {
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\run_manifest.json": "f29bc3493562039b108574dab6fbd145c8d53a3502aa25c563ac58ac5b45186e",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\validation.json": "5dd5817e20067387f3e4956200cdcc7fed30df198daed9c1b8ef39f3b1943d63",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\configuration\\deployment.json": "7786893697ecb668bdb2a1c7387078c9018c66bccfbe3e71924ed828ddb4a35a",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\configuration\\economics.yaml": "f8e239656ffa96aefbbd090cf2b160753f254193c1498c9db1341586299de9fd",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\configuration\\operations.json": "2b9bba579d32e5a176d3bfcb83b3d92d11940001706351b823cc18cf8ed60c47",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\m0\\benchmark.json": "47c09529cdc80a9f040c4419fa6712772e805f0a03d461a4ed05f7fc3aaac558",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\single_control_sweep.csv": "004ca5518d1b88287daaf4fc954e2237b5d5ed4ca29ff67f394dd795030c06a0",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q43\\computational_cost.csv": "383f53817cefaa50b95a1e68a7688b64eff51b23e76568897879ffd0e7cdbd86",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q43\\initialization_sensitivity.csv": "1305a3a6bff20ecd32c8fea723c5bedb2f9ffce5454ca5963fdd8b4defc7ff0d",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q43\\interaction_effects.csv": "fcb1e6ff0387d559fb1ca4280b2072a6b8990ad043589d2eb0de5c13ccba610e",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q43\\normalization.json": "ea7e7ff982262b70c9681ba8b561c2e2d1712ef32a6514ef684d19b0ee192b85",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q43\\optimization_comparison.csv": "c5893aa54b9e74250367a2ec5b89a185e4c35b5b081ecb48b7a0d86de3cf1f68",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q43\\search_path.csv": "06fd1681a8094d65bb4d409cb6fb8ecf2085c778b6a66cae41393d3e447e746e",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q43\\utility_surface.csv": "1dc9bcf4e307376ea07a9b5d5cf963b4c978f2cc28b2f9a4234b4aeced6938b6",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q43\\utility_weight_sensitivity.csv": "af3f36d5214a9356a4c0f3a615dd53680df34114775be34cbf271cfc2ffa0859",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q44\\break_even_analysis.csv": "4a5c8dd2b991a4838bb7154f15fd6826abb32598bfe39326dda701ea1d1fa307",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q44\\cost_benefit_comparison.csv": "fe8db099224b5a75c644aa45455324f10908d00df70ba29ff69f12159d2ff2ca",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q44\\economics.yaml": "f8e239656ffa96aefbbd090cf2b160753f254193c1498c9db1341586299de9fd",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q44\\economic_sensitivity.csv": "da736a7303354d0dc660a908dae650bebdb4faf20cf3d7afe355d838e5a876e8",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q44\\equipment_costs.csv": "0b3df6ff1af3fbbb1fc4df54780d1bc2c5475e766a7d5acdce54ab3c94c90885",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q44\\life_cycle_costs.csv": "ee2f493be8842da1abd97ee06013bd655331cf6d73562dc259a4e70f21117f82",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q44\\m0_route_inputs.csv": "b1b49d10d77fbabd111c1172d54500349c1f365242389074543a54f4ccd1b4d0",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q44\\provenance.json": "cf67194451707fc146ff86fccf31d871fa82a32e626a30ddfc1b90bf234a1d58",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q45\\deployment.json": "7786893697ecb668bdb2a1c7387078c9018c66bccfbe3e71924ed828ddb4a35a",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q45\\deployment_profit_curve.csv": "45d36b6e98eb5ac874b8fec8e388bc9165d7a411a3208a3298f05e6b947ec79b",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q45\\deployment_tradeoff.csv": "b493521fb672c5cee618831653f8f9820d8988ce6a96aff9be113e237826d7a9",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q45\\economics.yaml": "f8e239656ffa96aefbbd090cf2b160753f254193c1498c9db1341586299de9fd",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q45\\equipment_route_compatibility.csv": "35c644e6f9d460e1187cb4c594e5a89638ab4b2502b6e65cb7151494fd3e48ca",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q45\\experiment_status.csv": "d63bedfc1ffda8e07f05d80006b5cdcc5cc1e470b5d5a52798effc9a127cabf1",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q45\\optimal_fleet_configuration.csv": "6c7f463eb9d1149e8e1ec5aa1377cdb685189bc7328e3ee1471730462b4a6266",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q45\\scenario_service_allocation.csv": "c167b81ac1ba2e72678066041f4b6d43f553029b4df66e2692cea09dacba208d",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q46\\battery_inventory_requirements.csv": "6f8398f74cb3c68522b3bb2e896866e39ed96b7274a5543933a5e58bf943f73a",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q46\\charging_vs_swapping.csv": "8eae6127d8dcfdd0dfad34c3f51f341d2a17255a996dfb076c86b9dbf7d0aae0",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q46\\economic_sensitivity.csv": "e1fdf9f34acefe618512d86e3c4ab1872611260c066a866cd74b427db42ada4d",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q46\\maintenance_policy.csv": "4bb302df5162f25316993e4305f344d21b69094889a086f1cd5455086eb889e6",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q46\\operations.json": "2b9bba579d32e5a176d3bfcb83b3d92d11940001706351b823cc18cf8ed60c47",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q46\\physical_sensitivity.csv": "5f7e6b6d0edc9476b5fe534b69ea3bd961cf17ed2ef119dc40de15de912b2473",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q46\\robustness_results.csv": "962dcdf9272a2be30a94fbe272604d39eca78228150ed237be2c78c44d76d8fe",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\rescue\\configuration.json": "6f90a24156adc768674aaadd8e9bc4667c57845f580af7b529be529eec0e561f",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\rescue\\joint_search_results.csv": "e0de3a43c3a4b7b6289e6eefceb9daff30a7badfd0620de2c05609ff8f021b0e",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\rescue\\optimization_convergence.csv": "0f12f3c331f795ce7b6897be1215f0f4259612736f3f8b4f2de94972b5178832",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\rescue\\pareto_display_groups.csv": "45675725b3fbd4bcdad96905b473342dc28a1f0746a86805243844340933292d",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\rescue\\pareto_front.csv": "ee151d9582f7d67a2be301295283c1f6977f1bb97c80a7178c138b140c94ec45",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\rescue\\representative_designs.csv": "cf268a3ce1e8fd8ab2c818d94f6a7abe82474ea1676ef0ef1086d772bf458d67",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\tourist\\configuration.json": "aad9bd2aa172613ada6b8fe1a00b94c27e8f92e5ef8b89bba446e69468de3bae",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\tourist\\joint_search_results.csv": "e11fc79e2e7b545a4b44ebc2d75de07337a0f6ce534083ce8070fc73d56e4f65",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\tourist\\optimization_convergence.csv": "1fd8935508fb04c6f9f4fc3897a0e6a75728c8313d412cefd1aafc29ed035aa6",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\tourist\\pareto_display_groups.csv": "887382c52cb811a65825ba03ba921f79924b345b7f4d2b630ce2c1ab1db3e275",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\tourist\\pareto_front.csv": "26ace972c40b34af36da22cdfc2e563bdd98f7cc2626e6a4320af37948fa9c16",
+    "results\\exo\\q4\\EXO-Q4-integrated-2026-12-05\\q42\\tourist\\representative_designs.csv": "ebc4f3c3b5a7cc0ac961ae89e8725c31b513520bbe6d7fb98bac4c06f1be9b9b"
+  }
+}

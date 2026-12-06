@@ -1,0 +1,8 @@
+order,priority,whole_services,whole_net_CNY,whole_units,whole_chargers,swap_services,swap_net_CNY,swap_units,swap_chargers,swap_spares,swap_advantage_CNY
+published_lexical,T0-long|T0-medium|T0-short|T4-long|T4-medium|T4-short,4520,130201.79534841748,8,4,4920,147071.3282602813,7,5,3,16869.53291186382
+reverse_lexical,T4-short|T4-medium|T4-long|T0-short|T0-medium|T0-long,4470,131317.47292844157,7,5,4820,143285.72442345903,7,5,4,11968.251495017466
+short_trip_first,T0-short|T4-short|T4-medium|T0-medium|T4-long|T0-long,4470,131317.47292844157,7,5,4820,143285.72442345903,7,5,4,11968.251495017466
+long_trip_first,T0-long|T4-long|T0-medium|T4-medium|T4-short|T0-short,4420,129531.631977399,7,5,4920,147071.3282602813,7,5,3,17539.6962828823
+random_11,T0-short|T0-long|T0-medium|T4-short|T4-medium|T4-long,4470,131317.47292844157,7,5,4920,146857.17552489805,7,5,4,15539.702596456482
+random_29,T4-short|T0-medium|T4-long|T0-short|T0-long|T4-medium,4470,131317.47292844157,7,5,4820,143285.72442345903,7,5,4,11968.251495017466
+random_47,T4-medium|T0-medium|T4-short|T4-long|T0-long|T0-short,4520,130201.79534841748,8,4,4820,143499.87715884228,7,5,3,13298.081810424803

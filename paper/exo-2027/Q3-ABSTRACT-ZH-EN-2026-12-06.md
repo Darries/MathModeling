@@ -11,3 +11,7 @@ For Problem 3, we use joint moment sharing, post-depletion continuation, and gai
 ## 编辑记录
 
 采用academic-humanizer技能，使用短句与常用词，保留模型、数值及构造情景限定。英文明确设备负担的比较基准为不穿设备，未加入事故概率或新增结果。
+
+## 加粗更新
+
+2026-12-06：英文主摘要改为突出助力与人体关节负荷、设备负担与助力损失、时序误差与额外能耗的关系，数值不再加粗。以上早期英文对照保留作修订记录，当前用稿以sections/00-abstract.tex为准。

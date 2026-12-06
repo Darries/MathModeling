@@ -1,0 +1,190 @@
+{
+  "passed": true,
+  "case_count": 20,
+  "interval_count": 825832,
+  "source_report_sha256": "92d768256d8fa859c0a737a1bec34001aaa26b659b64921c32e5e2ee2871f60d",
+  "script_sha256": "51228ae720b99f1713ca45d8117cb025a4fd4bbcee07ab8627bd8020e4064a0d",
+  "method": "Re-read all Q2/Q3 saved intervals; mass, electrical conversion, fatigue, time, route geometry and energy arithmetic; no simulator calls",
+  "cases": [
+    {
+      "case_id": "P01-rescue-T0-F0.2-eta0.328-v01",
+      "traces": {
+        "q2": {
+          "intervals": 19269,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-rescue-T0-F0.2-eta0.369-v01",
+      "traces": {
+        "q2": {
+          "intervals": 14466,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-rescue-T0-F0.2-eta0.410-v01",
+      "traces": {
+        "q2": {
+          "intervals": 14067,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-rescue-T0-F0.2-eta0.451-v01",
+      "traces": {
+        "q2": {
+          "intervals": 13990,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-rescue-T0-F0.2-eta0.492-v01",
+      "traces": {
+        "q2": {
+          "intervals": 13934,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-rescue-T4-F0.2-eta0.328-v01",
+      "traces": {
+        "q2": {
+          "intervals": 19946,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-rescue-T4-F0.2-eta0.369-v01",
+      "traces": {
+        "q2": {
+          "intervals": 15191,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-rescue-T4-F0.2-eta0.410-v01",
+      "traces": {
+        "q2": {
+          "intervals": 15108,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-rescue-T4-F0.2-eta0.451-v01",
+      "traces": {
+        "q2": {
+          "intervals": 15060,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-rescue-T4-F0.2-eta0.492-v01",
+      "traces": {
+        "q2": {
+          "intervals": 15022,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-tourist-T0-F0.2-eta0.328-v01",
+      "traces": {
+        "q2": {
+          "intervals": 80068,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-tourist-T0-F0.2-eta0.369-v01",
+      "traces": {
+        "q2": {
+          "intervals": 80082,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-tourist-T0-F0.2-eta0.410-v01",
+      "traces": {
+        "q2": {
+          "intervals": 80094,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-tourist-T0-F0.2-eta0.451-v01",
+      "traces": {
+        "q2": {
+          "intervals": 80103,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-tourist-T0-F0.2-eta0.492-v01",
+      "traces": {
+        "q2": {
+          "intervals": 80114,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-tourist-T4-F0.2-eta0.328-v01",
+      "traces": {
+        "q2": {
+          "intervals": 81207,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-tourist-T4-F0.2-eta0.369-v01",
+      "traces": {
+        "q2": {
+          "intervals": 54471,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-tourist-T4-F0.2-eta0.410-v01",
+      "traces": {
+        "q2": {
+          "intervals": 48404,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-tourist-T4-F0.2-eta0.451-v01",
+      "traces": {
+        "q2": {
+          "intervals": 42650,
+          "passed": true
+        }
+      }
+    },
+    {
+      "case_id": "P01-tourist-T4-F0.2-eta0.492-v01",
+      "traces": {
+        "q2": {
+          "intervals": 42586,
+          "passed": true
+        }
+      }
+    }
+  ]
+}

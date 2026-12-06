@@ -1,7 +1,35 @@
 \section{Sensitivity Analysis}\label{sec:validation}
-\pending{Consolidate the completed parameter comparisons under their stated baselines, reporting changes in ascent, stopping cause, risk measures, and deployment outcomes. Separate parameter effects from policy-induced changes; do not describe untested ranges as robust.}
 
-\paragraph{Task 4 reproducibility and evidence.}
-The frozen 5 December 2026 integrated run supplies the Q4.3 joint and hierarchical search traces and the Q4.5 fleet results and trade-off. The 6 December 2026 review replay supplies the query-order sensitivity and the dispatch sensitivity table plotted in Figure~\ref{fig:q4-dispatch-modes}, using the frozen route and economic inputs. The separate 6 December fleet-boundary run supplies the route and operating stress cases.
+\subsection{Parameter Effects on Ascent and Depletion}
+We vary one parameter at a time for tourists and rescuers on T0 and T4, with $F_0=0.2$, $C=1$, and a 2 kg/360 Wh battery. The human-assistance mapping coefficient is tested at 0.328, 0.369, 0.410, 0.451, and 0.492. Fatigue accumulation is varied by $\pm10\%$ and $\pm20\%$ around $0.008\ \mathrm{min}^{-1}$; recovery half-time is tested at 16, 18, 20, 22, and 24 min. The other settings, including the rest rule, remain fixed. These are numerical stress ranges, not calibrated physiological intervals. With four shared baselines, the design contains 52 distinct trajectories.
 
-Seven interface regression tests passed. Independent recalculation from the frozen outputs checked Pareto membership, paired energy accounting and equality of the exact nested and joint grid maxima. The review replay varied query order, the starting point and the priority of simultaneous dispatch requests. The forecast-margin replay checks warning logic on a saved trajectory. Field validation still requires synchronized joint moments under matching conditions, power-loss protection tests and measured turnaround. No design has cleared the formal joint screen for the modeled routes.
+We report relative ascent change together with the first stopping cause:
+\begin{equation}
+\delta_H(p)=\frac{H(p)-H(p_0)}{H(p_0)}\times100\%.
+\end{equation}
+Table~\ref{tab:sens-ascent} gives the range across the five tested values of each parameter, including its baseline. Each column represents a separate experiment.
+
+\begin{table}[!htbp]\centering
+\small
+\caption{Relative ascent change (\%) under one-factor perturbations.}\label{tab:sens-ascent}
+\begin{tabular}{lrrr}\toprule
+Scenario & Mapping & Accumulation & Recovery half-time\\\midrule
+Tourist T0 & -0.22 to 0.32 & -52.49 to 1.13 & -59.12 to 1.20\\
+Tourist T4 & -11.37 to 61.40 & -66.66 to 64.30 & -45.11 to 64.48\\
+Rescue T0 & -1.03 to 28.89 & -7.11 to 385.65 & -3.42 to 66.67\\
+Rescue T4 & -0.85 to 25.06 & -12.23 to 34.04 & -4.43 to 32.38\\\bottomrule
+\end{tabular}
+\end{table}
+
+Tourist T0 changes little with the mapping coefficient, but fatigue and recovery perturbations can change its binding constraint. Raising accumulation by 20\% changes its stop from battery depletion to fatigue and reduces ascent from 4038.7 to 1918.9 m. On tourist T4, lowering the mapping coefficient to 0.328 changes a fatigue-limited stop to battery depletion and increases ascent from 2925.8 to 4722.1 m. In the Task 1 formula, the assistance deduction contains $P_a/\eta_h$; increasing $\eta_h$ therefore reduces that deduction at fixed mechanical assistance. It must not be interpreted as an increase in drive efficiency.
+
+The largest relative change occurs for rescue T0: a 20\% reduction in accumulation increases ascent from 825.4 to 4008.8 m and changes the stopping cause. These responses reflect the coupled model and its discrete platform-rest decisions. They do not establish proportional changes in human endurance. Across the 48 non-baseline perturbations, eight change the stopping cause. A single smooth sensitivity coefficient would conceal these transitions.
+
+The battery-mass and drive-efficiency comparisons in Section~\ref{sec:q3-depletion} complement this analysis: extra capacity carries a mass penalty, whereas improved drive efficiency reduces electrical demand. Depletion consequences must be evaluated at the resulting depletion state. The mapping perturbations above quantify ascent and first-stop changes only; they do not establish robustness of post-depletion continuation, joint loads, or gait mismatch.
+
+\subsection{Decision and Operating Sensitivity}
+We separately examine the frozen Task 4 candidate grid under its own assistance policies. With fixed normalization bounds, equal objective weights are compared with $(0.6,0.2,0.2)$ and its permutations. The tourist selection changes from 1.875 kg with early adjustment under equal weights to 2 kg with late adjustment when ascent is emphasized, and to 1.6875 kg with early adjustment when savings are emphasized. Thus the recommended specification depends on the stated preference. These are reoptimized grid choices, not performance changes of one fixed device.
+
+For the frozen dispatch scenario, changing the priority of simultaneous requests gives an annual swapping advantage over whole-device charging of CNY 11,968--17,540 across seven tested orders. The advantage remains positive in these cases, although its magnitude changes. Cost and utilization comparisons remain conditional on the assumed demand and prices; the combined low- and high-cost scenarios are not single-factor tests.
+
+These results identify fatigue accumulation, recovery, and operating preferences as important sources of uncertainty. Numerical consistency does not calibrate endurance, and the Task 4 results retain their conditional joint-evidence status. They support scenario comparison rather than a claim of uniform robustness or verified deployment safety.

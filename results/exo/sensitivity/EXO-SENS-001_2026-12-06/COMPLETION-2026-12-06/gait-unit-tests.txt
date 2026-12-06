@@ -1,0 +1,10 @@
+test_controls_and_monotonicity (test_collision_sensitivity.CollisionSensitivityTests.test_controls_and_monotonicity) ... ok
+test_independent_cartesian_projection (test_collision_sensitivity.CollisionSensitivityTests.test_independent_cartesian_projection) ... ok
+test_invalid_inputs (test_collision_sensitivity.CollisionSensitivityTests.test_invalid_inputs) ... ok
+test_pulse_quadrature (test_collision_sensitivity.CollisionSensitivityTests.test_pulse_quadrature) ... ok
+test_triangle_retains_center_work_better_at_small_shift (test_collision_sensitivity.CollisionSensitivityTests.test_triangle_retains_center_work_better_at_small_shift) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.049s
+
+OK
