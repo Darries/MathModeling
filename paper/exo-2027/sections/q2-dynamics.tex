@@ -1,5 +1,5 @@
 \section{Models and Solutions of Problem 2}\label{sec:q2}
-We couple the Task 1 energy function with fatigue, recovery, and battery dynamics to predict cumulative ascent at the first battery or fatigue limit.
+The Task 1 energy function, fatigue, recovery and battery dynamics predict ascent at the first battery or fatigue limit.
 
 \subsection{Scenario Preparation}
 
@@ -20,14 +20,16 @@ With $P_r=1.2m$ W and $\gamma=0.10$, fatigue increases net exercise metabolism t
 \begin{equation}
 P_{\mathrm{met}}=P_r+(P_{\mathrm{met},0}-P_r)(1+\gamma F).
 \end{equation}
+
 Mechanical assistance is not multiplied again. Its commands are 5, 20, and 23 W on level ground, ramps, and stairs. With drive efficiency $\eta=0.60$ and auxiliary consumption 5 W,
 \begin{equation}
 P_e=P_a/\eta+5.
 \end{equation}
+
 The human-assistance mapping coefficient 0.41 is distinct from drive efficiency.
 
 
-Figure~\ref{fig:q2-feedback} distinguishes metabolic positive feedback from fatigue-dependent slowing. Adjusted speed and cadence re-enter Task 1; no second power multiplier is applied. Slowing does not necessarily reduce energy per metre or increase reachable height.
+In Figure~\ref{fig:q2-feedback}, fatigue raises metabolism and slows motion. Adjusted speed and cadence re-enter Task 1 without a second power multiplier. Slowing does not necessarily reduce energy per metre or increase ascent.
 
 \begin{figure}[!htbp]\centering
 \includegraphics[width=0.96\linewidth]{figures/q2/fatigue-feedback.pdf}
@@ -41,17 +43,20 @@ For capacity scale $C$, walking fatigue follows
 \dot F=\frac{0.008}{60C}\max\left(\frac{P_{\mathrm{met}}-P_r}{P_{\mathrm{ref}}},0\right),\qquad
 P_{\mathrm{ref}}=525.35608151467\ \mathrm{W}.
 \end{equation}
+
 The factor 60 converts minutes to seconds. During rest,
 \begin{equation}
 \dot F=-k_rF,\qquad k_r=\frac{\ln 2}{1200}\ \mathrm{s}^{-1},\qquad
 F(t+\tau)=F(t)e^{-k_r\tau}.
 \end{equation}
+
 The constructed 20 min half-time retains 70.71\% of fatigue after a 600 s rest.
 
 In both modes, $\dot E=-P_e/3600$ and $\dot J=P_{\mathrm{met}}$. Rest uses $P_a=0$, $P_e=5$ W, and $P_{\mathrm{met}}=P_r$. While walking,
 \begin{equation}
 \dot s=v,\qquad \dot z=v\sin\theta,\qquad \dot H=\max(v\sin\theta,0).
 \end{equation}
+
 All three geometric rates vanish during rest. The speed factor is $r(F)=\max(0.85,1-0.15F)$; it scales reference ramp/level speed and stair cadence before evaluating Task 1. For stair height $h$, tread $d$, and riser frequency $f$, $v=f\sqrt{h^2+d^2}$. Geometry and energy inputs use the same adjusted motion.
 
 
@@ -65,10 +70,12 @@ Let $\mathcal P$ be the eligible platform endpoints, and $t_i$ an arrival time b
 0, & \text{otherwise}.
 \end{cases}\label{eq:q2-rest-policy}
 \end{equation}
-The threshold applies at platforms, not continuously. Forecasting uses a state copy; battery-only termination does not trigger rest. Actual rest is truncated by battery depletion or the numerical horizon:
+
+The platform-only threshold uses a copied state for forecasting. Battery-only termination does not trigger rest. Battery depletion or the numerical horizon truncates actual rest:
 \begin{equation}
 \widehat\tau_i=\min\left(\tau_i,\frac{3600E(t_i)}{P_{e,r}},T_{\max}-t_i\right),\qquad P_{e,r}=5\ \mathrm{W}.
 \end{equation}
+
 The resting-state update is
 \begin{equation}
 \begin{aligned}
@@ -78,14 +85,15 @@ E^+&=E(t_i)-P_{e,r}\widehat\tau_i/3600,\\
 J^+&=J(t_i)+P_r\widehat\tau_i.
 \end{aligned}
 \end{equation}
+
 One scheduled rest is followed by walking; insufficient recovery does not extend it. Physical limits take priority.
 
 The run stops at the first $E=0$ or $F=1$ event; a tie within numerical tolerance is recorded separately. Battery depletion during rest truncates that rest. A 48 h protection limit is numerical censoring, not a physiological endurance estimate. The reported height is $H(t_*)$ at the first event.
 
-The shared \texttt{simulate} integrator truncates intervals at route boundaries and events and uses exact exponential rest updates. The 90-case run passed 1440 numerical checks, including 1 s versus 0.5 s endpoint comparisons, with independent exported-interval bookkeeping checks. These establish numerical consistency, not physiological calibration.
+The shared \texttt{simulate} integrator truncates steps at boundaries and events, with exact exponential recovery. The 90-case run passed 1440 checks, including 1 s versus 0.5 s endpoints and independent exported-interval accounting. These check numerical consistency, not physiological calibration.
 
 \subsection{Results and Analysis}
-Across 90 constructed cases, 33 stopped by battery depletion and 57 by fatigue. The tourist scenarios contain 30 battery and 15 fatigue stops; rescue scenarios contain 3 battery and 42 fatigue stops. In the rescue grid, battery depletion occurs only on T1 at $C=1.2$. These counts describe the selected deterministic cases, not population probabilities.
+Of 90 constructed cases, 33 stopped by depletion and 57 by fatigue: tourists had 30 battery and 15 fatigue stops, versus 3 battery and 42 fatigue stops for rescue users. Rescue depletion occurred only on T1 at $C=1.2$. These deterministic counts are not population probabilities.
 
 
 
@@ -96,10 +104,7 @@ Across 90 constructed cases, 33 stopped by battery depletion and 57 by fatigue. 
 
 
 
-\begin{q2figure}
-\includegraphics[width=\linewidth]{figures/q2/factorial90-translucent-F0.2.pdf}
-\caption{Ascent at $F_0=0.2$: tourist (left) and rescue (right). Thin columns show simulations; the translucent surface is bilinear display interpolation, not additional predictions. Terrain categories are not continuous. Stars mark battery depletion; triangles mark fatigue-limit stops.}\label{fig:q2-3d}
-\end{q2figure}
+% The duplicate 3D display is retained as a repository asset, outside the main paper.
 
 At T0, $C=1$ and $F_0=0.2$, the tourist reaches 4038.71 m in 11.121 h before depletion, whereas rescue reaches 825.44 m in 1.953 h before fatigue exhaustion. These contrasts reflect the configured masses and rest protocol, not an occupational endurance ranking.
 

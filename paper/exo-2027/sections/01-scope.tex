@@ -1,14 +1,12 @@
 \section{Introduction}\label{sec:scope}
 \subsection{Problem Background}
-Mountain trails combine changing slopes, stairs, and carried loads, making sustained hiking physically demanding. Assistive exoskeletons can share this effort, but their device and battery mass add a wearing cost. Limited battery capacity, electromechanical losses, and accumulating fatigue further affect whether assistance provides a net benefit. Battery depletion also leaves the user carrying the device without active support.
+Mountain hiking involves slopes, stairs and carried loads. Exoskeletons can reduce effort, but their mass, battery capacity, drive losses and accumulating fatigue limit the benefit. After depletion, the user still carries the unpowered device. We assess energy savings, endurance, joint loads, assistance timing and operating costs for tourists and load-bearing rescuers.
 
-The deployment decision therefore requires more than a comparison of rated power or battery capacity. For sightseeing tourists and load-bearing mountain rescue personnel, energy savings and sustainable ascent must be considered alongside assistance timing, joint loading, and operating costs.
-
-\begin{q2figure}
-\includegraphics[width=0.85\linewidth]{figures/overview/background-hiking.pdf}
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.65\linewidth]{figures/overview/background-hiking.pdf}
 \caption{Tourists climbing with exoskeleton assistance and mountain trails.~\cite{background-huangshan-photo}}
 \label{fig:background-hiking}
-\end{q2figure}
+\end{figure}
 
 \subsection{Problem Restatement}
 To address the problem, we divide the study into four connected tasks:
@@ -21,41 +19,37 @@ To address the problem, we divide the study into four connected tasks:
 \end{itemize}
 
 \subsection{Our Work}
-We organize the study into four connected tasks, as shown in Figure~\ref{fig:our-work}. The energy model supplies a shared route simulator; its state trajectories support risk assessment and battery--policy selection. These evaluations then inform fleet and operating decisions. Post-depletion continuation remains separate from the first-limit endurance prediction.
+Figure~\ref{fig:our-work} links energy demand, climbing dynamics, risk assessment and deployment. Post-depletion continuation is separate from first-limit endurance.
 
-\begin{q2figure}
-\includegraphics[width=\linewidth]{figures/overview/our-work-framework.pdf}
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.88\linewidth]{figures/overview/our-work-framework.pdf}
 \caption{Framework of our work. Arrows indicate model inputs and assessment dependencies.}
 \label{fig:our-work}
-\end{q2figure}
+\end{figure}
 
 \section{Assumptions and Justifications}\label{sec:assumptions}
-We adopt the following assumptions to define the modeling scenarios:
 \begin{itemize}
-\setlength{\itemsep}{2pt}
+\setlength{\itemsep}{1pt}
 \setlength{\parskip}{0pt}
-\item Personnel scenarios use the problem's reference body and carried masses; initial fatigue and capacity are scenario inputs, not population distributions.
-\par\textit{Justification.} The supplied reference masses provide a consistent basis without individual measurements.
-\item Terrain consists of fixed-geometry ramp, stair, and level segments. Task 2 uses periodic extension; Task 4 uses prescribed task endpoints.
-\par\textit{Justification.} Segmentation preserves terrain order; periodic extension avoids an arbitrary endurance endpoint.
-\item Metabolic demand is quasi-steady within each segment, with energy integrated over time. Device mass is counted once, including its placement correction.
-\par\textit{Justification.} Empirical steady-motion relationships support route-scale energy accounting.
-\item A single fatigue state affects metabolism, speed, and cadence. The baseline uses ten-minute platform rests and exponential recovery with a twenty-minute half-time.
-\par\textit{Justification.} This parsimonious protocol represents intermittent recovery with explicit scenario parameters.
-\item Nominal capacity scales with battery mass at 180 Wh/kg. After depletion, assistance and electrical consumption vanish while worn mass remains; no additional fault resistance is assumed.
-\par\textit{Justification.} The specification preserves the capacity--mass trade-off and isolates loss of assistance.
-\item Risks retain separate physical measures. Economic comparisons use specified operating inputs; conditional feasibility does not imply formal safety clearance.
-\par\textit{Justification.} The risk mechanisms have different units, and operating benefits depend on scenario inputs.
+\item The problem's body and carried masses define personnel scenarios without individual measurements; initial fatigue and capacity are scenario inputs, not population distributions.
+\item Fixed ramp, stair and level segments preserve terrain order. Task 2 repeats the route to avoid an arbitrary endurance endpoint; Task 4 uses prescribed endpoints.
+\item Empirical steady-motion relationships approximate each segment's metabolic demand, integrated over time. Device mass and its placement correction are counted once.
+\item One fatigue state affects metabolism, speed and cadence. Ten-minute platform rests and exponential recovery with a twenty-minute half-time represent intermittent recovery through explicit scenario parameters.
+\item Capacity scales with battery mass at 180 Wh/kg to retain the capacity--mass trade-off. After depletion, assistance and electrical use vanish but worn mass remains; no added fault resistance is assumed.
+\item Risks retain separate physical units, and operating benefits depend on scenario inputs. Conditional feasibility therefore does not establish formal safety clearance.
 \end{itemize}
 
-
 \section{Notation}\label{sec:notation}
-\begin{center}
-\small
-\begin{tabular}{lll}
+{\small
+\begin{longtable}{lll}
 \toprule
 Symbol & Meaning & Unit \\
 \midrule
+\endfirsthead
+\toprule
+Symbol & Meaning & Unit \\
+\midrule
+\endhead
 $t$ & Elapsed time & s \\
 $s(t)$ & Traveled trail distance & m \\
 $z(t)$ & Net elevation relative to the start & m \\
@@ -81,7 +75,6 @@ $\tau_{\mathrm{human}}$ & Net human joint torque & N\,m \\
 $e_\phi$ & Assistance timing error & stride percentage points \\
 $\Delta L$ & Additional collision energy loss & J \\
 \bottomrule
-\end{tabular}
-\end{center}
-Other local parameters and decision variables are defined where introduced. Net elevation and cumulative ascent are recorded separately, as are metabolic, mechanical assistance, and electrical power. Existing chapter-specific symbol conventions are retained.
+\end{longtable}}
+Other parameters are defined locally; chapter-specific symbols are retained.
 

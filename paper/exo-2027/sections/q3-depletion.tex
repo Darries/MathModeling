@@ -2,7 +2,7 @@
 \subsection{Battery depletion and passive load}
 \label{sec:q3-depletion}
 \qthreeheading{Model and measures}
-For actual Task 2 depletion cases, continuation preserves fatigue, time, route position, accumulated energy, and worn mass while setting mechanical assistance and electrical consumption to zero. The same unpowered energy, motion-feedback, and recovery rules apply; no additional fault resistance is assumed.
+Continuation from Task 2 depletion preserves fatigue, time, position, accumulated energy and worn mass, with assistance and electrical consumption set to zero. Unpowered energy, motion feedback and recovery retain the same rules, without added fault resistance.
 
 
 At the same terrain, speed, fatigue, and personnel state, we compare powered wear, unpowered wear, and no device:
@@ -10,13 +10,14 @@ At the same terrain, speed, fatigue, and personnel state, we compare powered wea
  \Delta P_{\mathrm{carry}}=P_{\mathrm{off}}-P_{\mathrm{none}},\qquad
  \Delta P_{\mathrm{loss}}=P_{\mathrm{off}}-P_{\mathrm{on}}.
 \end{equation}
-\indent The first measures the metabolic burden of retained device mass; the second measures the instantaneous loss of assistance. They use different reference conditions and must not be added. Neither quantity substitutes for joint-torque or gait-mismatch assessment.
 
-\begin{q2figure}
-\includegraphics[width=0.80\linewidth]{figures/q3-depletion/risk-quantification-framework.pdf}
+\indent The first measures the metabolic burden of retained device mass; the second measures the instantaneous loss of assistance. They use different reference conditions and must not be added.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.72\linewidth]{figures/q3-depletion/risk-quantification-framework.pdf}
 \caption{Battery-depletion quantification at matched states. Dashed elements denote supplementary continuation.}
 \label{fig:q3-risk-framework}
-\end{q2figure}
+\end{figure}
 
 \qthreeheading{Results and parameter effects}
 Of the 90 Task 2 cases, 33 reached battery depletion first. The matched-state power differences are:
@@ -27,10 +28,8 @@ Tourist &30&51.04--68.85&52.31--61.68\\
 Rescue &3&55.84--55.95&60.46--60.86\\\bottomrule
 \end{tabular}
 \end{center}
-\hspace*{2em}The ranges describe constructed depletion states, not population estimates. All three rescue cases belong to terrain T1 with capacity scale $C=1.2$; the conditionally selected samples cannot establish a ranking of personnel risk.
+These conditional ranges do not rank personnel risk: all three rescue depletion cases are on T1 with $C=1.2$.
 
-As a supplementary check, 29 of the 33 depleted cases reached the next rest node before fatigue exhaustion; this depends on the inherited state and node placement, not solely on depletion.
+As a supplementary check, 29 of 33 cases reached the next rest node before fatigue exhaustion; this depends on the inherited state and node placement.
 
 The 36 one-factor runs cover both personnel scenarios and T0/T1/T4 at $F_0=0.2$, $C=1$, varying battery mass over 1--4 kg at 180 Wh/kg or efficiency over 0.55--0.70 at 2 kg. For tourists on T4, increasing mass from 2 to 4 kg reduces fatigue-limited ascent from 2925.8 to 2268.6 m; on T0, raising efficiency from 0.55 to 0.70 increases battery-limited ascent from 3754.1 to 4586.0 m. Thus additional capacity can be offset by its mass, while efficiency benefits depend on the binding constraint.
-
-Fatigue is an uncalibrated endurance surrogate; these conditional results do not establish human capability or a joint battery--policy optimum.

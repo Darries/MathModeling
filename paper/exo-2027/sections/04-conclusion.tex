@@ -1,14 +1,16 @@
 \section{Strengths and Weaknesses}\label{sec:conclusion}
 \subsection{Strengths}
 \begin{itemize}
-\item \textbf{Connected models.} Energy estimates feed the climbing simulation. Its states then support risk analysis and the comparison of assistance and deployment options.
-\item \textbf{Explicit trade-offs.} The model balances assistance savings against device weight and battery use. Fatigue, slower walking, and recovery describe how this balance changes during a climb.
+\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}\setlength{\topsep}{3pt}
+\item \textbf{Connected models.} Energy estimates feed the climbing simulation, whose states support risk analysis and assistance and deployment comparisons.
+\item \textbf{Explicit trade-offs.} The model balances assistance savings against device weight and battery use as fatigue, speed and recovery change during a climb.
 \item \textbf{Interpretable outcomes.} We report both reachable ascent and the first stopping cause. Sensitivity tests show when parameter changes alter the outcome or the preferred design.
 \end{itemize}
 
 \subsection{Weaknesses}
 \begin{itemize}
-\item \textbf{Uncalibrated fatigue.} Fatigue is a simplified endurance measure. Some predictions are sensitive to accumulation and recovery parameters, so the estimated ascent depends on these assumptions.
-\item \textbf{Limited biomechanical coverage.} Joint moments use literature templates and mass scaling, without fully capturing posture or fatigue-related motion changes. The gait model covers only one mechanism of timing-related energy loss.
-\item \textbf{Idealized conditions.} Periodic routes and fixed platform rests simplify real trails and unplanned stops. Operating returns depend on assumed demand, prices, and turnaround times. These inputs need field verification.
+\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}\setlength{\topsep}{3pt}
+\item \textbf{Uncalibrated fatigue.} Fatigue is an uncalibrated endurance measure; ascent predictions depend on accumulation and recovery assumptions.
+\item \textbf{Limited biomechanical coverage.} Mass-scaled joint templates do not fully capture posture or fatigue-related motion changes. The gait model covers one timing-related loss mechanism.
+\item \textbf{Idealized conditions.} Periodic routes and fixed platform rests simplify real trails and unplanned stops. Operating returns depend on demand, price and turnaround assumptions requiring field verification.
 \end{itemize}

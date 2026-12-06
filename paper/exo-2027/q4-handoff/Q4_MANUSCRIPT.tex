@@ -3,10 +3,10 @@
 
 \subsection{Adaptive assistance}
 \paragraph{Test routes and state.}
-The simulator tracks position, cumulative ascent, fatigue $F$ and remaining battery energy $E$ (Wh). T0 is the baseline mixed route with $9^\circ$ ramps, level segments and 0.15 m stairs. T4 uses taller, 0.20 m stairs. With waist-mounted battery mass $m_b$ in kg, $E_{\rm nom}=(180\,\mathrm{Wh/kg})m_b$ and the device mass is $4.5\,\mathrm{kg}+m_b$.
+We use the T0/T4 routes and dynamic states from Task~\ref{sec:q2}. For waist-mounted battery mass $m_b$ in kg, $E_{\rm nom}=(180\,\mathrm{Wh/kg})m_b$ and total device mass is $4.5\,\mathrm{kg}+m_b$.
 
 \paragraph{Power command.}
-The uphill base command $P_0=20\,\mathrm W$ follows Task~\ref{sec:q2}. The Task 4 comparison sets $P_0=23\,\mathrm W$ on level ground and stairs. The lower uphill base leaves 3 W of headroom for fatigue-triggered assistance within the tested command range. The controller uses
+The uphill base command $P_0=20\,\mathrm W$ follows Task~\ref{sec:q2}. The Task 4 comparison sets $P_0=23\,\mathrm W$ on level ground and stairs. The lower uphill base allows a 3 W fatigue-triggered increase. The controller uses
 \begin{equation}\label{eq:q4-control}
 P_a=
 \begin{cases}
@@ -16,13 +16,13 @@ P_0+3~\mathrm W, & \text{uphill walking, } E>rE_{\rm nom}\text{ and } F\ge f,\\
 P_0, & \text{other walking intervals}.
 \end{cases}
 \end{equation}
-Battery derating takes priority. Above the charge trigger, uphill assistance reaches 23 W when $F\ge f$. These settings are modeled power commands. Their terrain differences have no cadence-based or motor-torque calibration. Electrical use in Wh is the electrical power integral over seconds divided by 3600.
 
-The simulation uses the piecewise commands in Eq.~\eqref{eq:q4-control}. For implementation, we propose rate limits on output increases and decreases to reduce abrupt gait disturbances, with validation against synchronized gait and delivered torque and separate checks of power-loss and emergency-stop response.
+Battery derating takes priority; above the charge trigger, uphill assistance reaches 23 W when $F\ge f$. Terrain commands lack cadence or motor-torque calibration. Electrical use in Wh integrates power over seconds and divides by 3600.
+
+Implementation should limit command changes to reduce abrupt gait disturbances; synchronized gait and torque, power-loss and emergency-stop tests remain necessary.
 
 \paragraph{Powered endurance replay.}
-The integration step $\Delta t$ advances the dynamic simulation. Time and cumulative positive ascent at the first battery-depletion or fatigue-limit event measure powered endurance.
-With the 1.875 kg (337.5 Wh) early-policy design, T0 depleted the battery after 9.77 h. On T4, fatigue reached its limit after 8.31 h with 43.02 Wh remaining. The Q3 passive continuation procedure resumes from the depletion state with the device mass retained and zero assistance. This continuation is outside powered endurance.
+Powered endurance ends at the first battery or fatigue limit. With 1.875 kg (337.5 Wh) and the early policy, T0 depletes after 9.77 h; T4 reaches fatigue exhaustion after 8.31 h with 43.02 Wh remaining. Q3 passive continuation is evaluated separately.
 
 \subsection{Joint battery and policy selection}
 \paragraph{Design grid.}
@@ -46,33 +46,34 @@ Moderate policy $(r,k,f)$ & $(0.20,0.90,0)$ \\
 \end{table}
 
 \paragraph{Objectives.}
-For route $j$, let $H_j$ be cumulative positive ascent up to the first battery or fatigue limit, $E_j$ the fixed-task arrival energy, and $M_{a,j}$ and $M_{0,j}$ the assisted and unequipped metabolic integrals. We evaluate each candidate design using three worst-case metrics across the test routes.
+For route $j$, $H_j$ is ascent at the first battery or fatigue limit, $E_j$ fixed-task arrival energy, and $M_{a,j}$ and $M_{0,j}$ assisted and unequipped metabolic integrals. Three worst-case route metrics evaluate each design.
 \begin{equation}\label{eq:q4-objectives}
 H=\min_j H_j,\qquad
 B=\min_j 100\left(1-\frac{M_{a,j}}{M_{0,j}}\right),\qquad
 D_b=\max_j\left(1-\frac{E_j}{E_{\rm nom}}\right).
 \end{equation}
+
 We maximize $H$ and $B$ and minimize $D_b$, the largest fraction of nominal capacity consumed by arrival. Joint clearance is assessed separately, and $D_b$ measures battery use only.
 
 \paragraph{Powered operation and conditional eligibility.}
-Both routes start at $E(0)=E_{\rm nom}$ and $F(0)=0.2$ with aligned gait. Each pair uses the same target distance: the full designated checkpoint for tourists and 99\% of that checkpoint for rescue. Savings require both arrivals and positive reference energy. Conditional eligibility also requires $E_j\ge0.10E_{\rm nom}$, $F_j\le0.999$, admissible power and a valid first-limit replay. Numerical failures and time-censored runs are excluded.
+Both routes start at $E(0)=E_{\rm nom}$ and $F(0)=0.2$ with aligned gait. Each pair uses the same target distance: the full designated checkpoint for tourists and 99\% of that checkpoint for rescue. Savings require both arrivals and positive reference energy. Eligibility further requires $E_j\ge0.10E_{\rm nom}$, $F_j\le0.999$, admissible power and a valid first-limit replay. Numerical failures and time-censored runs are excluded.
 
 
 
 \paragraph{Search results.}
-A design dominates another if it is at least as good in all three objectives and strictly better in one. Design-grid evaluation with $\Delta t=0.5\,\mathrm{s}$ found 5 nondominated designs among 10 eligible tourist designs and 15 among 15 eligible rescue designs, from 28 per group. These counts describe powered simulation eligibility. Seeded NSGA-II runs~\cite{q4-deb2002nsga2} were checked against this finite set.
+At $\Delta t=0.5\,\mathrm{s}$, the 28-design grids yield 5 nondominated designs among 10 eligible tourist designs, and 15 among 15 eligible rescue designs. Dominance requires no worse performance in all objectives and improvement in one. Seeded NSGA-II runs~\cite{q4-deb2002nsga2} were checked against these finite powered-simulation sets.
 
 In representative replays with $\Delta t=0.25\,\mathrm{s}$, the light tourist design (1.6875 kg, 303.75 Wh, early) saved at least 0.9076\%. The endurance design (2 kg, 360 Wh, late) attained a minimum first-limit ascent of 3,576.62 m with minimum savings of 0.5048\%. On a level segment, rescue designs can share the same ascent while differing in distance or time.
 
 \paragraph{Loss-of-assistance stress.}
-A separate worn-device, zero-assistance screen transferred a $5^\circ$ literature waveform~\cite{q3-joint-source-06}. All 56 candidates triggered the 120 N\,m reference screen, applied to peak absolute net joint moment. This advisory test motivates failure protection and excluded zero candidates. Formal joint clearance requires synchronized demand and delivered moment for the same candidate, user, route prefix and gait condition across both hips, knees and ankles. All 56 remain pending, with zero formally cleared.
+A separate worn-device, zero-assistance screen transferred a $5^\circ$ literature waveform~\cite{q3-joint-source-06}. All 56 candidates triggered the 120 N\,m reference screen, applied to peak absolute net joint moment. This advisory screen excludes no candidates. All 56 remain pending formal clearance, requiring synchronized demand and delivered moments across both hips, knees and ankles for matching candidate, user, route prefix and gait.
 
 \subsection{Joint versus hierarchical search}
 \paragraph{Common score and budget.}
-Min--max bounds are fixed over each group's full eligible grid. Increasing normalization gives $\widetilde H,\widetilde B$; the battery term is $\widetilde D_b=(D_{b,\max}-D_b)/(D_{b,\max}-D_{b,\min})$. Constant coordinates contribute zero. The equal-weight utility is $J=(\widetilde H+\widetilde B+\widetilde D_b)/3$. Search budgets count cached queries; full-grid calibration is an upstream cost.
+Min--max bounds are fixed over each group's full eligible grid. Increasing normalization gives $\widetilde H,\widetilde B$; the battery term is $\widetilde D_b=(D_{b,\max}-D_b)/(D_{b,\max}-D_{b,\min})$. Constant coordinates contribute zero. The equal-weight utility is $J=(\widetilde H+\widetilde B+\widetilde D_b)/3$. Budgets count cached queries, excluding upstream full-grid calibration.
 
 \paragraph{Search methods.}
-All methods share the simulated outputs and exclusions. S1 and S2 optimize mass first and policy first, respectively. S3 alternates the two blocks until unchanged or after 12 cycles. S1--S3 start at the reference policy with 2 kg for tourists and 1 kg for rescue users. S4 compares the best policies from individual mass slices, while J1 interleaves evaluations across the joint grid.
+With common outputs and exclusions, S1 optimizes mass first, S2 policy first, and S3 alternates until unchanged or 12 cycles. S1--S3 start from the reference policy at 2 kg for tourists and 1 kg for rescue users. S4 compares mass-slice optima; J1 interleaves joint-grid evaluations.
 
 Let $\mathcal F$ be the common eligible set and $\mathcal F_m=\{\theta:(m,\theta)\in\mathcal F\}$. For any feasible sequential result $(m_s,\theta_s)$,
 \begin{equation}\label{eq:q4-nesting}
@@ -80,7 +81,8 @@ Let $\mathcal F$ be the common eligible set and $\mathcal F_m=\{\theta:(m,\theta
 =\max_{m:\,\mathcal F_m\ne\varnothing}\ \max_{\theta\in\mathcal F_m}J(m,\theta)
 \ \ge J(m_s,\theta_s).
 \end{equation}
-Partitioning the feasible set by mass proves equality for exact inner and outer optimization. A truncated search covers only its visited subset.
+
+Partitioning by mass proves equality for exact inner and outer optimization; truncated search covers only visited settings.
 
 \paragraph{Order sensitivity at ten queries.}
 At ten cached queries, reversing only the policy visit order moves J1 from below to above S1--S3 on the tourist grid (Table~\ref{tab:q4-order}).
@@ -106,11 +108,12 @@ On the tourist grid, all four combinations of $m_1=1.6875$ kg and $m_2=1.875$ kg
 -\underbrace{[J(m_2,\mathrm{ref})-J(m_1,\mathrm{ref})]}_{\text{mass gain under reference}}
 =0.13611 .
 \end{equation}
-A nonzero difference rules out an additive mass--policy score on this rectangle. Figure~\ref{fig:q4-grid-search-paths} shows the resulting search contrast: at the S1--S3 endpoint, neither block alone improves $J$, while changing both reaches the grid maximum. Ascent-heavy weighting instead selects 2 kg / Late.
+
+This nonzero difference rules out an additive mass--policy score on the rectangle. At the S1--S3 endpoint in Figure~\ref{fig:q4-grid-search-paths}, neither block alone improves $J$, but changing both reaches the maximum. Ascent-heavy weighting selects 2 kg / Late.
 
 \begin{q2figure}
-\includegraphics[width=\linewidth]{figures/q4/joint-vs-hierarchical-paths.pdf}
-\caption{Hierarchical and joint search on the tourist $(m_b,\theta)$ grid without a query cap. The columns are equally spaced categorical settings. Arrows connect successive improvements from the common S1--S3 start or J1's first eligible query. Squares mark the common blockwise optimum. The star marks the grid maximum, first encountered by J1 at query 11 and verified across all 28 settings.}
+\includegraphics[width=0.90\linewidth]{figures/q4/joint-vs-hierarchical-paths.pdf}
+\caption{Uncapped search on the tourist $(m_b,\theta)$ grid; columns are categorical. Arrows link improvements from the common S1--S3 start or J1's first eligible query. Squares mark the blockwise optimum; the star marks the maximum, reached by J1 at query 11 and verified over 28 settings.}
 \label{fig:q4-grid-search-paths}
 \end{q2figure}
 
@@ -133,12 +136,12 @@ Battery life & equivalent full cycles & 700 & 400--1,000\\
 Rental price / utilization & CNY/trip / \% & 40 / 75 & 40 / 25--100\\
 \bottomrule\end{tabular}
 \end{table}
-The frozen \texttt{economics.yaml} records the constructed cost, utilization and asset-life scenarios. The commercial \href{https://support.hypershell.tech/en-US/how-to-charge-and-use-the-hypershell-x-series-battery-9112983}{72 Wh pack} provides an external charging reference. The table entries are scenario assumptions. The device ledger uses discounted replacement events, while the fleet and dispatch models use a residual wear provision. The fleet model allocates infrastructure per device, and the dispatch model purchases charging stations and spare packs explicitly. Compare net benefits within each accounting model.
+Table~\ref{tab:q4-economics} gives scenario assumptions, with a commercial \href{https://support.hypershell.tech/en-US/how-to-charge-and-use-the-hypershell-x-series-battery-9112983}{72 Wh pack} as a charging reference. Device accounts discount replacement events; fleet and dispatch accounts provision residual wear. Fleet infrastructure is allocated per device, while dispatch purchases stations and spare packs. Compare net benefits within each accounting model.
 
 \paragraph{Annualized ledger.}
-For $n$ services at mean battery use $e$ Wh, annual equivalent cycles are $ne/E_{\rm nom}$. Replace the pack each $L/(ne/E_{\rm nom})$ years before retirement, where $L$ is cycle life. Divide discounted body, infrastructure, initial pack and replacements by $A=\sum_{y=1}^{Y}(1+d)^{-y}$. Add electricity for $ne/(1000\eta_c)$ kWh, cleaning, maintenance and staff to obtain $C_{\rm ann}$. The replacement allocation is counted once.
+For $n$ services at mean battery use $e$ Wh, annual equivalent cycles are $ne/E_{\rm nom}$. Replace the pack each $L/(ne/E_{\rm nom})$ years before retirement, where $L$ is cycle life. Divide discounted body, infrastructure, initial pack and replacements by $A=\sum_{y=1}^{Y}(1+d)^{-y}$. Add electricity for $ne/(1000\eta_c)$ kWh, cleaning, maintenance and staff to obtain $C_{\rm ann}$. Replacement costs are counted once.
 \paragraph{Reference economics.}
-Rental net is $np-C_{\rm ann}$ for rental price $p$. At 75\% utilization, the 303.75 Wh design models 180 trips per year and saves 176.52 kJ per trip. Its annual cost is CNY~4,316.30, comprising CNY~2,047.23 in annualized initial capital, 49.07 in electricity, 720 in cleaning, 300 in maintenance and 1,200 in staff allocation. No battery replacement falls within the modeled service life at this volume. Break-even rent is $4{,}316.30/180\approx23.98$ CNY per trip. At CNY~40.00 per trip, break-even first occurs at 100 trips (41.67\% of capacity).
+Rental net is $np-C_{\rm ann}$ for rental price $p$. At 75\% utilization, the 303.75 Wh design models 180 trips per year and saves 176.52 kJ per trip. Its annual cost is CNY~4,316.30, including capital, electricity, cleaning, maintenance and staff; no pack replacement occurs within the modeled service life. Break-even rent is $4{,}316.30/180\approx23.98$ CNY per trip. At CNY~40.00 per trip, break-even first occurs at 100 trips (41.67\% of capacity).
 
 \subsection{Fleet selection and scale}
 \paragraph{Decisions and route eligibility.}
@@ -161,16 +164,17 @@ w_d\ge \sum_{s,\pi}A_s x_{ds\pi}\sum_j\pi_j\omega_{dj}
  - n_dc_d^{\rm batt}/Y\quad(d\in\mathcal T).
 \end{gathered}
 \end{equation}
+
 Here $c_d$ is the purchase cost, $K$ is the procurement budget, $D_{sj}$ is assumed daily demand, and $\rho$ is the seasonal service floor. Varying $\varepsilon$ (MJ/year) traces the profit--benefit trade-off.
 
 \paragraph{Conditional fleet results.}
-At CNY~65,000 and a 25\% seasonal service floor, the conditional optimum within this library selected seven tourist units and one rescue reserve. We use this fleet as a pilot-planning baseline for the assumed seasonal demand and evaluate its swap configuration under the reference dispatch rule. Before deployment, verify synchronized joint moments under matched conditions, test power-loss protection and measure turnaround. Use the measured device specifications, turnaround and supplier quotes to recheck route eligibility and budget feasibility.
+At CNY~65,000 and a 25\% seasonal service floor, the library selects seven tourist units and one rescue reserve as a conditional pilot baseline under assumed demand and reference swap dispatch.
 
-At $6{,}000+500+2.50E_{\rm nom}$ CNY per unit ($E_{\rm nom}$ in Wh), the fleet costs CNY~57,766 upfront, leaving CNY~7,234 in budget headroom. Monetary totals are rounded to the nearest yuan after calculation. The corresponding single-tourist-type test matched the mixed-type objective and exceeded the next tested single-type net by CNY~23 per year. At CNY~35,000, the same floor gave four devices and 3,140 services. At CNY~15,000, it was infeasible.
+At $6{,}000+500+2.50E_{\rm nom}$ CNY per unit ($E_{\rm nom}$ in Wh), the fleet costs CNY~57,766 upfront, leaving CNY~7,234 in budget headroom. Rounded monetary totals follow calculation. A single-tourist-type test matched the mixed-type objective, exceeding the next tested single type by CNY~23 per year. At CNY~35,000, the same floor gave four devices and 3,140 services. At CNY~15,000, it was infeasible.
 
-Figure~\ref{fig:q4-fleet-tradeoff} shows the two endpoints. Maximizing metabolic savings raised the annual total from 283.51 to 357.24 MJ and reduced annual net benefit to CNY~110,243. These solved optima had zero reported MIP gap. The formally screened fleet problem was infeasible because no compatible rescue design had obtained formal clearance based on synchronized joint-moment evidence. In the separate loaded, steeper boundary case reported below, both rescue designs also reached the fatigue limit before the T4 checkpoint.
+Figure~\ref{fig:q4-fleet-tradeoff} shows the two endpoints. Maximizing metabolic savings raised the annual total from 283.51 to 357.24 MJ and reduced annual net benefit to CNY~110,243. These optima had zero reported MIP gap. Formal fleet screening was infeasible because no compatible rescue design had synchronized joint-moment clearance. In the separate loaded, steeper boundary case reported below, both rescue designs also reached the fatigue limit before the T4 checkpoint.
 \begin{q2figure}
-\includegraphics[width=0.90\linewidth]{figures/q4/profit-physical-benefit.pdf}
+\includegraphics[width=0.82\linewidth]{figures/q4/profit-physical-benefit.pdf}
 \caption{Annual net benefit and modeled metabolic savings under the tested benefit floors. The side panel reports the tested fractions $\alpha$ and annual service counts. The floor in Eq.~\eqref{eq:q4-fleet} is $\varepsilon=\alpha B_{\max}$, where $B_{\max}$ is the maximum annual modeled savings under the same scenario and constraints, in MJ/year.}
 \label{fig:q4-fleet-tradeoff}
 \end{q2figure}
@@ -178,14 +182,14 @@ Figure~\ref{fig:q4-fleet-tradeoff} shows the two endpoints. Maximizing metabolic
 \paragraph{Management Action Plan.}
 \textbf{Configuration and tariff.} Under simulated eligibility, the 7+1 planning baseline uses 303.75 Wh / Early for tourists and 180 Wh / Reference for rescue. The fleet model gives 4,670 annual services and CNY~139,208 in annual net benefit. Reference swap dispatch uses five stations and three spare packs (Figure~\ref{fig:q4-dispatch-modes}). Use CNY~40 per trip for planning and check utilization against Section~\ref{sec:q4-economics}. Assess 360 Wh / Late on matched long-route tasks and verify high-altitude suitability separately.
 
-\textbf{Procurement and dispatch.} Before procurement, verify matched-condition synchronized joint moments and obtain formal clearance for a compatible rescue design. After field validation of $M_E(t)$, suspend dispatch and ascent if $M_E(t)$ falls below the reserve or $E(t)\le0.10E_{\rm nom}$. The latter is a proposed in-route trigger based on the modeled arrival reserve. Direct users to a safe node or return route within energy, fatigue and joint limits, and arrange rescue otherwise. Check power, pack replenishment and staff access before siting a swap cabinet.
+\textbf{Procurement and dispatch.} Procurement requires matched-condition joint clearance, including a compatible rescue design, power-loss tests and measured turnaround. Recheck route eligibility and budget with measured specifications and quotes. Once $M_E(t)$ is field-validated, suspend dispatch and ascent below its reserve or at $E(t)\le0.10E_{\rm nom}$. This proposed in-route rule uses the arrival reserve. Use a safe node or return route within energy, fatigue and joint limits, arranging rescue otherwise. Cabinet sites need power, replacement packs and staff access.
 
 \subsection{Operations and applicability}
 \paragraph{Charging and dispatch.}
 Whole-device charging ties up the unit until charged. Its reference plan uses eight tourist units, four chargers and one rescue reserve. Swapping takes 0.1 h (6 min) plus handling and requires charged packs by the next day. Across seven dispatch rules, the selected plans used three or four spares.
 
 \begin{q2figure}
-\includegraphics[width=\linewidth]{figures/q4/dispatch-mode-comparison.pdf}
+\includegraphics[width=0.88\linewidth]{figures/q4/dispatch-mode-comparison.pdf}
 \caption{Charging versus swapping under a simulated CNY~65,000 budget. A shows annual services under reference dispatch. B shows the range of annual net benefit gains from swapping across seven rules, with the reference result highlighted.}
 \label{fig:q4-dispatch-modes}
 \end{q2figure}
@@ -199,7 +203,7 @@ In the loaded, steeper holdout, each design completes 4/6 prefixes versus 6/6 in
 \paragraph{Fleet acceptance after hardware changes.}
 Compare the added cost $7\Delta c_{\mathrm{tour}}+\Delta c_{\mathrm{rescue}}+\Delta C_{\rm shared}$ with the unrounded headroom, approximately CNY~7,234 for fleet procurement and CNY~3,956 for swapping with stations and spares. A CNY~500 premium per unit exceeds the swap budget by about CNY~44 while the fleet remains within budget. Reoptimizing retains 7+1 with four stations and four spare packs, serving 4,770 trips per year.
 
-For new hardware, rerun paired route checks, including rescue. Update turnaround in Eq.~\eqref{eq:q4-fleet} and in the swap replay, check seasonal service floors and reoptimize. Verify fail-safe decoupling and safe removal. Inspect, recharge and function-check the device before returning it to service.
+Hardware changes require paired route checks including rescue, updated turnaround in Eq.~\eqref{eq:q4-fleet} and swap dispatch, and reoptimization against seasonal service floors. Verify fail-safe removal; inspect, recharge and function-check before reuse.
 
 \paragraph{Route and power-loss boundaries.}
 A five-stride-percentage-point offset reduces the T4 rescue fatigue margin from 0.01006 to 0.00462 without changing eligibility. With 3 kg extra load, $1^\circ$ steeper ramps and initial fatigue 0.30, both rescue designs hit the fatigue limit on T4. The reference unit stops 168 m short with 106.67 Wh, so 7+1 fails the two-route rescue requirement despite 4,150 modeled annual tourist trips.

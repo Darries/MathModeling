@@ -2,14 +2,13 @@
 \usepackage[margin=2.54cm,headheight=16pt]{geometry}
 \usepackage{fontspec}
 \setmainfont{Times New Roman}
-\newfontfamily\abstractfont{Arial}
-\usepackage{amsmath,amssymb,graphicx,booktabs,fancyhdr}
+\usepackage{amsmath,amssymb,graphicx,booktabs,fancyhdr,longtable}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={Assistive Exoskeletons: Research Framework},pdfauthor={}}
+\hypersetup{pdftitle={The Weight of Assistance},pdfauthor={}}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{Exoskeleton study | Working draft}
-\fancyhead[R]{\thepage}
+\fancyhead[L]{}
+\fancyhead[R]{Page \thepage\ of \pageref*{document:lastpage}}
 
 
 \newcommand{\pending}[1]{\par\textbf{Pending:} #1\par}
@@ -23,13 +22,13 @@
 \renewcommand{\floatpagefraction}{0.75}
 \raggedbottom
 \makeatletter
-\newenvironment{q2figure}{\par\medskip\noindent\begin{minipage}{\linewidth}\def\@captype{figure}\centering}{\end{minipage}\par\medskip}
+\newenvironment{q2figure}{\begin{figure}[!htbp]\centering}{\end{figure}}
 \makeatother
 \begin{document}
 \begin{center}
-{\Large\bfseries Performance Evaluation and Deployment Decision of Assistive Exoskeletons in Mountain Scenic Areas\par}
+{\Large\bfseries The Weight of Assistance\par}
 \vspace{0.6cm}
-{\abstractfont\fontsize{15}{18}\selectfont\bfseries Abstract\par}
+{\large\bfseries Summery\par}
 \end{center}
 \input{sections/00-abstract}
 \clearpage
@@ -39,7 +38,7 @@
 \input{sections/02-models}
 \input{sections/03-validation}
 \input{sections/04-conclusion}
-\clearpage
+\par
 \renewcommand{\refname}{References and Web Sources}
 \input{sections/05-references}
 % All report material, including any future appendices, must precede this label.
@@ -48,5 +47,6 @@
 \section*{AI Tool Usage Statement}
 \addcontentsline{toc}{section}{AI Tool Usage Statement}
 \label{ai:start}
-\input{sections/06-ai-use}
+{\setlength{\emergencystretch}{2em}\input{sections/06-ai-use}}
+\label{document:lastpage}
 \end{document}
