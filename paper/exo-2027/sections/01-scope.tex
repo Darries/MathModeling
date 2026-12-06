@@ -4,14 +4,21 @@ Mountain trails combine changing slopes, stairs, and carried loads, making susta
 
 The deployment decision therefore requires more than a comparison of rated power or battery capacity. For sightseeing tourists and load-bearing mountain rescue personnel, energy savings and sustainable ascent must be considered alongside assistance timing, joint loading, and operating costs.
 
+\begin{q2figure}
+\includegraphics[width=0.85\linewidth]{figures/overview/background-hiking.pdf}
+\caption{Tourists climbing with exoskeleton assistance and mountain trails.~\cite{background-huangshan-photo}}
+\label{fig:background-hiking}
+\end{q2figure}
+
 \subsection{Problem Restatement}
-\begin{enumerate}
+To address the problem, we divide the study into four connected tasks:
+\begin{itemize}
 \setlength{\itemsep}{1pt}
 \item Model hiking metabolism and compare unequipped and actively assisted conditions.
 \item Predict sustainable ascent with fatigue, recovery, battery mass, and efficiency, identifying the first stopping constraint.
 \item Quantify depletion burden, gait mismatch, and joint overload; compare dominant risks and sensitive parameters for tourists and rescue personnel.
 \item Design adaptive assistance, compare joint and hierarchical battery--policy optimization, and evaluate selection, fleet scale, and operating costs and benefits.
-\end{enumerate}
+\end{itemize}
 
 \subsection{Our Work}
 We organize the study into four connected tasks, as shown in Figure~\ref{fig:our-work}. The energy model supplies a shared route simulator; its state trajectories support risk assessment and battery--policy selection. These evaluations then inform fleet and operating decisions. Post-depletion continuation remains separate from the first-limit endurance prediction.
@@ -23,7 +30,8 @@ We organize the study into four connected tasks, as shown in Figure~\ref{fig:our
 \end{q2figure}
 
 \section{Assumptions and Justifications}\label{sec:assumptions}
-\begin{enumerate}
+We adopt the following assumptions to define the modeling scenarios:
+\begin{itemize}
 \setlength{\itemsep}{2pt}
 \setlength{\parskip}{0pt}
 \item Personnel scenarios use the problem's reference body and carried masses; initial fatigue and capacity are scenario inputs, not population distributions.
@@ -38,7 +46,7 @@ We organize the study into four connected tasks, as shown in Figure~\ref{fig:our
 \par\textit{Justification.} The specification preserves the capacity--mass trade-off and isolates loss of assistance.
 \item Risks retain separate physical measures. Economic comparisons use specified operating inputs; conditional feasibility does not imply formal safety clearance.
 \par\textit{Justification.} The risk mechanisms have different units, and operating benefits depend on scenario inputs.
-\end{enumerate}
+\end{itemize}
 
 
 \section{Notation}\label{sec:notation}
@@ -76,3 +84,4 @@ $\Delta L$ & Additional collision energy loss & J \\
 \end{tabular}
 \end{center}
 Other local parameters and decision variables are defined where introduced. Net elevation and cumulative ascent are recorded separately, as are metabolic, mechanical assistance, and electrical power. Existing chapter-specific symbol conventions are retained.
+

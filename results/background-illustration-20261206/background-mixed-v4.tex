@@ -1,0 +1,19 @@
+\documentclass{article}
+\usepackage[paperwidth=16cm,paperheight=6.85cm,margin=0.25cm]{geometry}
+\usepackage{graphicx,fontspec,xcolor}
+\setmainfont{Times New Roman}\pagestyle{empty}\setlength{\parindent}{0pt}
+\newlength{\originalwidth}\newlength{\righttrim}
+\begin{document}
+\settowidth{\originalwidth}{\includegraphics{hiking-exoskeleton-diptych-v2.png}}
+\setlength{\righttrim}{0.609\originalwidth}
+\setlength{\fboxsep}{0pt}\setlength{\fboxrule}{0.35pt}
+\begin{center}
+\edef\leftimage{\noexpand\includegraphics[trim=0 0 \the\righttrim\space 0,clip,height=6.25cm]{hiking-exoskeleton-diptych-v2.png}}
+\fcolorbox{gray}{white}{\leftimage}
+\hspace{0.12cm}
+\fcolorbox{gray}{white}{\includegraphics[height=6.25cm]{huangshan-blbrk-original.jpg}}
+
+\end{center}
+\end{document}
+
+
