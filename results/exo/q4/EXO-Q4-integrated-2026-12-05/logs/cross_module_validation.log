@@ -1,0 +1,20 @@
+test_supported_python (__main__.EnvironmentTest.test_supported_python) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+tests/test_environment.py passed 0.117
+test_crossing_both_signs (__main__.JointModelTests.test_crossing_both_signs) ... ok
+test_inertial_and_external_couple (__main__.JointModelTests.test_inertial_and_external_couple) ... ok
+test_rejects_duplicate_time (__main__.JointModelTests.test_rejects_duplicate_time) ... ok
+test_signed_assistance_changes_peak (__main__.JointModelTests.test_signed_assistance_changes_peak) ... ok
+test_static_ground_reaction_lever_arm (__main__.JointModelTests.test_static_ground_reaction_lever_arm) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+code/exo/q3/joint/test_joint_model.py passed 0.116
+Analytic schedule, replacement and dispatch boundary checks passed.
+{'benchmark_cases': 4, 'tourist_grid': 28, 'rescue_grid': 28, 'weight_comparisons': 40, 'economic_scenarios': 60, 'milp_scenarios': 32, 'inventory_cases': 18, 'figure_sets': 39}

@@ -1,0 +1,17 @@
+person,terrain,variant,mass_kg,reserve_trigger,retained_assist,fatigue_trigger,arrival_Wh,saving_pct,checkpoint_pass,limit_stop,height_m,joint
+tourist,T0,anchor,1.6875,0.2,0.75,0.0,34.120838598837665,1.9484963666424187,True,battery_depleted,3248.7046971044733,pending
+tourist,T4,anchor,1.6875,0.2,0.75,0.0,58.400460606532086,0.9076630952800449,True,fatigue_limit,3251.4757203218355,pending
+tourist,T0,reserve_only,1.6875,0.15,0.75,0.0,30.112583818448517,,False,battery_depleted,3192.5098926761107,pending
+tourist,T4,reserve_only,1.6875,0.15,0.75,0.0,57.73516314269745,0.9388652831657027,True,fatigue_limit,3568.1432855512026,pending
+tourist,T0,retention_only,1.6875,0.2,0.9,0.0,29.914608374261814,,False,battery_depleted,3126.4425964487195,pending
+tourist,T4,retention_only,1.6875,0.2,0.9,0.0,58.00126848201604,0.9263853818239537,True,fatigue_limit,3573.2830049782187,pending
+tourist,T0,fatigue_only,1.6875,0.2,0.75,0.4,34.99266857116927,1.9021065831050659,True,battery_depleted,3260.9136847433456,pending
+tourist,T4,fatigue_only,1.6875,0.2,0.75,0.4,59.277600306303405,0.8616131218021273,True,fatigue_limit,3251.475720321844,pending
+rescue,T0,anchor,1.0,0.2,0.75,0.0,101.39650698653409,1.6710836338335606,True,fatigue_limit,1065.0918472543833,pending
+rescue,T4,anchor,1.0,0.2,0.75,0.0,101.33463736408459,0.7116924730791764,True,fatigue_limit,1215.8289910534863,pending
+rescue,T0,reserve_only,1.0,0.15,0.75,0.0,101.39650698653409,1.6710836338335606,True,fatigue_limit,1065.0918472543833,pending
+rescue,T4,reserve_only,1.0,0.15,0.75,0.0,101.33463736408459,0.7116924730791764,True,fatigue_limit,1215.8289910534863,pending
+rescue,T0,retention_only,1.0,0.2,0.9,0.0,101.39650698653409,1.6710836338335606,True,fatigue_limit,1065.0918472543833,pending
+rescue,T4,retention_only,1.0,0.2,0.9,0.0,101.33463736408459,0.7116924730791764,True,fatigue_limit,1215.8289910534863,pending
+rescue,T0,fatigue_only,1.0,0.2,0.75,0.4,102.5367655764427,1.527491744663523,True,fatigue_limit,1064.442072349315,pending
+rescue,T4,fatigue_only,1.0,0.2,0.75,0.4,102.47873727450877,0.5857327367501416,True,fatigue_limit,1215.3409869030859,pending

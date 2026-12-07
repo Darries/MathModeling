@@ -1,0 +1,46 @@
+{
+  "masses_kg": [
+    1.0,
+    1.5,
+    1.6875,
+    1.875,
+    2.0,
+    3.0,
+    4.0
+  ],
+  "p2_parameters": {
+    "reference": [
+      0.3,
+      0.75,
+      0.4
+    ],
+    "early": [
+      0.2,
+      0.75,
+      0.0
+    ],
+    "late": [
+      0.15,
+      0.9,
+      0.0
+    ],
+    "moderate": [
+      0.2,
+      0.9,
+      0.0
+    ]
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "population": 8,
+  "generations": 5,
+  "checkpoint_fraction": 0.99,
+  "shift_pp": 0,
+  "grid_dt_s": 0.5,
+  "check_dt_s": 0.25,
+  "base_level_stairs_W": 23,
+  "capacity_Wh_per_kg": 180
+}

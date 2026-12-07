@@ -1,0 +1,17 @@
+{
+  "approval_status": "approved",
+  "required_cases_by_person": {
+    "tourist": ["tourist-T0-F0.2", "tourist-T4-F0.2"],
+    "rescue": ["rescue-T0-F0.2", "rescue-T4-F0.2"]
+  },
+  "required_joint_streams": [
+    "left_ankle_sagittal", "right_ankle_sagittal",
+    "left_knee_sagittal", "right_knee_sagittal",
+    "left_hip_sagittal", "right_hip_sagittal"
+  ],
+  "joint_peak_limit_Nm": 120,
+  "gait_report_metrics": [
+    "p95_abs_phase_error_pp",
+    "missed_trigger_fraction"
+  ]
+}
